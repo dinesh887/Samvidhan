@@ -5,7 +5,6 @@ import { articles } from '../src/data/articles.js'
 import { currentAffairs } from '../src/data/currentAffairs.js'
 import { seoRoutes, siteConfig } from '../src/data/seoConfig.js'
 import { getSeoMetadata } from '../src/utils/seoMetadata.js'
-import { buildStructuredData } from '../src/utils/structuredData.js'
 
 const root = process.cwd()
 const template = await readFile(join(root, 'dist/index.html'), 'utf8')
@@ -26,13 +25,6 @@ function escapeHtml(value) {
 
 function metadata(path) {
   const meta = getSeoMetadata(path, 'en')
-  const graph = buildStructuredData(path, '', 'en')
-  const jsonLd = graph.length
-    ? `<script id="samvidhan-jsonld" type="application/ld+json">${JSON.stringify({
-        '@context': 'https://schema.org',
-        '@graph': graph,
-      }).replace(/</g, '\\u003c')}</script>`
-    : ''
 
   return `<title>${escapeHtml(meta.title)}</title>
     <meta name="description" content="${escapeHtml(meta.description)}" />
@@ -50,8 +42,7 @@ function metadata(path) {
     <meta name="twitter:title" content="${escapeHtml(meta.title)}" />
     <meta name="twitter:description" content="${escapeHtml(meta.description)}" />
     <meta name="twitter:image" content="${escapeHtml(meta.image)}" />
-    <meta name="twitter:image:alt" content="${escapeHtml(meta.imageAlt)}" />
-    ${jsonLd}`
+    <meta name="twitter:image:alt" content="${escapeHtml(meta.imageAlt)}" />`
 }
 
 for (const path of routes) {

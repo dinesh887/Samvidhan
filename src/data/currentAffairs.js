@@ -1011,4 +1011,5 @@ export const currentAffairs = [...migratedStories, ...curatedOnlyStories].map((s
   const sourceTranslations = record || story.migration
   return sourceTranslations ? { ...story, sourceTranslations, contentEn: localizedSections(sourceTranslations, 'en'), contentMr: localizedSections(sourceTranslations, 'mr') } : story
 })
+export const getCurrentAffairBySlug = (slug) => currentAffairs.find((story) => story.slug === slug) || null
 export const currentAffairsPath = (slug) => `/current-affairs/${slug}`

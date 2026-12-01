@@ -1,39 +1,14 @@
-import { useEffect } from 'react'
-import { useLocation } from 'react-router-dom'
-import { useLanguage } from '../context/LanguageContext'
 import { buildStructuredData } from '../utils/structuredData'
 
-const SCHEMA_ID = 'samvidhan-jsonld'
+export default function SchemaJsonLd({ pathname, search = '', language = 'en' }) {
+  const graph = buildStructuredData(pathname, search, language)
 
-function upsertSchema(graph) {
-  let script = document.head.querySelector(`#${SCHEMA_ID}`)
+  if (!graph.length) return null
 
-  if (!script) {
-    script = document.createElement('script')
-    script.id = SCHEMA_ID
-    script.type = 'application/ld+json'
-    document.head.appendChild(script)
-  }
-
-  script.textContent = JSON.stringify({
+  const jsonLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@graph': graph,
   }).replace(/</g, '\\u003c')
-}
 
-function removeSchema() {
-  document.head.querySelector(`#${SCHEMA_ID}`)?.remove()
-}
-
-export default function SchemaJsonLd() {
-  const { pathname, search } = useLocation()
-  const { language } = useLanguage()
-
-  useEffect(() => {
-    const graph = buildStructuredData(pathname, search, language)
-    if (graph.length) upsertSchema(graph)
-    else removeSchema()
-  }, [pathname, search, language])
-
-  return null
+  return <script id="samvidhan-jsonld" type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
 }

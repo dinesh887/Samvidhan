@@ -17,6 +17,7 @@ import FAQAccordion from './FAQAccordion.jsx'
 import { faqs } from './data/faqs.js'
 import { Brand } from './Brand.jsx'
 import { LanguageProvider, LanguageSwitch, useLanguage } from './LanguageContext.jsx'
+import SchemaJsonLd from './components/SchemaJsonLd.jsx'
 import { languageLabels } from './data/languageLabels.js'
 import './App.css'
 
@@ -142,5 +143,10 @@ function AppContent() {
   return <HomePage />
 }
 
-export default function App() { return <LanguageProvider><AppContent /></LanguageProvider> }
+function PageSchema() {
+  const { language } = useLanguage()
+  return <SchemaJsonLd pathname={window.location.pathname} search={window.location.search} language={language} />
+}
+
+export default function App() { return <LanguageProvider><><PageSchema /><AppContent /></></LanguageProvider> }
 

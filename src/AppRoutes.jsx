@@ -1,5 +1,5 @@
 import { Suspense } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Breadcrumbs from './components/Breadcrumbs'
 import Footer from './components/Footer'
@@ -9,6 +9,7 @@ import SchemaJsonLd from './components/SchemaJsonLd'
 import { useLanguage } from './context/LanguageContext'
 
 export default function AppRoutes({ pages }) {
+  const { pathname, search } = useLocation()
   const { language } = useLanguage()
   const {
     Home, Articles, ArticleDetails, FundamentalRights, FundamentalDuties,
@@ -28,7 +29,7 @@ export default function AppRoutes({ pages }) {
       </a>
       <ScrollToTop />
       <PageMeta />
-      <SchemaJsonLd />
+      <SchemaJsonLd pathname={pathname} search={search} language={language} />
       <Navbar />
       <main id="main-content" className="app-main flex-1">
         <Breadcrumbs />
