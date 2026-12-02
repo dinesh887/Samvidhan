@@ -7,11 +7,12 @@ import { languageLabels } from './data/languageLabels.js'
 import { localizedArticle, localizedArticles } from './data/marathiArticles.js'
 import { socialLinks } from './data/socialLinks.js'
 import SocialLinks from './SocialLinks.jsx'
+import { SITE_ORIGIN, getCanonicalUrl } from './utils/siteUrls.js'
 import ReadableText from './components/ReadableText.jsx'
 import './ArticleContent.css'
 import './ArticlePages.css'
 
-const origin = 'https://www.mysamvidhan.in'
+const origin = SITE_ORIGIN
 const constitutionText = 'https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf'
 const routeHref = (path) => path === '/' || path === '/articles' || path === '/current-affairs' || path === '/quiz' || path === '/faq' || path === '/learn' || path === '/exam-preparation' || path.startsWith('/article/') || path.startsWith('/fundamental-rights') || path.startsWith('/amendments') || path.startsWith('/current-affairs/') || ['/fundamental-duties','/directive-principles','/preamble','/about','/contact','/privacy','/privacy-policy','/terms','/terms-and-conditions','/disclaimer'].includes(path) ? (path==='/terms'?'/terms-and-conditions':path) : `${origin}${path}`
 const parts = [...new Set(articles.map((article) => article.part))]
@@ -29,13 +30,13 @@ export function Seo({ title, description, path, schema }) {
     textMeta('og:type', schema?.['@graph']?.some((item) => ['Article', 'NewsArticle'].includes(item['@type'])) ? 'article' : 'website', true)
     textMeta('og:title', title, true)
     textMeta('og:description', description, true)
-    textMeta('og:url', `${origin}${path}`, true)
+    textMeta('og:url', getCanonicalUrl(path), true)
     textMeta('twitter:card', 'summary')
     textMeta('twitter:title', title)
     textMeta('twitter:description', description)
     let canonical = document.head.querySelector('link[rel="canonical"]')
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.append(canonical) }
-    canonical.href = `${origin}${path}`
+    canonical.href = getCanonicalUrl(path)
     let script = document.head.querySelector('#page-schema')
     if (!script) { script = document.createElement('script'); script.id = 'page-schema'; script.type = 'application/ld+json'; document.head.append(script) }
     script.textContent = JSON.stringify(schema)

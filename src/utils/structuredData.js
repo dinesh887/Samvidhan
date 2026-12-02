@@ -4,8 +4,9 @@ import { faqs } from '../data/faqs.js'
 import { siteConfig, getSeoRoute } from '../data/seoConfig.js'
 import { getBreadcrumbItems, translateBreadcrumb } from './breadcrumbItems.js'
 import { getCanonicalUrl } from './seoMetadata.js'
+import { SITE_ORIGIN } from './siteUrls.js'
 
-const SITE_URL = (import.meta.env?.VITE_SITE_URL || (typeof process !== 'undefined' ? process.env?.VITE_SITE_URL : '') || siteConfig.url).replace(/\/+$/, '')
+const SITE_URL = SITE_ORIGIN
 const ORGANIZATION_ID = `${SITE_URL}#organization`
 const WEBSITE_ID = `${SITE_URL}#website`
 const LOGO_URL = `${SITE_URL}/images/mysamvidhan-logo.svg`

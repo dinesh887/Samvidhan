@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-sitemap.mjs && vite build",
+    "build": "node scripts/generate-sitemap.mjs && vite build && node scripts/prerender.mjs && node scripts/audit-h1.mjs",
+    "audit:canonical": "node scripts/audit-sitemap.mjs",
+    "audit:h1": "node scripts/audit-h1.mjs",
+    "audit:content": "node scripts/audit-content-quality.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "check-links": "node scripts/check-internal-links.mjs"

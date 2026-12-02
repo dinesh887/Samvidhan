@@ -1,3 +1,6 @@
+import { rightBySlug } from './fundamentalRights.js'
+import { amendments } from './amendments.js'
+
 export const siteConfig = {
   name: 'Samvidhan',
   url: 'https://www.mysamvidhan.in',
@@ -18,7 +21,7 @@ export const seoRoutes = {
   '/about': { title: { en: 'About Samvidhan', mr: 'संविधान विषयी' }, description: { en: 'Learn about Samvidhan, an independent educational platform for constitutional knowledge.', mr: 'संविधान या स्वतंत्र शैक्षणिक व्यासपीठाविषयी जाणून घ्या.' }, priority: '0.5', changefreq: 'yearly' },
   '/contact': { title: { en: 'Contact Samvidhan', mr: 'संविधानशी संपर्क साधा' }, description: { en: 'Contact Samvidhan with questions, suggestions, feedback or corrections.', mr: 'प्रश्न, सूचना, अभिप्राय किंवा दुरुस्त्यांसाठी संविधानशी संपर्क साधा.' }, priority: '0.4', changefreq: 'yearly' },
   '/privacy': { title: { en: 'Privacy Policy | Samvidhan', mr: 'गोपनीयता धोरण | संविधान' }, description: { en: 'Read the Samvidhan Privacy Policy covering information, cookies, analytics and advertising.', mr: 'माहिती, कुकीज, विश्लेषण आणि जाहिरातींसंबंधी संविधानचे गोपनीयता धोरण वाचा.' }, priority: '0.3', changefreq: 'yearly' },
-  '/privacy-policy': { title: { en: 'Privacy Policy | Samvidhan', mr: 'गोपनीयता धोरण | संविधान' }, description: { en: 'Read the Samvidhan Privacy Policy covering information, cookies, analytics and advertising.', mr: 'माहिती, कुकीज, विश्लेषण आणि जाहिरातींसंबंधी संविधानचे गोपनीयता धोरण वाचा.' }, indexable: false },
+  '/privacy-policy': { title: { en: 'Privacy Policy | Samvidhan', mr: 'गोपनीयता धोरण | संविधान' }, description: { en: 'Read the Samvidhan Privacy Policy covering information, cookies, analytics and advertising.', mr: 'माहिती, कुकीज, विश्लेषण आणि जाहिरातींसंबंधी संविधानचे गोपनीयता धोरण वाचा.' }, priority: '0.3', changefreq: 'yearly' },
   '/terms': { title: { en: 'Terms & Conditions | Samvidhan', mr: 'नियम आणि अटी | संविधान' }, description: { en: 'Read the Samvidhan Terms and Conditions for using this educational website.', mr: 'या शैक्षणिक वेबसाइटच्या वापरासाठी संविधानचे नियम आणि अटी वाचा.' }, priority: '0.3', changefreq: 'yearly' },
   '/disclaimer': { title: { en: 'Disclaimer | Samvidhan', mr: 'अस्वीकरण | संविधान' }, description: { en: 'Read the Samvidhan educational and informational content disclaimer.', mr: 'संविधानच्या शैक्षणिक आणि माहितीपर सामग्रीचे अस्वीकरण वाचा.' }, priority: '0.3', changefreq: 'yearly' },
   '/learn': { title: { en: 'Learn Indian Constitution | Samvidhan', mr: 'भारतीय संविधान शिका | संविधान' }, description: { en: 'Learn the Indian Constitution through guided Articles, Rights and exam preparation paths.', mr: 'मार्गदर्शित कलमे, अधिकार आणि परीक्षा तयारीच्या माध्यमातून भारतीय संविधान शिका.' }, priority: '0.8', changefreq: 'monthly' },
@@ -34,7 +37,18 @@ export const seoRoutes = {
 
 export function getSeoRoute(pathname) {
   if (seoRoutes[pathname]) return seoRoutes[pathname]
+  if (pathname === '/terms-and-conditions') return seoRoutes['/terms']
   if (pathname.startsWith('/article/')) return seoRoutes['/article/:id']
   if (pathname.startsWith('/current-affairs/')) return { indexable: true, changefreq: 'daily', priority: '0.7' }
+  const rightMatch = pathname.match(/^\/fundamental-rights\/([^/]+)$/)
+  if (rightMatch) {
+    const right = rightBySlug(rightMatch[1])
+    if (right) return { title: { en: right.seo?.title || right.title, mr: right.title }, description: { en: right.seo?.description || right.introduction, mr: right.introduction }, indexable: true }
+  }
+  const amendmentMatch = pathname.match(/^\/amendments\/([^/]+)$/)
+  if (amendmentMatch) {
+    const amendment = amendments.find((item) => item.slug === amendmentMatch[1])
+    if (amendment) return { title: { en: `${amendment.number}${amendment.number === 1 ? 'st' : amendment.number === 2 ? 'nd' : amendment.number === 3 ? 'rd' : 'th'} Constitutional Amendment | MySamvidhan`, mr: `${amendment.number} वी घटनादुरुस्ती | MySamvidhan` }, description: { en: amendment.summary, mr: amendment.summary }, indexable: true }
+  }
   return { title: { en: siteConfig.defaultTitle, mr: 'संविधान | भारताचे संविधान समजून घ्या' }, description: { en: siteConfig.defaultDescription, mr: 'भारतीय संविधानाबद्दल सोप्या भाषेत जाणून घ्या.' }, indexable: false }
 }

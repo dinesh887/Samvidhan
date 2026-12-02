@@ -1,17 +1,10 @@
 import { getArticleById } from '../data/articles.js'
 import { getCurrentAffairBySlug } from '../data/currentAffairs.js'
 import { getSeoRoute, seoRoutes, siteConfig } from '../data/seoConfig.js'
+import { SITE_ORIGIN, getCanonicalUrl } from './siteUrls.js'
 
-const SITE_URL = (
-  import.meta.env?.VITE_SITE_URL ||
-  (typeof process !== 'undefined' ? process.env?.VITE_SITE_URL : '') ||
-  siteConfig.url
-).replace(/\/+$/, '')
-
-export function getCanonicalUrl(pathname) {
-  const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '')
-  return `${SITE_URL}${cleanPath}`
-}
+export { getCanonicalUrl }
+const SITE_URL = SITE_ORIGIN
 
 export function getSeoMetadata(pathname, language, overrides = {}) {
   const route = getSeoRoute(pathname)
@@ -31,11 +24,13 @@ export function getSeoMetadata(pathname, language, overrides = {}) {
   let imageAlt = siteConfig.name
 
   if (article) {
-    const number = String(article.articleNumber || '')
+    const number = String(article.number || article.articleNumber || '')
       .replace(/^article\s*/i, '')
       .replace(/^कलम\s*/i, '')
       .trim()
-    const articleTitle = language === 'mr' ? article.title.mr : article.title.en
+    const articleTitle = language === 'mr'
+      ? article.migrated?.title?.mr || article.title?.mr || article.title
+      : article.migrated?.title?.en || article.title?.en || article.title
 
     title = language === 'mr'
   ? `कलम ${number} : अर्थ, तरतुदी आणि MPSC-UPSC | MySamvidhan`
@@ -43,18 +38,18 @@ export function getSeoMetadata(pathname, language, overrides = {}) {
     description = language === 'mr'
   ? `भारतीय संविधानातील कलम ${number} सोप्या मराठी आणि English मध्ये समजून घ्या. ${articleTitle}चा अर्थ, घटनात्मक तरतुदी आणि MPSC-UPSC परीक्षेसाठी महत्त्वाचे मुद्दे वाचा.`
   : `Understand Article ${number} of the Indian Constitution in English and Marathi. Learn its meaning, constitutional provisions and key points for UPSC and MPSC preparation.`
-    image = `${SITE_URL}/images/articles/article-${String(article.id).toLowerCase()}.webp`
-    imageAlt = `${article.articleNumber} — ${articleTitle}`
+    image = article.image ? getCanonicalUrl(article.image) : image
+    imageAlt = `Article ${number} — ${articleTitle}`
     ogType = 'article'
   } else if (currentAffair) {
     title = language === 'mr'
-      ? currentAffair.seoTitle?.mr || currentAffair.title.mr
-      : currentAffair.seoTitle?.en || currentAffair.title.en
+      ? currentAffair.migration?.seoTitle?.mr || currentAffair.migration?.title?.mr || currentAffair.title
+      : currentAffair.seo?.title || currentAffair.migration?.seoTitle?.en || currentAffair.title
     description = language === 'mr'
-      ? currentAffair.shortDescription.mr
-      : currentAffair.shortDescription.en
+      ? currentAffair.migration?.shortDescription?.mr || currentAffair.summary
+      : currentAffair.seo?.description || currentAffair.migration?.shortDescription?.en || currentAffair.summary
     ogType = 'article'
-  } else if (seoRoutes[cleanPath]?.title && seoRoutes[cleanPath]?.description) {
+  } else if (route.title && route.description && (seoRoutes[cleanPath] || route.indexable !== false)) {
     title = language === 'mr' ? route.title.mr : route.title.en
     description = language === 'mr' ? route.description.mr : route.description.en
   } else {
