@@ -26,7 +26,7 @@ const curatedCurrentAffairs = [
       { heading: 'Project and reported concerns', paragraphs: ['The proposed Saidongar-I Karjat pumped storage project has prompted concern over reported felling of 32,490 trees. The Forest Department clarified that the proposed project area is not inside the Bhimashankar Wildlife Sanctuary.'] },
     ],
   },
-  {
+{
   "id": "shaktipeeth-expressway-land-acquisition-protests-2026",
   "articleNumber": "Current Affairs",
   "categoryKey": "current-affairs",
@@ -934,7 +934,361 @@ const curatedCurrentAffairs = [
     "शेतकरी"
   ]
 },
-
+{
+  "id": "delimitation-2026-democracy-federalism-concerns",
+  "articleNumber": "Current Affairs",
+  "categoryKey": "current-affairs",
+  "slug": "delimitation-2026-india-democracy-federalism-concerns",
+  "title": {
+    "en": "Delimitation 2026: Why Are States Opposing It? Concerns Over Democracy, Federalism and Political Representation",
+    "mr": "मतदारसंघ पुनर्रचना २०२६: राज्यांचा विरोध का? लोकशाही, संघराज्य व्यवस्था आणि राजकीय प्रतिनिधित्वाला धोका?"
+  },
+  "seoTitle": {
+    "en": "Delimitation 2026: Impact on Indian Democracy, Maharashtra and Southern States | MySamvidhan",
+    "mr": "मतदारसंघ पुनर्रचना २०२६: भारतीय लोकशाही, महाराष्ट्र आणि दक्षिण भारतावर परिणाम | MySamvidhan"
+  },
+  "shortDescription": {
+    "en": "India's proposed delimitation exercise has raised concerns about unequal political representation, federalism, outdated census data, parliamentary balance and electoral fairness. Understand why opposition parties and several states are questioning the process and what it could mean for ordinary citizens.",
+    "mr": "भारताच्या प्रस्तावित मतदारसंघ पुनर्रचनेमुळे राज्यांमधील राजकीय प्रतिनिधित्वातील असमानता, संघराज्य व्यवस्था, जुन्या जनगणनेची आकडेवारी, संसदेतील संतुलन आणि निवडणुकीतील निष्पक्षतेबाबत चिंता व्यक्त केली जात आहे. या प्रक्रियेला विरोध का होत आहे आणि सामान्य नागरिकांवर त्याचे संभाव्य परिणाम काय असू शकतात, हे जाणून घ्या."
+  },
+  "category": "Polity and Constitution",
+  "categoryMr": "राज्यशास्त्र आणि राज्यघटना",
+  "date": "2026-12-03",
+  "introduction": {
+    "en": "The proposed delimitation exercise in India has triggered an important debate about the future of parliamentary representation and federal democracy. The Constitution (132nd Amendment) Bill, 2026, along with two related bills, proposes a 50% increase in Lok Sabha and State Assembly seats, while retaining the existing relative share of each state in Lok Sabha representation until 2051. Although the government presents the changes as a step towards implementing women's reservation and expanding representation, opposition parties and several regional voices have raised concerns about the use of outdated population data, unequal representation per person, the balance between Parliament's two Houses and the possible political consequences for different states. The debate is not simply about increasing the number of seats. It is about whether every state and citizen will receive fair and meaningful political representation.",
+    "mr": "भारतात प्रस्तावित असलेल्या मतदारसंघ पुनर्रचनेमुळे संसदेतील राजकीय प्रतिनिधित्व आणि संघराज्य लोकशाहीच्या भवितव्याबाबत महत्त्वाची चर्चा सुरू झाली आहे. संविधान (१३२ वी दुरुस्ती) विधेयक, २०२६ आणि त्यासोबतच्या दोन संबंधित विधेयकांमध्ये लोकसभा व राज्य विधानसभांच्या जागांमध्ये ५० टक्के वाढ करण्याचा प्रस्ताव आहे. तसेच २०५१ पर्यंत लोकसभेतील प्रत्येक राज्याचा सध्याचा तुलनात्मक जागावाट्याचा हिस्सा कायम ठेवण्याची तरतूद आहे. सरकारच्या मते या बदलांमुळे महिला आरक्षणाची अंमलबजावणी आणि राजकीय प्रतिनिधित्वाचा विस्तार शक्य होईल. मात्र, विरोधी पक्ष आणि विविध राज्यांमधील नेत्यांनी जुन्या जनगणनेच्या आकडेवारीचा वापर, प्रत्येक नागरिकाच्या मताच्या मूल्यातील असमानता, संसदेच्या दोन्ही सभागृहांमधील संतुलन आणि विविध राज्यांवर होणाऱ्या संभाव्य राजकीय परिणामांबाबत प्रश्न उपस्थित केले आहेत. ही चर्चा केवळ जागा वाढवण्यापुरती मर्यादित नसून प्रत्येक राज्याला आणि नागरिकाला योग्य राजकीय प्रतिनिधित्व मिळणार का, याबाबत आहे."
+  },
+  "simpleExplanation": {
+    "en": "Delimitation means redrawing electoral constituency boundaries and determining how people are represented in Parliament and State Assemblies. The 2026 proposal seeks to increase the number of seats by 50% in every state and Union Territory while keeping the relative share of states in Lok Sabha seats unchanged until 2051. However, the proposal raises questions about the population data used, unequal representation per person, the influence of states in Parliament and the way constituency boundaries will be decided. Critics argue that increasing seats does not automatically guarantee equal political representation.",
+    "mr": "मतदारसंघ पुनर्रचना म्हणजे लोकसभा आणि विधानसभा निवडणुकांसाठी मतदारसंघांच्या सीमा नव्याने निश्चित करणे आणि नागरिकांना मिळणारे राजकीय प्रतिनिधित्व ठरवणे. २०२६ च्या प्रस्तावानुसार प्रत्येक राज्य आणि केंद्रशासित प्रदेशातील लोकसभा व विधानसभा जागांमध्ये ५० टक्के वाढ करण्याची तरतूद आहे. त्याचबरोबर २०५१ पर्यंत लोकसभेतील राज्यांचा सध्याचा तुलनात्मक जागावाट्याचा हिस्सा कायम ठेवण्याचा प्रस्ताव आहे. मात्र, कोणत्या जनगणनेचा आधार घेतला जाणार, प्रत्येक नागरिकाच्या मताचे मूल्य समान राहणार का, संसदेतील राज्यांचा प्रभाव कसा राहणार आणि मतदारसंघांच्या सीमा कशा ठरवल्या जाणार, असे प्रश्न उपस्थित होत आहेत. केवळ जागा वाढवल्याने प्रत्येकाला समान राजकीय प्रतिनिधित्व मिळेलच असे नाही, असे टीकाकारांचे म्हणणे आहे."
+  },
+  "verySimple": {
+    "en": "Delimitation decides which area belongs to which constituency and how citizens are represented. The concern is that if the process is not fair and transparent, some regions and communities may receive unequal political influence. Citizens are therefore asking whether the proposed changes will protect their democratic rights and give every state a fair voice.",
+    "mr": "मतदारसंघ पुनर्रचनेत कोणता भाग कोणत्या मतदारसंघात येणार आणि त्या भागातील नागरिकांना कसे प्रतिनिधित्व मिळणार, हे ठरवले जाते. ही प्रक्रिया निष्पक्ष आणि पारदर्शक नसेल, तर काही प्रदेश आणि समाजघटकांना असमान राजकीय प्रभाव मिळू शकतो, अशी चिंता आहे. त्यामुळे प्रस्तावित बदलांमुळे नागरिकांचे लोकशाही अधिकार आणि प्रत्येक राज्याचा आवाज सुरक्षित राहणार का, असा प्रश्न विचारला जात आहे."
+  },
+  "example": {
+    "en": "Suppose two states have different population growth rates. One state has successfully controlled population growth through education, healthcare and family planning, while another has experienced faster population growth. If representation is calculated only through population without considering safeguards, the first state may fear losing relative political influence. The 2026 proposal attempts to preserve the existing relative share of states until 2051, but this also means that representation per person may differ significantly between states because the existing allocation reflects an older population distribution. This illustrates why the debate involves both regional fairness and the principle of equal value of every citizen's vote.",
+    "mr": "समजा दोन राज्यांमधील लोकसंख्या वाढीचे प्रमाण वेगवेगळे आहे. एका राज्याने शिक्षण, आरोग्य आणि कुटुंब नियोजनाच्या माध्यमातून लोकसंख्या वाढ नियंत्रित केली आहे, तर दुसऱ्या राज्यात लोकसंख्या वेगाने वाढली आहे. जर संरक्षणात्मक तरतुदींचा विचार न करता केवळ लोकसंख्येच्या आधारावर प्रतिनिधित्व ठरवले गेले, तर पहिल्या राज्याला आपला तुलनात्मक राजकीय प्रभाव कमी होण्याची भीती वाटू शकते. २०२६ च्या प्रस्तावात २०५१ पर्यंत राज्यांचा सध्याचा तुलनात्मक जागावाट्याचा हिस्सा कायम ठेवण्याचा प्रयत्न केला आहे. मात्र, हा वाटा जुन्या लोकसंख्येच्या रचनेवर आधारित असल्यामुळे वेगवेगळ्या राज्यांमध्ये प्रत्येक नागरिकामागे मिळणारे प्रतिनिधित्व असमान राहू शकते. त्यामुळे या चर्चेमध्ये प्रादेशिक न्यायासोबत प्रत्येक नागरिकाच्या मताच्या समान मूल्याचाही प्रश्न महत्त्वाचा ठरतो."
+  },
+  "content": {
+    "en": "India's proposed delimitation exercise has become a major constitutional and political issue because it can influence how citizens and states are represented in Parliament and State Assemblies. On November 30, 2026, the government introduced three related bills in the Lok Sabha: the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026. The Lok Sabha passed these bills on December 1, 2026. The proposals include a 50% increase in Lok Sabha and State Assembly seats, changes to constituency boundaries and provisions intended to facilitate women's reservation. However, the proposals have raised several important questions about democratic equality, federalism and political accountability.\n\nOne of the biggest concerns relates to the relationship between population and political representation. India's existing allocation of Lok Sabha seats among states is based on the 1971 Census. The proposed constitutional amendment seeks to preserve the relative share of each state in Lok Sabha seats until 2051 while increasing the number of seats in every state by 50%. This means that states will receive more seats, but their relative share in the House will broadly continue under the existing allocation pattern. According to the analysis by PRS Legislative Research, this arrangement can result in unequal representation per person across states. Some states may have more Lok Sabha representation relative to their projected population, while others may have less. This raises an important democratic question: should every citizen's vote have broadly equal political value, regardless of the state in which the citizen lives?\n\nThe issue is particularly important for southern states such as Tamil Nadu, Kerala, Karnataka and Andhra Pradesh. These states have raised concerns about the consequences of population-based representation because they have made substantial efforts in education, healthcare and population stabilisation. Although the new proposal attempts to address the concern by preserving the relative share of states until 2051, the debate over fair representation and long-term federal balance has not disappeared. The question is not simply whether southern states will lose seats under the current proposal. Rather, it is whether the existing distribution of seats gives citizens across different states comparable representation and whether the arrangement is fair in the long term.\n\nMaharashtra is also an important part of this debate. The proposed 50% increase in seats could increase the number of representatives from the state. At the same time, the internal boundaries of Lok Sabha and Assembly constituencies may be redrawn. Mumbai, Pune, Thane, Nashik, Nagpur and rural districts could experience changes in constituency boundaries and local representation. Such changes may affect how local problems, infrastructure needs, agricultural concerns, urban development and regional issues are represented in legislative bodies. The actual impact on individual districts and constituencies will depend on the final orders of the Delimitation Commission. Therefore, claims about specific constituencies gaining or losing political influence should not be made before official maps are published.\n\nAnother major concern is the use of the 2011 Census for redrawing constituencies. The proposed constitutional amendment states that constituency boundaries will be determined using the latest published Census available when the amendment comes into force. If the government brings the amendment into force before the relevant figures of the 2027 Census are published, the 2011 Census may be used. India has experienced significant urbanisation, migration and changes in population distribution since 2011. Cities have expanded, new residential areas have developed and several regions have experienced changes in population density. Using older data could therefore raise questions about whether the new constituency boundaries accurately reflect the population distribution at the time of implementation. PRS has also noted that the government may have discretion regarding when the amendment is brought into force, making the choice of Census an important issue.\n\nThe independence and transparency of the Delimitation Commission are equally important. Under the proposed Delimitation (Second) Bill, the Commission would include a chairperson who is or has been a Supreme Court judge, the Chief Election Commissioner or a nominated Election Commissioner, and the State Election Commissioner of the concerned state. The Central Government would appoint the chairperson and determine the Commission's term. The Commission is expected to publish draft reports, receive proposals and conduct public sittings before finalising constituency boundaries. These provisions provide for public participation, but questions may still arise about the appointment process, institutional independence, transparency and the practical ability of ordinary citizens to raise objections. Since constituency boundaries directly influence electoral competition, the process must be open to scrutiny and supported by clear, objective criteria.\n\nThere are also concerns about the possibility of political manipulation of constituency boundaries. In political science, deliberately drawing electoral boundaries to benefit a particular political party or group is known as Gerrymandering. The existence of a delimitation exercise does not prove that such manipulation will take place. However, if boundaries are drawn without transparent criteria or adequate public scrutiny, the risk of political controversy and loss of public confidence increases. Citizens should have access to draft constituency maps, relevant population data and the reasons behind proposed boundary changes. Public hearings and a meaningful objection process are important safeguards for protecting electoral fairness.\n\nThe proposed exercise may also influence the distribution of constituencies reserved for Scheduled Castes and Scheduled Tribes. The same Census used for delimitation is proposed to be used for determining reserved constituencies. This makes the availability and accuracy of population data important for social representation. Questions relating to caste-based population data, the political representation of Other Backward Classes and the demand for greater social justice have also become part of the wider public debate. These issues should be examined separately and transparently so that the interests of historically underrepresented communities are not overlooked.\n\nAnother important issue concerns the balance between the Lok Sabha and Rajya Sabha. The proposed amendment increases the maximum permissible strength of the Lok Sabha from 550 to 850 members and the maximum strength of State Assemblies from 500 to 650. The actual increase in Lok Sabha seats under the proposed 50% formula would take the elected strength to approximately 824 seats. However, the proposal does not make a corresponding increase in the membership of the Rajya Sabha. Since both Houses participate in parliamentary lawmaking and can meet in a joint sitting in certain circumstances, a substantial increase in the size of the Lok Sabha could change the numerical relationship between the two Houses. This raises questions about institutional balance and the role of the Rajya Sabha in representing states and reviewing legislation.\n\nWomen's reservation is another central part of the proposed changes. The Constitution (106th Amendment) Act, 2023 provides for one-third reservation for women in the Lok Sabha and State Legislative Assemblies, subject to its implementation conditions. The 2026 proposal seeks to remove the requirement that implementation must wait for the first Census after the 2023 Act and instead links implementation to the first delimitation after the new amendment comes into force. The objective of increasing women's political representation is widely recognised as important. However, critics question whether women's reservation should be linked to a wider delimitation exercise and whether the process should be designed in a way that ensures timely implementation without creating additional uncertainty about representation.\n\nThe concerns surrounding delimitation are therefore not limited to one political party or one region. They involve the constitutional relationship between the Union and states, the principle of equal representation, the use of population data, social justice, parliamentary functioning and the rights of voters. The proposed 50% increase in seats may expand the number of elected representatives, but it does not by itself resolve every question about fairness. A larger legislature must also remain accountable, accessible and representative of the people.\n\nFor ordinary citizens, the changes could mean new constituency boundaries, different local representatives and changes in the distribution of reserved seats. Citizens may need to understand which constituency they belong to and how the new boundaries affect access to their elected representatives. Farmers, urban residents, rural communities and marginalised groups may also want to examine whether their local concerns receive adequate representation after the changes. These are potential consequences, and their actual extent will become clear only after the Commission publishes its final decisions.\n\nThe most important question is whether the delimitation process will strengthen democratic equality or create new imbalances. Electoral reform should not punish states for their efforts towards population stabilisation. It should not allow political considerations to determine constituency boundaries, and it should not weaken the representation of communities that already face social and economic disadvantages. Transparent procedures, independent decision-making, meaningful public consultation and equal democratic consideration are essential. The purpose of delimitation must be to improve representation while protecting the constitutional values of democracy, federalism and social justice.\n\nThe debate over delimitation is ultimately a debate about the value of every citizen's vote and the voice of every state in India's democracy. Increasing the number of seats is only one part of the process. Ensuring that representation remains fair, transparent and accountable is equally important.",
+    "mr": "भारतात प्रस्तावित असलेली मतदारसंघ पुनर्रचना ही सध्या महत्त्वाची घटनात्मक आणि राजकीय घडामोड ठरली आहे. कारण या प्रक्रियेमुळे संसद आणि राज्य विधानसभांमध्ये नागरिकांचे तसेच राज्यांचे प्रतिनिधित्व कसे असेल, यावर परिणाम होऊ शकतो. ३० नोव्हेंबर २०२६ रोजी केंद्र सरकारने लोकसभेत तीन संबंधित विधेयके मांडली. यामध्ये संविधान (१३२ वी दुरुस्ती) विधेयक, २०२६, मतदारसंघ पुनर्रचना (दुसरे) विधेयक, २०२६ आणि केंद्रशासित प्रदेश कायदे (दुरुस्ती) दुसरे विधेयक, २०२६ यांचा समावेश आहे. ही विधेयके १ डिसेंबर २०२६ रोजी लोकसभेत मंजूर झाली. या प्रस्तावांमध्ये लोकसभा आणि विधानसभा जागांमध्ये ५० टक्के वाढ, मतदारसंघांच्या सीमांमध्ये बदल आणि महिला आरक्षणाची अंमलबजावणी सुलभ करण्याच्या तरतुदी आहेत. मात्र, या बदलांमुळे लोकशाहीतील समानता, संघराज्य व्यवस्था आणि राजकीय उत्तरदायित्वाबाबत अनेक महत्त्वाचे प्रश्न निर्माण झाले आहेत.\n\nया वादातील सर्वात मोठी चिंता लोकसंख्या आणि राजकीय प्रतिनिधित्व यांच्यातील संबंधाबाबत आहे. सध्या लोकसभेतील राज्यांच्या जागावाटपाचा आधार १९७१ ची जनगणना आहे. प्रस्तावित घटनादुरुस्तीमध्ये प्रत्येक राज्याच्या जागांमध्ये ५० टक्के वाढ करताना २०५१ पर्यंत लोकसभेतील राज्यांचा सध्याचा तुलनात्मक जागावाट्याचा हिस्सा कायम ठेवण्याची तरतूद आहे. याचा अर्थ राज्यांच्या जागा वाढतील; मात्र सभागृहातील त्यांचा एकमेकांच्या तुलनेतील हिस्सा मोठ्या प्रमाणात सध्याच्या पद्धतीनुसारच राहील. PRS Legislative Research च्या विश्लेषणानुसार, या व्यवस्थेमुळे वेगवेगळ्या राज्यांमध्ये प्रत्येक नागरिकामागे मिळणारे लोकसभा प्रतिनिधित्व असमान राहू शकते. काही राज्यांना त्यांच्या अंदाजित लोकसंख्येच्या तुलनेत अधिक प्रतिनिधित्व मिळू शकते, तर काही राज्यांना कमी प्रतिनिधित्व मिळू शकते. त्यामुळे प्रत्येक नागरिकाच्या मताचे राजकीय मूल्य त्याचे राज्य कोणतेही असले तरी साधारणपणे समान असावे का, हा महत्त्वाचा लोकशाही प्रश्न निर्माण होतो.\n\nतामिळनाडू, केरळ, कर्नाटक आणि आंध्र प्रदेश यांसारख्या दक्षिण भारतीय राज्यांसाठी हा मुद्दा विशेष महत्त्वाचा आहे. या राज्यांनी शिक्षण, आरोग्य आणि लोकसंख्या स्थिरीकरणासाठी महत्त्वाचे प्रयत्न केले आहेत. त्यामुळे लोकसंख्येच्या आधारावर भविष्यातील राजकीय प्रतिनिधित्व ठरवताना त्यांच्या प्रयत्नांचा विचार होणार का, अशी चिंता व्यक्त केली जात आहे. नवीन प्रस्तावात २०५१ पर्यंत राज्यांचा तुलनात्मक जागावाट्याचा हिस्सा कायम ठेवण्याची तरतूद करून या चिंतेवर उत्तर देण्याचा प्रयत्न केला आहे. तरीही योग्य प्रतिनिधित्व आणि भविष्यातील संघराज्यीय संतुलनाबाबतची चर्चा संपलेली नाही. सध्याच्या प्रस्तावामुळे दक्षिण भारतीय राज्यांच्या जागा आपोआप कमी होतील, हा मुद्दा नाही. तर जुन्या लोकसंख्येच्या रचनेवर आधारित जागावाटपामुळे वेगवेगळ्या राज्यांतील नागरिकांना तुलनात्मकदृष्ट्या समान प्रतिनिधित्व मिळते का, हा मुख्य प्रश्न आहे.\n\nमहाराष्ट्रही या चर्चेचा महत्त्वाचा भाग आहे. प्रस्तावित ५० टक्के जागावाढीमुळे राज्यातील लोकप्रतिनिधींची संख्या वाढू शकते. त्याचवेळी लोकसभा आणि विधानसभा मतदारसंघांच्या अंतर्गत सीमांची नव्याने आखणी केली जाऊ शकते. मुंबई, पुणे, ठाणे, नाशिक, नागपूर आणि ग्रामीण जिल्ह्यांमध्ये मतदारसंघांच्या सीमा व स्थानिक प्रतिनिधित्वाच्या रचनेत बदल होण्याची शक्यता आहे. याचा स्थानिक समस्या, पायाभूत सुविधा, शेतीविषयक प्रश्न, शहरी विकास आणि प्रादेशिक मुद्दे विधानसभेत किंवा संसदेत कसे मांडले जातील, यावर परिणाम होऊ शकतो. मात्र, प्रत्येक जिल्ह्यावर किंवा मतदारसंघावर नेमका काय परिणाम होईल, हे मतदारसंघ पुनर्रचना आयोगाचे अंतिम आदेश प्रसिद्ध झाल्यानंतरच स्पष्ट होईल. त्यामुळे अधिकृत नकाशे प्रसिद्ध होण्यापूर्वी विशिष्ट मतदारसंघांचे राजकीय महत्त्व वाढेल किंवा कमी होईल, असे निश्चितपणे सांगणे योग्य ठरणार नाही.\n\nआणखी एक महत्त्वाची चिंता म्हणजे मतदारसंघांच्या सीमा निश्चित करण्यासाठी २०११ च्या जनगणनेचा वापर होण्याची शक्यता. प्रस्तावित घटनादुरुस्तीनुसार, ही दुरुस्ती लागू होताना उपलब्ध असलेल्या नवीनतम प्रकाशित जनगणनेच्या आधारे मतदारसंघ निश्चित केले जातील. जर सरकारने २०२७ च्या जनगणनेची संबंधित आकडेवारी प्रकाशित होण्यापूर्वी ही दुरुस्ती लागू केली, तर २०११ च्या जनगणनेचा वापर होऊ शकतो. २०११ नंतर भारतात शहरीकरण, स्थलांतर आणि लोकसंख्येच्या वितरणामध्ये मोठे बदल झाले आहेत. अनेक शहरांचा विस्तार झाला आहे, नवीन निवासी भाग विकसित झाले आहेत आणि काही प्रदेशांमधील लोकसंख्येची घनता बदलली आहे. त्यामुळे जुन्या आकडेवारीच्या आधारे मतदारसंघ निश्चित केल्यास अंमलबजावणीच्या वेळची प्रत्यक्ष लोकसंख्या योग्यरीत्या प्रतिबिंबित होईल का, हा प्रश्न निर्माण होतो. PRS च्या विश्लेषणानुसार, ही दुरुस्ती नेमकी कधी लागू करायची याबाबत सरकारकडे पर्याय असल्यामुळे कोणत्या जनगणनेचा आधार घेतला जाणार, हा महत्त्वाचा मुद्दा ठरतो.\n\nमतदारसंघ पुनर्रचना आयोगाची स्वायत्तता आणि पारदर्शकताही तितकीच महत्त्वाची आहे. प्रस्तावित मतदारसंघ पुनर्रचना (दुसरे) विधेयकानुसार, आयोगामध्ये सर्वोच्च न्यायालयाचे विद्यमान किंवा माजी न्यायाधीश अध्यक्ष असतील. त्यासोबत मुख्य निवडणूक आयुक्त किंवा त्यांनी नामनिर्देशित केलेले निवडणूक आयुक्त आणि संबंधित राज्याचे राज्य निवडणूक आयुक्त यांचा समावेश असेल. आयोगाचे अध्यक्ष केंद्र सरकार नियुक्त करेल आणि आयोगाचा कार्यकाळही केंद्र सरकार निश्चित करेल. आयोगाने प्रत्येक राज्यासाठी प्रारूप अहवाल प्रसिद्ध करणे, सूचना स्वीकारणे आणि सार्वजनिक सुनावण्या घेऊन अंतिम मतदारसंघ निश्चित करणे अपेक्षित आहे. या तरतुदींमुळे जनसहभागाची संधी उपलब्ध होणार असली, तरी नियुक्ती प्रक्रिया, संस्थात्मक स्वायत्तता, पारदर्शकता आणि सामान्य नागरिकांना हरकती नोंदवण्याची प्रत्यक्ष संधी कितपत मिळेल, असे प्रश्न कायम आहेत. मतदारसंघांच्या सीमा निवडणुकीच्या स्पर्धेवर थेट परिणाम करतात. त्यामुळे ही प्रक्रिया स्पष्ट आणि वस्तुनिष्ठ निकषांवर आधारित असणे आवश्यक आहे.\n\nमतदारसंघांच्या सीमा राजकीय फायद्यासाठी बदलल्या जाण्याची शक्यताही चर्चेत आहे. राजकीय शास्त्रात एखाद्या विशिष्ट राजकीय पक्षाला किंवा गटाला निवडणुकीत फायदा मिळावा यासाठी मतदारसंघांच्या सीमा हेतुपुरस्सर बदलण्याच्या प्रक्रियेला Gerrymandering असे म्हणतात. मतदारसंघ पुनर्रचना होत आहे, याचा अर्थ असा गैरप्रकार होणारच आहे असे नाही. मात्र, स्पष्ट निकष आणि पुरेशी सार्वजनिक तपासणी नसेल, तर राजकीय वाद आणि निवडणूक व्यवस्थेवरील नागरिकांचा विश्वास कमी होण्याचा धोका वाढतो. नागरिकांना प्रस्तावित मतदारसंघांचे नकाशे, संबंधित लोकसंख्येची आकडेवारी आणि सीमा बदलण्यामागील कारणे उपलब्ध असली पाहिजेत. सार्वजनिक सुनावणी आणि प्रभावी हरकत नोंदवण्याची प्रक्रिया ही निवडणुकीतील निष्पक्षता टिकवण्यासाठी महत्त्वाची संरक्षणात्मक साधने आहेत.\n\nया प्रक्रियेचा अनुसूचित जाती आणि अनुसूचित जमातींसाठी राखीव असलेल्या मतदारसंघांच्या वितरणावरही परिणाम होऊ शकतो. मतदारसंघ पुनर्रचनेसाठी वापरल्या जाणाऱ्या त्याच जनगणनेच्या आधारे राखीव मतदारसंघ निश्चित करण्याची तरतूद प्रस्तावित आहे. त्यामुळे लोकसंख्येच्या आकडेवारीची उपलब्धता आणि अचूकता सामाजिक प्रतिनिधित्वासाठी महत्त्वाची ठरते. जातनिहाय जनगणना, इतर मागासवर्गीय समाजाचे राजकीय प्रतिनिधित्व आणि सामाजिक न्यायाच्या मागण्या यांचाही या व्यापक चर्चेत समावेश झाला आहे. ऐतिहासिकदृष्ट्या कमी प्रतिनिधित्व मिळालेल्या समाजघटकांचे हित दुर्लक्षित होऊ नये, यासाठी या प्रश्नांचा स्वतंत्र आणि पारदर्शकपणे विचार करणे आवश्यक आहे.\n\nलोकसभा आणि राज्यसभा यांच्यातील संतुलन हा आणखी एक महत्त्वाचा मुद्दा आहे. प्रस्तावित घटनादुरुस्तीनुसार लोकसभेची कमाल सदस्यसंख्या ५५० वरून ८५० आणि राज्य विधानसभांची कमाल सदस्यसंख्या ५०० वरून ६५० करण्याचा प्रस्ताव आहे. प्रत्येक राज्याच्या जागांमध्ये ५० टक्के वाढ करण्याच्या सूत्रानुसार लोकसभेची प्रत्यक्ष निवडून येणारी सदस्यसंख्या अंदाजे ८२४ पर्यंत जाऊ शकते. मात्र, राज्यसभेच्या सदस्यसंख्येत त्याच प्रमाणात वाढ करण्याचा प्रस्ताव नाही. संसदेमध्ये कायदे करण्याच्या प्रक्रियेत दोन्ही सभागृहांची भूमिका महत्त्वाची असते. काही विशिष्ट परिस्थितींमध्ये दोन्ही सभागृहांची संयुक्त बैठकही होऊ शकते. त्यामुळे लोकसभेचा आकार मोठ्या प्रमाणात वाढल्यास दोन्ही सभागृहांमधील संख्यात्मक संबंध बदलू शकतो. यामुळे संसदीय संतुलन आणि राज्यांचे प्रतिनिधित्व करणाऱ्या राज्यसभेच्या भूमिकेबाबत प्रश्न निर्माण होतात.\n\nमहिला आरक्षण हा या प्रस्तावातील आणखी एक महत्त्वाचा विषय आहे. संविधानाच्या १०६ व्या घटनादुरुस्ती कायदा, २०२३ नुसार लोकसभा आणि राज्य विधानसभांमध्ये महिलांसाठी एकतृतीयांश जागा राखीव ठेवण्याची तरतूद करण्यात आली आहे. मात्र, त्याच्या अंमलबजावणीसाठी काही घटनात्मक अटी जोडण्यात आल्या आहेत. २०२६ च्या प्रस्तावात २०२३ च्या कायद्यानंतर होणाऱ्या पहिल्या जनगणनेची अट काढून नवीन घटनादुरुस्ती लागू झाल्यानंतर होणाऱ्या पहिल्या मतदारसंघ पुनर्रचनेशी महिला आरक्षणाची अंमलबजावणी जोडण्याचा प्रस्ताव आहे. महिलांचे राजकीय प्रतिनिधित्व वाढवणे हा महत्त्वाचा उद्देश आहे. मात्र, महिला आरक्षणाची अंमलबजावणी व्यापक मतदारसंघ पुनर्रचनेशी जोडणे आवश्यक आहे का आणि त्यामुळे प्रतिनिधित्वाबाबत अतिरिक्त अनिश्चितता निर्माण होणार नाही ना, असे प्रश्न टीकाकार उपस्थित करत आहेत.\n\nत्यामुळे मतदारसंघ पुनर्रचनेबाबतच्या चिंता केवळ एका राजकीय पक्षापुरत्या किंवा एका प्रदेशापुरत्या मर्यादित नाहीत. त्यामध्ये केंद्र आणि राज्यांमधील घटनात्मक संबंध, समान राजकीय प्रतिनिधित्व, जनगणनेची आकडेवारी, सामाजिक न्याय, संसदेचे कामकाज आणि मतदारांचे अधिकार या सर्व मुद्द्यांचा समावेश आहे. प्रस्तावित ५० टक्के जागावाढीमुळे लोकप्रतिनिधींची संख्या वाढू शकते; मात्र त्यातून प्रत्येक प्रश्नाचे आपोआप निराकरण होणार नाही. मोठे झालेले लोकप्रतिनिधी सभागृह उत्तरदायी, नागरिकांसाठी सहज उपलब्ध आणि समाजातील विविध घटकांचे प्रतिनिधित्व करणारेही असणे आवश्यक आहे.\n\nसामान्य नागरिकांच्या दृष्टीने या बदलांमुळे मतदारसंघांच्या सीमा बदलणे, स्थानिक लोकप्रतिनिधी बदलणे आणि राखीव मतदारसंघांच्या वितरणात बदल होणे असे परिणाम संभवतात. नागरिकांना आपला मतदारसंघ कोणता असेल आणि नवीन सीमा त्यांच्या लोकप्रतिनिधींशी संपर्क साधण्यावर कसा परिणाम करतील, हे समजून घ्यावे लागू शकते. शेतकरी, शहरी नागरिक, ग्रामीण समुदाय आणि वंचित समाजघटकांना नवीन रचनेनंतर त्यांच्या स्थानिक प्रश्नांना पुरेसे प्रतिनिधित्व मिळते का, याचा विचार करावा लागेल. हे संभाव्य परिणाम आहेत. आयोगाचे अंतिम निर्णय प्रसिद्ध झाल्यानंतरच त्यांची वास्तविक व्याप्ती स्पष्ट होईल.\n\nसर्वात महत्त्वाचा प्रश्न असा आहे की मतदारसंघ पुनर्रचना लोकशाहीतील समानता मजबूत करणार आहे की नवीन असमतोल निर्माण करणार आहे. लोकसंख्या स्थिरीकरणासाठी प्रयत्न करणाऱ्या राज्यांवर अन्याय होता कामा नये. मतदारसंघांच्या सीमा राजकीय हेतूंनी निश्चित होऊ नयेत आणि आधीच सामाजिक व आर्थिकदृष्ट्या मागे असलेल्या समाजघटकांचे प्रतिनिधित्व कमकुवत होता कामा नये. पारदर्शक प्रक्रिया, स्वतंत्र निर्णयप्रक्रिया, अर्थपूर्ण जनसहभाग आणि प्रत्येक नागरिकाच्या मताचा समान विचार या गोष्टी अत्यावश्यक आहेत. मतदारसंघ पुनर्रचनेचा उद्देश लोकशाही, संघराज्य व्यवस्था आणि सामाजिक न्याय या घटनात्मक मूल्यांचे संरक्षण करत प्रतिनिधित्व सुधारणे हा असला पाहिजे.\n\nमतदारसंघ पुनर्रचनेवरील संपूर्ण चर्चा ही शेवटी प्रत्येक नागरिकाच्या मताचे मूल्य आणि भारतीय लोकशाहीतील प्रत्येक राज्याच्या आवाजाशी संबंधित आहे. जागांची संख्या वाढवणे हा या प्रक्रियेचा केवळ एक भाग आहे. प्रतिनिधित्व निष्पक्ष, पारदर्शक आणि उत्तरदायी राहील याची खात्री करणेही तितकेच महत्त्वाचे आहे."
+  },
+  "seoSections": {
+    "en": [
+      {
+        "heading": "What is Delimitation?",
+        "content": "Delimitation is the process of redrawing electoral constituency boundaries and determining representation in Parliament and State Assemblies. It is intended to maintain appropriate representation as population patterns change."
+      },
+      {
+        "heading": "Why Are States Raising Concerns About Delimitation 2026?",
+        "content": "States and opposition parties have raised questions about the use of older population data, the distribution of political representation, federal balance and the transparency of the proposed delimitation process."
+      },
+      {
+        "heading": "How Could Delimitation Affect Southern States?",
+        "content": "The proposed framework preserves the existing relative share of states in Lok Sabha seats until 2051. However, the allocation based on an older population distribution may result in unequal representation per person across states."
+      },
+      {
+        "heading": "What Could Be the Impact on Maharashtra?",
+        "content": "Maharashtra may receive a 50% increase in Lok Sabha and Assembly seats under the proposal. Internal constituency boundaries may also change, potentially affecting local and regional representation."
+      },
+      {
+        "heading": "Why Is the Use of the 2011 Census Controversial?",
+        "content": "The proposal uses the latest published Census available when the amendment comes into force. If implemented before the relevant 2027 Census figures are published, the 2011 Census may be used despite subsequent changes in urbanisation and population distribution."
+      },
+      {
+        "heading": "What Is Gerrymandering?",
+        "content": "Gerrymandering refers to deliberately changing electoral constituency boundaries to provide an advantage to a particular political party or group. Transparent criteria and public scrutiny are important to prevent such risks."
+      },
+      {
+        "heading": "How Could Delimitation Affect Parliamentary Balance?",
+        "content": "A major increase in Lok Sabha membership without a corresponding increase in Rajya Sabha membership could change the numerical relationship between the two Houses, including their relative influence in joint sittings."
+      },
+      {
+        "heading": "Does Opposition to Delimitation Mean Opposition to Women's Reservation?",
+        "content": "Not necessarily. Some critics support women's reservation but question whether its implementation should be linked to a wider delimitation exercise and whether the process can be completed transparently and without unnecessary uncertainty."
+      },
+      {
+        "heading": "Why Is Public Participation Important?",
+        "content": "Citizens need access to draft constituency maps, population data and public hearings so they can understand proposed changes and raise objections before final boundaries are decided."
+      }
+    ],
+    "mr": [
+      {
+        "heading": "मतदारसंघ पुनर्रचना म्हणजे काय?",
+        "content": "लोकसभा आणि विधानसभा निवडणुकांसाठी मतदारसंघांच्या सीमा नव्याने निश्चित करणे आणि नागरिकांना मिळणारे राजकीय प्रतिनिधित्व ठरवण्याच्या प्रक्रियेला मतदारसंघ पुनर्रचना म्हणतात."
+      },
+      {
+        "heading": "२०२६ च्या मतदारसंघ पुनर्रचनेबाबत राज्ये चिंता का व्यक्त करत आहेत?",
+        "content": "जुन्या लोकसंख्येच्या आकडेवारीचा वापर, राजकीय प्रतिनिधित्वाचे वाटप, संघराज्यीय संतुलन आणि पुनर्रचना प्रक्रियेतील पारदर्शकता याबाबत राज्ये आणि विरोधी पक्षांनी प्रश्न उपस्थित केले आहेत."
+      },
+      {
+        "heading": "दक्षिण भारतीय राज्यांवर काय परिणाम होऊ शकतो?",
+        "content": "प्रस्तावानुसार २०५१ पर्यंत राज्यांचा लोकसभेतील सध्याचा तुलनात्मक जागावाट्याचा हिस्सा कायम राहणार आहे. मात्र, जुन्या लोकसंख्येच्या रचनेवर आधारित वाटपामुळे वेगवेगळ्या राज्यांमध्ये प्रत्येक नागरिकामागे मिळणारे प्रतिनिधित्व असमान राहू शकते."
+      },
+      {
+        "heading": "महाराष्ट्रावर काय परिणाम होऊ शकतो?",
+        "content": "प्रस्तावानुसार महाराष्ट्रातील लोकसभा आणि विधानसभा जागांमध्ये ५० टक्के वाढ होऊ शकते. त्याचबरोबर अंतर्गत मतदारसंघांच्या सीमा बदलल्यामुळे स्थानिक आणि प्रादेशिक प्रतिनिधित्वावर परिणाम होऊ शकतो."
+      },
+      {
+        "heading": "२०११ च्या जनगणनेचा वापर वादग्रस्त का आहे?",
+        "content": "दुरुस्ती लागू होताना उपलब्ध असलेल्या नवीनतम प्रकाशित जनगणनेचा आधार घेण्याची तरतूद आहे. २०२७ च्या जनगणनेची संबंधित आकडेवारी प्रसिद्ध होण्यापूर्वी ही दुरुस्ती लागू झाल्यास २०११ च्या जनगणनेचा वापर होऊ शकतो. मात्र, त्यानंतर लोकसंख्येचे वितरण आणि शहरीकरणात मोठे बदल झाले आहेत."
+      },
+      {
+        "heading": "Gerrymandering म्हणजे काय?",
+        "content": "एखाद्या विशिष्ट राजकीय पक्षाला किंवा गटाला निवडणुकीत फायदा मिळावा यासाठी मतदारसंघांच्या सीमा हेतुपुरस्सर बदलण्याच्या प्रक्रियेला Gerrymandering म्हणतात. असा धोका टाळण्यासाठी पारदर्शक निकष आणि सार्वजनिक तपासणी महत्त्वाची आहे."
+      },
+      {
+        "heading": "संसदेतील संतुलनावर काय परिणाम होऊ शकतो?",
+        "content": "राज्यसभेच्या सदस्यसंख्येत त्याच प्रमाणात वाढ न करता लोकसभेची सदस्यसंख्या मोठ्या प्रमाणात वाढवल्यास दोन्ही सभागृहांमधील संख्यात्मक संबंध आणि संयुक्त बैठकीतील तुलनात्मक प्रभाव बदलू शकतो."
+      },
+      {
+        "heading": "मतदारसंघ पुनर्रचनेला विरोध म्हणजे महिला आरक्षणाला विरोध आहे का?",
+        "content": "असे आवश्यक नाही. काही टीकाकार महिला आरक्षणाचे समर्थन करतात; मात्र त्याची अंमलबजावणी व्यापक मतदारसंघ पुनर्रचनेशी जोडण्यावर आणि प्रक्रियेतील संभाव्य अनिश्चिततेवर त्यांचे प्रश्न आहेत."
+      },
+      {
+        "heading": "जनसहभाग का महत्त्वाचा आहे?",
+        "content": "प्रस्तावित मतदारसंघांचे नकाशे, लोकसंख्येची आकडेवारी आणि सार्वजनिक सुनावणी नागरिकांसाठी उपलब्ध असणे आवश्यक आहे. त्यामुळे नागरिकांना बदल समजून घेता येतात आणि अंतिम निर्णयापूर्वी हरकती नोंदवता येतात."
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      {
+        "question": "What is the main concern about Delimitation 2026?",
+        "answer": "The main concerns include unequal representation per person across states, the use of older Census data, federal balance, parliamentary functioning and transparency in redrawing constituency boundaries."
+      },
+      {
+        "question": "Will southern states automatically lose their share of Lok Sabha seats?",
+        "answer": "No. The 2026 proposal seeks to preserve the existing relative share of each state in Lok Sabha seats until 2051 while increasing seats by 50%. However, the older allocation pattern may result in unequal representation per person across states."
+      },
+      {
+        "question": "Why are southern states concerned about delimitation?",
+        "answer": "Southern states have raised concerns about the long-term fairness of political representation and whether states that successfully controlled population growth will receive equitable representation in national decision-making."
+      },
+      {
+        "question": "How could Maharashtra be affected?",
+        "answer": "Maharashtra's Lok Sabha and Assembly seats may increase by 50% under the proposal. The boundaries of individual constituencies may also be redrawn. The exact district-level impact will depend on the final decisions of the Delimitation Commission."
+      },
+      {
+        "question": "Why is the 2011 Census an important issue?",
+        "answer": "The proposal uses the latest published Census available when the amendment comes into force. If the 2027 Census figures are not published by then, the 2011 Census may be used, raising questions about changed population distribution."
+      },
+      {
+        "question": "What does Gerrymandering mean?",
+        "answer": "Gerrymandering means deliberately manipulating constituency boundaries to give a political advantage to a particular party or group."
+      },
+      {
+        "question": "Does delimitation affect reserved constituencies?",
+        "answer": "Yes. The proposed process also involves redetermining constituencies reserved for Scheduled Castes and Scheduled Tribes using the relevant Census data."
+      },
+      {
+        "question": "Why are people questioning the link between women's reservation and delimitation?",
+        "answer": "Some critics support women's reservation but question why its implementation is being linked to a wider delimitation exercise rather than being addressed through a clear and timely process."
+      },
+      {
+        "question": "Can citizens raise objections to new constituency boundaries?",
+        "answer": "The proposed process provides for draft reports, public sittings and the receipt of proposals before final orders are issued. Citizens should examine the official process and notices to understand how objections can be submitted."
+      }
+    ],
+    "mr": [
+      {
+        "question": "२०२६ च्या मतदारसंघ पुनर्रचनेबाबत मुख्य चिंता कोणती आहे?",
+        "answer": "राज्यांमधील प्रत्येक नागरिकामागे मिळणाऱ्या प्रतिनिधित्वातील असमानता, जुन्या जनगणनेचा वापर, संघराज्यीय संतुलन, संसदेचे कामकाज आणि मतदारसंघांच्या सीमा निश्चित करण्यातील पारदर्शकता या मुख्य चिंता आहेत."
+      },
+      {
+        "question": "दक्षिण भारतातील राज्यांचा लोकसभेतील जागांचा वाटा आपोआप कमी होणार आहे का?",
+        "answer": "नाही. २०२६ च्या प्रस्तावानुसार प्रत्येक राज्याच्या जागांमध्ये ५० टक्के वाढ करताना २०५१ पर्यंत सध्याचा तुलनात्मक जागावाट्याचा हिस्सा कायम ठेवण्याची तरतूद आहे. मात्र, जुन्या जागावाटपामुळे वेगवेगळ्या राज्यांमध्ये प्रत्येक नागरिकामागे मिळणारे प्रतिनिधित्व असमान राहू शकते."
+      },
+      {
+        "question": "दक्षिण भारतीय राज्यांना मतदारसंघ पुनर्रचनेबाबत चिंता का आहे?",
+        "answer": "लोकसंख्या नियंत्रणात यशस्वी झालेल्या राज्यांना राष्ट्रीय धोरणनिर्मितीमध्ये योग्य राजकीय प्रतिनिधित्व मिळेल का आणि दीर्घकालीन राजकीय संतुलन टिकेल का, याबाबत दक्षिण भारतीय राज्यांनी चिंता व्यक्त केली आहे."
+      },
+      {
+        "question": "महाराष्ट्रावर काय परिणाम होऊ शकतो?",
+        "answer": "प्रस्तावानुसार महाराष्ट्रातील लोकसभा आणि विधानसभा जागांमध्ये ५० टक्के वाढ होऊ शकते. वैयक्तिक मतदारसंघांच्या सीमा देखील बदलल्या जाऊ शकतात. जिल्हानिहाय नेमका परिणाम आयोगाच्या अंतिम निर्णयांवर अवलंबून असेल."
+      },
+      {
+        "question": "२०११ ची जनगणना महत्त्वाचा मुद्दा का आहे?",
+        "answer": "दुरुस्ती लागू होताना उपलब्ध असलेल्या नवीनतम प्रकाशित जनगणनेचा आधार घेतला जाणार आहे. त्यावेळी २०२७ च्या जनगणनेची आकडेवारी प्रसिद्ध झालेली नसेल, तर २०११ च्या जनगणनेचा वापर होऊ शकतो. त्यामुळे बदललेल्या लोकसंख्येचे योग्य प्रतिनिधित्व होईल का, हा प्रश्न निर्माण होतो."
+      },
+      {
+        "question": "Gerrymandering म्हणजे काय?",
+        "answer": "एखाद्या विशिष्ट राजकीय पक्षाला किंवा गटाला निवडणुकीत फायदा मिळावा यासाठी मतदारसंघांच्या सीमा हेतुपुरस्सर बदलण्याला Gerrymandering म्हणतात."
+      },
+      {
+        "question": "मतदारसंघ पुनर्रचनेचा राखीव मतदारसंघांवर परिणाम होऊ शकतो का?",
+        "answer": "होय. प्रस्तावित प्रक्रियेत संबंधित जनगणनेच्या आकडेवारीनुसार अनुसूचित जाती आणि अनुसूचित जमातींसाठी राखीव मतदारसंघांची पुनर्रचना करण्याची तरतूद आहे."
+      },
+      {
+        "question": "महिला आरक्षण आणि मतदारसंघ पुनर्रचनेची सांगड का प्रश्नांकित केली जात आहे?",
+        "answer": "काही टीकाकार महिला आरक्षणाचे समर्थन करतात; मात्र त्याची अंमलबजावणी व्यापक मतदारसंघ पुनर्रचनेशी जोडण्याऐवजी स्पष्ट आणि वेळेत पूर्ण होणाऱ्या प्रक्रियेद्वारे का केली जात नाही, असा प्रश्न उपस्थित करतात."
+      },
+      {
+        "question": "नवीन मतदारसंघांच्या सीमांबाबत नागरिक हरकत नोंदवू शकतात का?",
+        "answer": "प्रस्तावित प्रक्रियेमध्ये प्रारूप अहवाल, सार्वजनिक सुनावणी आणि सूचना स्वीकारण्याची तरतूद आहे. हरकत कशी नोंदवायची यासाठी नागरिकांनी अधिकृत अधिसूचना आणि प्रक्रियेची माहिती तपासणे आवश्यक आहे."
+      }
+    ]
+  },
+  "mcqs": {
+    "en": [
+      {
+        "question": "Which Census is the existing basis for the inter-state allocation of Lok Sabha seats?",
+        "options": [
+          "1951 Census",
+          "1971 Census",
+          "2001 Census",
+          "2011 Census"
+        ],
+        "answer": "1971 Census"
+      },
+      {
+        "question": "Until which year does the 2026 proposal seek to preserve the relative share of states in Lok Sabha seats?",
+        "options": [
+          "2031",
+          "2041",
+          "2051",
+          "2061"
+        ],
+        "answer": "2051"
+      },
+      {
+        "question": "What is the proposed increase in Lok Sabha and State Assembly seats?",
+        "options": [
+          "10%",
+          "25%",
+          "50%",
+          "100%"
+        ],
+        "answer": "50%"
+      },
+      {
+        "question": "What is Gerrymandering?",
+        "options": [
+          "Conducting a national Census",
+          "Manipulating constituency boundaries for political advantage",
+          "Increasing the number of voters",
+          "Introducing electronic voting"
+        ],
+        "answer": "Manipulating constituency boundaries for political advantage"
+      },
+      {
+        "question": "Which Article of the Indian Constitution deals with readjustment of representation after each Census?",
+        "options": [
+          "Article 32",
+          "Article 82",
+          "Article 110",
+          "Article 356"
+        ],
+        "answer": "Article 82"
+      },
+      {
+        "question": "Which constitutional amendment introduced one-third reservation for women in Lok Sabha and State Assemblies?",
+        "options": [
+          "103rd Amendment",
+          "104th Amendment",
+          "105th Amendment",
+          "106th Amendment"
+        ],
+        "answer": "106th Amendment"
+      }
+    ],
+    "mr": [
+      {
+        "question": "लोकसभेतील राज्यांच्या सध्याच्या जागावाटपाचा आधार कोणती जनगणना आहे?",
+        "options": [
+          "१९५१ ची जनगणना",
+          "१९७१ ची जनगणना",
+          "२००१ ची जनगणना",
+          "२०११ ची जनगणना"
+        ],
+        "answer": "१९७१ ची जनगणना"
+      },
+      {
+        "question": "२०२६ च्या प्रस्तावानुसार राज्यांचा लोकसभेतील तुलनात्मक जागावाट्याचा हिस्सा कोणत्या वर्षापर्यंत कायम ठेवण्याचा प्रस्ताव आहे?",
+        "options": [
+          "२०३१",
+          "२०४१",
+          "२०५१",
+          "२०६१"
+        ],
+        "answer": "२०५१"
+      },
+      {
+        "question": "लोकसभा आणि विधानसभा जागांमध्ये किती टक्के वाढ प्रस्तावित आहे?",
+        "options": [
+          "१० टक्के",
+          "२५ टक्के",
+          "५० टक्के",
+          "१०० टक्के"
+        ],
+        "answer": "५० टक्के"
+      },
+      {
+        "question": "Gerrymandering म्हणजे काय?",
+        "options": [
+          "राष्ट्रीय जनगणना करणे",
+          "राजकीय फायद्यासाठी मतदारसंघांच्या सीमा बदलणे",
+          "मतदारांची संख्या वाढवणे",
+          "इलेक्ट्रॉनिक मतदान सुरू करणे"
+        ],
+        "answer": "राजकीय फायद्यासाठी मतदारसंघांच्या सीमा बदलणे"
+      },
+      {
+        "question": "भारतीय संविधानातील कोणते कलम जनगणनेनंतर प्रतिनिधित्वाच्या पुनर्रचनेशी संबंधित आहे?",
+        "options": [
+          "अनुच्छेद ३२",
+          "अनुच्छेद ८२",
+          "अनुच्छेद ११०",
+          "अनुच्छेद ३५६"
+        ],
+        "answer": "अनुच्छेद ८२"
+      },
+      {
+        "question": "लोकसभा आणि राज्य विधानसभांमध्ये महिलांसाठी एकतृतीयांश आरक्षण कोणत्या घटनादुरुस्तीने आणले?",
+        "options": [
+          "१०३ वी घटनादुरुस्ती",
+          "१०४ वी घटनादुरुस्ती",
+          "१०५ वी घटनादुरुस्ती",
+          "१०६ वी घटनादुरुस्ती"
+        ],
+        "answer": "१०६ वी घटनादुरुस्ती"
+      }
+    ]
+  },
+  "source": {
+    "name": "PRS Legislative Research",
+    "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+  },
+  "lastVerified": "2026-12-03",
+  "verified": true,
+  "relatedSlugs": [],
+  "keywords": [
+    "Delimitation 2026",
+    "मतदारसंघ पुनर्रचना",
+    "Indian Democracy",
+    "भारतीय लोकशाही",
+    "Federalism in India",
+    "संघराज्य व्यवस्था",
+    "South India Representation",
+    "दक्षिण भारताचे प्रतिनिधित्व",
+    "Maharashtra Delimitation",
+    "महाराष्ट्र मतदारसंघ पुनर्रचना",
+    "Lok Sabha Seats",
+    "लोकसभेच्या जागा",
+    "2011 Census",
+    "1971 Census",
+    "Gerrymandering",
+    "Women Reservation",
+    "महिला आरक्षण",
+    "Political Representation",
+    "राजकीय प्रतिनिधित्व",
+    "Social Justice",
+    "सामाजिक न्याय",
+    "Indian Constitution",
+    "भारतीय राज्यघटना"
+  ]
+},
 ]
 
 const cleanSourceText = (value) => String(value || '').replace(/<br\s*\/?\s*>/gi, '\n').replace(/<li\b[^>]*>/gi, '• ').replace(/<\/li\s*>/gi, '\n').replace(/<\/p\s*>/gi, '\n\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim()
