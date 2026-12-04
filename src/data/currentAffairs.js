@@ -8,7 +8,7 @@ const curatedCurrentAffairs = [
     title: 'Two-Child Norm and Indian Constitution: Supreme Court Seeks Reconsideration',
     summary: 'The Supreme Court has referred the 2003 Javed judgment on the two-child disqualification for local body elections to a larger bench for reconsideration.',
     icon: 'SC', content: [
-      { heading: 'What happened', paragraphs: ['On 4 November 2026, the Supreme Court referred the question of the two-child disqualification for local body elections to a larger bench, asking it to reconsider the 2003 Javed judgment. The reference means the legal question is under reconsideration; it is not a final ruling overturning that judgment.'] },
+      { heading: 'What happened', paragraphs: ['On 4 November 2026, the Supreme Court referred the question of the two-child disqualification for local body elections to a larger bench, asking it to reconsider the 2003 Javed judgment. The reference means the legal question is under reconsideration; it is not a final ruling overturning that judgment. In this appeal, the Court also stayed the High Court order that had set aside the appellant’s election, allowing her to continue as Sarpanch until disposal of the civil appeal. This is interim, case-specific relief.'] },
       { heading: 'Constitutional connection', paragraphs: ['The existing explainer connects the issue to equality and personal liberty under Articles 14 and 21. The constitutional questions concern how the disqualification operates and the rights arguments raised around it.'] },
     ], relatedArticles: ['14', '21'], seo: { description: 'The Supreme Court has referred the two-child norm disqualification question to a larger bench for reconsideration. Read the constitutional context.' },
   },
@@ -1360,10 +1360,109 @@ const curatedOnlyStories = curatedCurrentAffairs
     migration: record,
   }))
 
+const delimitationStatus = {
+  en: {
+    heading: 'Parliamentary status as of 4 December 2026',
+    paragraphs: [
+      'The Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026 were passed by the Lok Sabha on 1 December and by the Rajya Sabha on 3 December 2026. The Constitution amendment remains subject to ratification by at least half of the State Legislatures under Article 368 and Presidential assent. The related Delimitation Bill also requires assent and commencement under its terms. As of 4 December, these are bills passed by Parliament; the proposed delimitation exercise and constituency changes have not taken effect.',
+      'The earlier April 2026 package was not passed and was withdrawn when the replacement bills were introduced. This status update distinguishes parliamentary passage from enactment and commencement; the analysis below describes the proposals rather than rules already in force.',
+    ],
+  },
+  mr: {
+    heading: '४ डिसेंबर २०२६ रोजीची संसदीय स्थिती',
+    paragraphs: [
+      'संविधान (१३२ वी दुरुस्ती) विधेयक, २०२६ आणि मतदारसंघ पुनर्रचना (दुसरे) विधेयक, २०२६ ही विधेयके १ डिसेंबर रोजी लोकसभेत आणि ३ डिसेंबर २०२६ रोजी राज्यसभेत मंजूर झाली. संविधान दुरुस्तीला अनुच्छेद ३६८ नुसार किमान निम्म्या राज्य विधानमंडळांची मान्यता आणि राष्ट्रपतींची संमती आवश्यक आहे. संबंधित मतदारसंघ पुनर्रचना विधेयकालाही त्यातील तरतुदींनुसार संमती व अंमलबजावणीची अधिसूचना आवश्यक आहे. ४ डिसेंबर रोजी ही संसदेने मंजूर केलेली विधेयके आहेत; प्रस्तावित पुनर्रचना आणि मतदारसंघांतील बदल अद्याप लागू झालेले नाहीत.',
+      'एप्रिल २०२६ मधील आधीचा विधेयक-संच मंजूर झाला नव्हता आणि नवीन विधेयके मांडताना तो मागे घेण्यात आला. हा अद्यतन संसदीय मंजुरी, कायदा म्हणून अधिनियमन आणि अंमलबजावणी यांतील फरक स्पष्ट करतो; खालील विश्लेषण प्रस्तावांबद्दल आहे, आधीच लागू नियमांबद्दल नाही.',
+    ],
+  },
+}
+
 export const currentAffairs = [...migratedStories, ...curatedOnlyStories].map((story) => {
   const record = migratedBySlug.get(story.slug)
-  const sourceTranslations = record || story.migration
-  return sourceTranslations ? { ...story, sourceTranslations, contentEn: localizedSections(sourceTranslations, 'en'), contentMr: localizedSections(sourceTranslations, 'mr') } : story
+  let sourceTranslations = record || story.migration
+  if (!sourceTranslations) return story
+  let contentEn = localizedSections(sourceTranslations, 'en')
+  let contentMr = localizedSections(sourceTranslations, 'mr')
+  let updatedAt = story.updatedAt
+  let introduction = story.introduction
+  let sources = story.sources
+  if (story.slug === 'maharashtra-drought-situation-administration-review-2026') {
+    sources = [
+      {
+        title: 'Loksatta: Revenue officials instructed to remain at headquarters during drought response',
+        url: 'https://www.loksatta.com/mumbai/drought-relief-action-revenue-officers-headquarters-rule-2026-zws-70-6283608/',
+      },
+    ]
+    updatedAt = '2026-12-04'
+  }
+  if (story.slug === 'save-sahyadri-western-ghats-esa-draft-notification-2026') {
+    sources = [
+      ...(story.sources || []).filter((source) => source.url !== 'https://egazette.gov.in/WriteReadData/2026/274876.pdf' && source.url !== 'https://moef.gov.in/storage/tender/1785309786.pdf'),
+      { title: 'Gazette of India: Draft Western Ghats ESA Notification S.O. 4106(E), 27 July 2026', url: 'https://egazette.gov.in/WriteReadData/2026/274876.pdf' },
+    ]
+    updatedAt = '2026-12-04'
+  }
+  if (story.slug === 'save-bhimashankar-saidongar-karjat-tree-felling-2026') {
+    sources = [
+      ...(story.sources || []),
+      { title: 'MoEFCC Advisory Committee minutes, 8 May 2026: Saidongar-I Karjat forest diversion and compensatory afforestation land', url: 'https://parivesh.nic.in/publicdocument/MOM_APPROVAL_DOCUMENT/Mom_FC_MOM_AC_969417_2026.pdf' },
+    ]
+  }
+  if (story.slug === 'shaktipeeth-expressway-land-acquisition-farmers-protests-maharashtra') {
+    sources = [
+      ...(story.sources || []),
+      { title: 'Sangli District Administration: Maharashtra Shaktipeeth Expressway survey notice (30 June 2026)', url: 'https://sangli.nic.in/en/notice/maharashtra-shaktipeeth-expressway/' },
+    ]
+  }
+  if (story.slug === 'vadhvan-port-palghar-land-acquisition-fisherfolk-environment') {
+    sources = [
+      ...(story.sources || []),
+      { title: 'Jawaharlal Nehru Port Authority: Vadhvan Port project and approvals', url: 'https://www.jnport.gov.in/index.php/page/vadhvan-port/Yk83c1pmQUZsRHB3Y2VnNFRGelRkUT09' },
+    ]
+  }
+  if (story.slug === 'two-child-norm-supreme-court-larger-bench-2026') {
+    sources = [
+      ...(story.sources || []),
+      { title: 'Supreme Court of India: 4 November 2026 judgment referring the Javed precedent to a larger Bench', url: 'https://www.sci.gov.in/sci-get-pdf/?diary_no=588982025&from=latest_judgements_order&order_date=2026-11-04&type=j' },
+    ]
+  }
+  if (story.slug === 'right-to-protest-public-order-india') {
+    sources = [
+      ...(story.sources || []),
+      { title: 'Supreme Court of India: M.A. Baby v. Union of India, order dated 3 November 2026', url: 'https://api.sci.gov.in/supremecourt/2026/63560/63560_2026_1_36_75609_Order_03-Nov-2026.pdf' },
+      { title: 'Delhi Police: Standing Order de-notifying Jantar Mantar as a protest site, 11 October 2026', url: 'https://delhipolice.mha.gov.in/assets/img/2968_SO%20on%20Holding%20of%20Protest.pdf' },
+    ]
+  }
+  if (story.slug === 'delimitation-2026-india-democracy-federalism-concerns') {
+    sourceTranslations = {
+      ...sourceTranslations,
+      updatedAt: '2026-12-04',
+      lastVerified: '2026-12-04',
+      verified: true,
+      introduction: {
+        en: 'Parliament has passed the linked 2026 delimitation bills in both Houses. The constitutional amendment still requires State ratification and Presidential assent, and the proposed constituency changes are not yet in force. This guide explains the proposals and the questions they raise.',
+        mr: '२०२६ मधील संबंधित मतदारसंघ पुनर्रचना विधेयकांना संसदेच्या दोन्ही सभागृहांनी मंजुरी दिली आहे. संविधान दुरुस्तीला अद्याप राज्यांची मान्यता आणि राष्ट्रपतींची संमती आवश्यक आहे; प्रस्तावित मतदारसंघ बदल लागू झालेले नाहीत. या मार्गदर्शकात प्रस्ताव आणि त्यांमुळे निर्माण झालेले प्रश्न स्पष्ट केले आहेत.',
+      },
+    }
+    const statusSources = [
+      { title: 'Press Information Bureau: Parliament passes the three bills', url: 'https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2345197&lang=2&reg=48' },
+      { title: 'PRS Legislative Research: Delimitation (Second) Bill, 2026 tracker', url: 'https://prsindia.org/billtrack/the-delimitation-second-bill-2026' },
+      { title: 'Constitution of India, Article 368 (Legislative Department)', url: 'https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf' },
+    ]
+    contentEn = [{ ...delimitationStatus.en, paragraphs: delimitationStatus.en.paragraphs }, ...contentEn]
+    contentMr = [{ ...delimitationStatus.mr, paragraphs: delimitationStatus.mr.paragraphs }, ...contentMr]
+    story = {
+      ...story,
+      updatedAt: '2026-12-04',
+      introduction: sourceTranslations.introduction.en,
+      content: [{ ...delimitationStatus.en }, ...(story.content || [])],
+      sources: [...(story.sources || []), ...statusSources],
+    }
+    updatedAt = '2026-12-04'
+    introduction = sourceTranslations.introduction.en
+    sources = story.sources
+  }
+  return { ...story, updatedAt, introduction, sources, sourceTranslations, contentEn, contentMr }
 })
 export const getCurrentAffairBySlug = (slug) => currentAffairs.find((story) => story.slug === slug) || null
 export const currentAffairsPath = (slug) => `/current-affairs/${slug}`

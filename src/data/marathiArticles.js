@@ -33,6 +33,12 @@ const marathiCategories = {
   'Emergency Provisions': 'आणीबाणीच्या तरतुदी',
 }
 
+const articleContentAddenda = {
+  '20': 'या तीन खंडांमधून वेगवेगळ्या धोक्यांपासून संरक्षण मिळते: पूर्वलक्षी फौजदारी जबाबदारी किंवा अधिक शिक्षा, त्याच गुन्ह्यासाठी पुन्हा खटला व शिक्षा, आणि स्वतःविरुद्ध साक्ष देण्याची सक्ती. प्रत्येक संरक्षणाचा नेमका उपयोग घटनात्मक शब्दरचना आणि प्रकरणातील परिस्थितीवर अवलंबून असतो.',
+  '24': 'अनुच्छेद २४ मधील घटनात्मक मनाई त्याच्या स्वतःच्या शब्दांत समजून घ्यावी. बालमजुरीविषयक संसदीय कायदा स्वतंत्र वैधानिक चौकट देतो; त्यामुळे अनुच्छेदातील मजकूर आणि लागू अधिनियमातील व्यापक व्याख्या, नियम व अपवाद यांतील फरक लक्षात घ्यावा.',
+  '51A': 'अनुच्छेद 51A मध्ये महिलांच्या प्रतिष्ठेचा आदर, पर्यावरण, वैज्ञानिक दृष्टिकोन, सार्वजनिक मालमत्ता आणि शिक्षण यांसह अकरा खंड आहेत. प्रत्येक कर्तव्यभंगासाठी हा अनुच्छेद स्वतः सर्वसाधारण फौजदारी शिक्षा ठरवत नाही; विशिष्ट कर्तव्याला लागू कायद्याद्वारे प्रभाव दिला जाऊ शकतो.',
+}
+
 export const localizedArticle = (article, language) => {
   if (!article) return article
   if (language !== 'mr') return article
@@ -46,7 +52,7 @@ export const localizedArticle = (article, language) => {
     category: marathiCategories[article.category] || article.category,
     summary: manual.summary || migrated.verySimple?.mr || article.summary,
     introduction: migrated.verySimple?.mr || manual.introduction || article.introduction,
-    content: migrated.simpleExplanation?.mr || manual.content || article.content,
+    content: [migrated.simpleExplanation?.mr || manual.content || article.content, articleContentAddenda[article.number]].filter(Boolean).join('\n\n'),
     example: migrated.example?.mr || '',
     constitutionalText: migrated.officialText?.verified ? migrated.officialText.mr : article.constitutionalText,
     migrationSections: migrated.seoSections?.mr || [],

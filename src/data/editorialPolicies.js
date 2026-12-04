@@ -44,6 +44,19 @@ export const editorialPolicies = {
         },
       },
       {
+        title: { en: 'Editorial responsibility', mr: 'संपादकीय जबाबदारी' },
+        paragraphs: {
+          en: [
+            'MySamvidhan’s editorial team is responsible for preparing and maintaining the educational material published on this website. Individual contributors are not currently named on article pages, and the website does not claim professional legal credentials for its editors or contributors.',
+            'Readers can use the Contact page to report a factual error, a broken source or a translation that changes the meaning. The correction process and its limits are described in the Corrections Policy.',
+          ],
+          mr: [
+            'या संकेतस्थळावर प्रकाशित होणारी शैक्षणिक सामग्री तयार करणे आणि अद्ययावत ठेवणे ही MySamvidhan च्या संपादकीय टीमची जबाबदारी आहे. सध्या लेखांच्या पृष्ठांवर स्वतंत्र योगदानकर्त्यांची नावे दिलेली नाहीत आणि संपादक किंवा योगदानकर्त्यांकडे व्यावसायिक कायदेशीर पात्रता असल्याचा दावा संकेतस्थळ करत नाही.',
+            'तथ्यदोष, न चालणारा स्रोतदुवा किंवा अर्थ बदलणारे भाषांतर आढळल्यास वाचक संपर्क पृष्ठाद्वारे कळवू शकतात. दुरुस्तीची प्रक्रिया आणि मर्यादा दुरुस्ती धोरणात दिल्या आहेत.',
+          ],
+        },
+      },
+      {
         title: { en: 'Updates and limitations', mr: 'अद्यतने आणि मर्यादा' },
         paragraphs: {
           en: [

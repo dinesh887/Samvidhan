@@ -727,9 +727,9 @@ export const migratedCurrentAffairs = [
     },
     "source": {
       "title": "Ministry of Environment, Forest and Climate Change — Draft Notification of Western Ghats Ecologically Sensitive Area dated 27 July 2026",
-      "url": "https://moef.gov.in/storage/tender/1785309786.pdf"
+      "url": "https://egazette.gov.in/WriteReadData/2026/274876.pdf"
     },
-    "lastVerified": "2026-09-25",
+    "lastVerified": "2026-12-04",
     "verified": false,
     "relatedIds": [
       "324",
@@ -2372,8 +2372,8 @@ export const migratedCurrentAffairs = [
     "categoryMr": "राज्यशास्त्र आणि भारतीय संविधान",
     "date": "2026-11-05",
     "introduction": {
-      "en": "On November 4, 2026, the Supreme Court of India made important observations regarding laws that disqualify individuals with more than two children from contesting local body elections. While hearing the case of Mangala Bhimrao Ingle, a former Sarpanch of Kakoda Gram Panchayat in Maharashtra, the Court observed that the demographic circumstances supporting such restrictions have changed significantly. The Court referred the 2003 judgment in Javed v. State of Haryana to a larger bench for reconsideration.",
-      "mr": "४ नोव्हेंबर २०२६ रोजी भारताच्या सर्वोच्च न्यायालयाने दोनपेक्षा अधिक अपत्ये असलेल्या व्यक्तींना स्थानिक स्वराज्य संस्थांच्या निवडणुका लढवण्यास अपात्र ठरवणाऱ्या कायद्यांबाबत महत्त्वपूर्ण निरीक्षण नोंदवले. महाराष्ट्रातील काकोडा ग्रामपंचायतीच्या माजी सरपंच मंगला भीमराव इंगळे यांच्या प्रकरणाची सुनावणी करताना न्यायालयाने असे नमूद केले की, अशा निर्बंधांचा आधार असलेल्या लोकसंख्याविषयक परिस्थितीत मोठे बदल झाले आहेत. त्यामुळे २००३ मधील Javed v. State of Haryana या निर्णयाचा पुनर्विचार करण्यासाठी प्रकरण मोठ्या खंडपीठाकडे पाठवण्यात आले."
+      "en": "On November 4, 2026, the Supreme Court of India made important observations regarding laws that disqualify individuals with more than two children from contesting local body elections. While hearing the case of Mangala Bhimrao Ingle, a former Sarpanch of Kakoda Gram Panchayat in Maharashtra, the Court observed that the demographic circumstances supporting such restrictions have changed significantly. The Court referred the 2003 judgment in Javed v. State of Haryana to a larger bench for reconsideration. It also stayed the High Court order setting aside Ingle’s election, allowing her to continue as Sarpanch until disposal of the civil appeal; this is interim, case-specific relief.",
+      "mr": "४ नोव्हेंबर २०२६ रोजी भारताच्या सर्वोच्च न्यायालयाने दोनपेक्षा अधिक अपत्ये असलेल्या व्यक्तींना स्थानिक स्वराज्य संस्थांच्या निवडणुका लढवण्यास अपात्र ठरवणाऱ्या कायद्यांबाबत महत्त्वपूर्ण निरीक्षण नोंदवले. महाराष्ट्रातील काकोडा ग्रामपंचायतीच्या माजी सरपंच मंगला भीमराव इंगळे यांच्या प्रकरणाची सुनावणी करताना न्यायालयाने असे नमूद केले की, अशा निर्बंधांचा आधार असलेल्या लोकसंख्याविषयक परिस्थितीत मोठे बदल झाले आहेत. त्यामुळे २००३ मधील Javed v. State of Haryana या निर्णयाचा पुनर्विचार करण्यासाठी प्रकरण मोठ्या खंडपीठाकडे पाठवण्यात आले. न्यायालयाने इंगळे यांची निवड रद्द करणाऱ्या उच्च न्यायालयाच्या आदेशालाही स्थगिती देऊन दिवाणी अपील निकाली निघेपर्यंत त्यांना सरपंचपदी राहू दिले; हा दिलासा अंतरिम व या प्रकरणापुरता आहे."
     },
     "simpleExplanation": {
       "en": "Some Indian states have laws that disqualify candidates with more than two children from contesting local body elections. These restrictions were introduced with the objective of controlling population growth. The Supreme Court has now questioned whether the original reasoning remains relevant because India’s Total Fertility Rate has declined. The Court has referred the earlier Javed judgment to a larger bench. It has not yet declared all two-child disqualification laws unconstitutional.",

@@ -1,13 +1,13 @@
 # H1 Heading Audit
 
 - Audit method: inspected the emitted HTML file that the production build serves for each sitemap route.
-- Total pages audited: 89
-- Pages with exactly one visible H1: 89
+- Total pages audited: 90
+- Pages with exactly one visible H1: 90
 - Pages still missing H1: 0
 - Pages with multiple H1 headings: 0
 - Pages with incorrect dynamic titles: 0
 - Build result: PASS
-- Coverage note: this audit covers the 89 routes in the current local generated sitemap. Search Console coverage was not checked in this run.
+- Coverage note: this audit covers the 90 routes in the current local generated sitemap. Search Console coverage was not checked in this run.
 
 ## Pages missing H1
 
@@ -32,6 +32,7 @@
 | /fundamental-duties | 1 | Fundamental Duties of Indian Citizens |
 | /directive-principles | 1 | Directive Principles of State Policy |
 | /amendments | 1 | Constitutional Amendments of India |
+| /preamble | 1 | The Preamble of theIndian Constitution |
 | /quiz | 1 | How Well Do You Know India? |
 | /faq | 1 | Frequently Asked Questions |
 | /learn | 1 | Learn Indian Constitution |

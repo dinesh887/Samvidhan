@@ -52,6 +52,12 @@ export default function QuizCard({ question, index, total, selected, onSelect, s
         })}
       </div>
 
+      {showResult && question.explanation && (
+        <p lang={language} className="mt-5 rounded-xl bg-navy/5 px-4 py-3 text-sm leading-relaxed text-ink/80 dark:bg-white/[0.06] dark:text-ink-dark/80">
+          {pick(question.explanation)}
+        </p>
+      )}
+
       {showResult && question.resource && (
         <Link
           to={question.resource.to}

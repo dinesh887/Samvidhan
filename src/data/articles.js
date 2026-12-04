@@ -1523,6 +1523,12 @@ const categoryDetails = {
   historical: { part: 'I', category: 'Historical Provisions' },
 }
 
+const articleContentAddenda = {
+  '20': 'The three clauses address different risks: retrospective criminal liability and punishment, a second prosecution and punishment for the same offence, and compelled self-incrimination. The exact application of each safeguard depends on its constitutional wording and the facts of the proceeding.',
+  '24': 'Article 24 states the constitutional prohibition in its own terms. Parliament’s child-labour legislation provides a separate statutory framework, so readers should distinguish the Article’s wording from the broader definitions, rules and exceptions under the applicable Act.',
+  '51A': 'Article 51A contains eleven clauses, including duties concerning women’s dignity, the environment, scientific temper, public property and education. The Article itself does not prescribe a general criminal penalty for every breach; a particular duty may be given effect through applicable legislation.',
+}
+
 export const articles = existingArticles.map((source) => {
   // Accept both the legacy article shape and migrated bilingual records.
   const number = source.number || source.id
@@ -1541,7 +1547,7 @@ export const articles = existingArticles.map((source) => {
   return {
     ...article,
     migrated,
-    content: article.content || migrated.simpleExplanation?.en || '',
+    content: [article.content || migrated.simpleExplanation?.en || '', articleContentAddenda[number]].filter(Boolean).join('\n\n'),
     introduction: article.introduction || migrated.verySimple?.en || '',
     example: migrated.example?.en || '',
     migrationSections: migrated.seoSections?.en || [],
