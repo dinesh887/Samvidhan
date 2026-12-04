@@ -314,7 +314,7 @@ const curatedCurrentAffairs = [
     "mr": "समजा बंदरासाठी प्रस्तावित रस्ता किंवा रेल्वे मार्ग एखाद्या शेतातून जात असेल, तर त्या कुटुंबाला जमीन गमावणे, शेतापर्यंत पोहोचण्यात अडचणी किंवा उत्पन्नात बदल यांचा सामना करावा लागू शकतो. बांधकामामुळे मासेमारी क्षेत्र किंवा किनारपट्टीवरील संसाधनांवर परिणाम होण्याची शक्यता असल्यास मच्छीमार कुटुंबांनाही उपजीविकेची चिंता होऊ शकते. प्रकल्प यंत्रणेने अधिग्रहण प्रक्रिया, भरपाई, संरक्षणात्मक उपाय आणि नागरिकांना चिंता मांडण्याचे मार्ग स्पष्ट करणे आवश्यक आहे."
   },
   "content": {
-    "en": "The Vadhvan Port project is proposed near Dahanu in Palghar district as a major port-development initiative. Discussions about the project include port capacity, transport connectivity, land requirements and regional economic development. At the same time, local communities have raised questions about its effects on land, coastal ecosystems, fishing, farming and existing livelihoods.\n\nOpposition has involved residents, farmers, fishing communities, tribal groups and organisations. Protesters have raised concerns about displacement, disruption of livelihoods, environmental damage and whether local communities have been adequately consulted. These are concerns and claims raised by residents and campaigners; specific impacts and approval status should be checked against official records and environmental documents.\n\nReports in November 2026 describe renewed protests in the Vadhvan area. On November 19, residents reportedly blocked trucks transporting soil and stones for land-filling activity near Tighare Pada. The report said around 25 protesters were detained following police intervention. This indicates opposition to particular activities, but does not by itself establish the status of all construction components or land parcels.\n\nThe port requires supporting connectivity. Land acquisition and compensation processes associated with road and rail links may affect agricultural land, properties, access routes and people whose income depends on those resources. Project environmental documentation identifies potential impacts associated with land acquisition and construction, including agricultural land, land plots, structures, livelihoods, trees, crops and community resources. The precise impact on an individual household must be assessed through relevant documents and records.\n\nCoastal and marine impacts are also a concern. Fishing communities may be concerned about access to fishing grounds, habitat changes and construction impacts. Environmental review, monitoring, mitigation plans and transparent disclosure are important to assess and manage such effects.\n\nLand acquisition is not a single step. Surveys, notifications, compensation determination, objections, ownership or inheritance verification and possession are distinct stages depending on the law and project component. A survey, protest, preliminary work or compensation camp should not be treated as proof that all acquisition or construction is complete.\n\nThe public debate therefore includes how decisions are made, how affected people are consulted, whether compensation and rehabilitation processes are accessible, what environmental safeguards exist and how the cumulative effects of multiple projects in the Palghar region are considered. Public participation, accurate disclosure and accountability matter when large projects affect land and livelihoods.",
+    "en": "The Vadhvan Port project is proposed near Dahanu in Palghar district as a major port-development initiative. Discussions about the project include port capacity, transport connectivity, land requirements and regional economic development. At the same time, local communities have raised questions about its effects on land, coastal ecosystems, fishing, farming and existing livelihoods.\n\nOpposition has involved residents, farmers, fishing communities, tribal groups and organisations. Protesters have raised concerns about displacement, disruption of livelihoods, environmental damage and whether local communities have been adequately consulted. These are concerns and claims raised by residents and campaigners; specific impacts and approval status should be checked against official records and environmental documents.\n\nReports in November 2026 describe renewed protests in the Vadhvan area. On November 19, residents reportedly blocked trucks transporting soil and stones for land-filling activity near Tighare Pada. The report said protesters were detained following police intervention. This indicates opposition to particular activities, but does not by itself establish the status of all construction components or land parcels.\n\nThe port requires supporting connectivity. Land acquisition and compensation processes associated with road and rail links may affect agricultural land, properties, access routes and people whose income depends on those resources. Project environmental documentation identifies potential impacts associated with land acquisition and construction, including agricultural land, land plots, structures, livelihoods, trees, crops and community resources. The precise impact on an individual household must be assessed through relevant documents and records.\n\nCoastal and marine impacts are also a concern. Fishing communities may be concerned about access to fishing grounds, habitat changes and construction impacts. Environmental review, monitoring, mitigation plans and transparent disclosure are important to assess and manage such effects.\n\nLand acquisition is not a single step. Surveys, notifications, compensation determination, objections, ownership or inheritance verification and possession are distinct stages depending on the law and project component. A survey, protest, preliminary work or compensation camp should not be treated as proof that all acquisition or construction is complete.\n\nThe public debate therefore includes how decisions are made, how affected people are consulted, whether compensation and rehabilitation processes are accessible, what environmental safeguards exist and how the cumulative effects of multiple projects in the Palghar region are considered. Public participation, accurate disclosure and accountability matter when large projects affect land and livelihoods.",
     "mr": "पालघर जिल्ह्यातील डहाणू परिसरात वाढवण बंदर हा मोठा बंदर विकास प्रकल्प प्रस्तावित आहे. बंदराची क्षमता, वाहतूक संपर्क, जमिनीची आवश्यकता आणि प्रादेशिक आर्थिक विकास या संदर्भात या प्रकल्पाची चर्चा होत आहे. त्याच वेळी, स्थानिक समुदायांनी जमीन, किनारपट्टीवरील परिसंस्था, मासेमारी, शेती आणि विद्यमान उपजीविकेवर होणाऱ्या परिणामांबाबत प्रश्न उपस्थित केले आहेत.\n\nया प्रकल्पाला विरोध करणाऱ्या आंदोलनांमध्ये स्थानिक नागरिक, शेतकरी, मच्छीमार समुदाय, आदिवासी गट आणि विविध संघटनांचा सहभाग असल्याचे वृत्त आहे. विस्थापन, उपजीविकेतील व्यत्यय, पर्यावरणीय हानी आणि स्थानिक समुदायांशी पुरेशी सल्लामसलत झाली आहे का, याबाबत आंदोलकांनी चिंता व्यक्त केली आहे. हे नागरिक आणि आंदोलनकर्त्यांनी मांडलेले मुद्दे आहेत; प्रत्यक्ष परिणाम आणि मंजुरींची स्थिती अधिकृत अभिलेख व पर्यावरणीय दस्तऐवजांच्या आधारे तपासणे आवश्यक आहे.\n\nनोव्हेंबर 2026 मध्ये वाढवण परिसरात पुन्हा आंदोलन झाल्याचे वृत्त आहे. 19 नोव्हेंबर रोजी तिघरेपाडा परिसरात भरावाच्या कामासाठी माती आणि दगड वाहून नेणाऱ्या ट्रकांना स्थानिक नागरिकांनी रोखल्याचे वृत्त प्रसिद्ध झाले. पोलिसांच्या हस्तक्षेपानंतर सुमारे 25 आंदोलकांना ताब्यात घेतल्याचे त्या वृत्तात म्हटले आहे. यावरून विशिष्ट कामांबाबत विरोध दिसून येतो; मात्र त्यावरून सर्व बांधकाम घटक किंवा सर्व भूखंडांची स्थिती सिद्ध होत नाही.\n\nबंदरासाठी सहाय्यक वाहतूक सुविधांचीही आवश्यकता आहे. रस्ते आणि रेल्वे संपर्काशी संबंधित जमीन अधिग्रहण व भरपाई प्रक्रियेमुळे शेतीजमीन, मालमत्ता, प्रवेशमार्ग आणि त्या संसाधनांवर अवलंबून असलेल्या लोकांवर परिणाम होऊ शकतो. प्रकल्पाच्या पर्यावरणीय दस्तऐवजांमध्ये जमीन अधिग्रहण आणि बांधकामाशी संबंधित संभाव्य परिणामांमध्ये शेतीजमीन, भूखंड, संरचना, उपजीविका, झाडे, पिके आणि सामुदायिक संसाधनांचा उल्लेख आहे. एखाद्या कुटुंबावर नेमका किती परिणाम होईल, हे संबंधित प्रकल्प दस्तऐवज आणि अभिलेखांवरून तपासणे आवश्यक आहे.\n\nकिनारपट्टी आणि समुद्री पर्यावरणावरील परिणाम हाही चिंतेचा विषय आहे. मच्छीमार समुदायांना मासेमारी क्षेत्रांपर्यंत पोहोचणे, समुद्री अधिवासातील बदल आणि बांधकामामुळे होणारे परिणाम याबाबत चिंता असू शकते. अशा परिणामांचे मूल्यांकन आणि व्यवस्थापन करण्यासाठी पर्यावरणीय तपासणी, नियमित निरीक्षण, परिणाम कमी करण्याच्या योजना आणि माहितीचे पारदर्शक प्रकटीकरण महत्त्वाचे आहे.\n\nजमीन अधिग्रहण ही एकाच टप्प्यात पूर्ण होणारी प्रक्रिया नाही. लागू कायदा आणि प्रकल्पाच्या घटकानुसार सर्वेक्षण, अधिसूचना, भरपाई निश्चिती, हरकती, मालकी किंवा वारस नोंदींची पडताळणी आणि ताबा घेणे हे स्वतंत्र टप्पे असू शकतात. सर्वेक्षण, आंदोलन, प्राथमिक बांधकाम किंवा भरपाई शिबिर यावरून सर्व अधिग्रहण किंवा बांधकाम पूर्ण झाले आहे असे समजू नये.\n\nत्यामुळे सार्वजनिक चर्चा केवळ बंदरामुळे आर्थिक विकास होईल का, यापुरती मर्यादित नाही. प्रकल्पाचे निर्णय कसे घेतले जातात, प्रभावित नागरिकांशी सल्लामसलत कशी होते, भरपाई आणि पुनर्वसन प्रक्रिया सुलभ व न्याय्य आहेत का, पर्यावरणीय संरक्षणाची व्यवस्था काय आहे आणि पालघर परिसरातील अनेक प्रकल्पांचे एकत्रित परिणाम कसे विचारात घेतले जातात, हे प्रश्नही महत्त्वाचे आहेत. जमीन आणि उपजीविकेवर परिणाम करणाऱ्या मोठ्या प्रकल्पांमध्ये नागरिकांचा सहभाग, अचूक माहिती आणि उत्तरदायित्व आवश्यक आहे."
   },
   "seoSections": {
@@ -329,7 +329,7 @@ const curatedCurrentAffairs = [
       },
       {
         "heading": "What happened during the November 2026 protest?",
-        "content": "A November 19 report described residents blocking soil-and-stone trucks near Tighare Pada and said around 25 protesters were detained following police intervention."
+        "content": "A November 19 report described residents blocking soil-and-stone trucks near Tighare Pada and said protesters were detained following police intervention."
       },
       {
         "heading": "How can port connectivity affect landowners?",
@@ -383,7 +383,7 @@ const curatedCurrentAffairs = [
       },
       {
         "question": "What was reported on November 19, 2026?",
-        "answer": "Residents reportedly blocked soil-and-stone trucks near Tighare Pada and around 25 protesters were detained after police intervention."
+        "answer": "Residents reportedly blocked soil-and-stone trucks near Tighare Pada and protesters were detained after police intervention."
       },
       {
         "question": "Will every resident be affected in the same way?",
@@ -534,45 +534,45 @@ const curatedCurrentAffairs = [
   "categoryKey": "current-affairs",
   "slug": "yavatmal-reliance-cement-50000-tree-felling-proposal",
   "title": {
-    "en": "Yavatmal: Proposal to Cut 50,000 Additional Trees for Cement Project Raises Environmental Concerns",
-    "mr": "यवतमाळमध्ये सिमेंट प्रकल्पासाठी 50 हजार अतिरिक्त झाडे तोडण्याचा प्रस्ताव; पर्यावरणाचा प्रश्न ऐरणीवर"
+    "en": "Yavatmal: Proposal for Additional Tree Cutting for Cement Project Raises Environmental Concerns",
+    "mr": "यवतमाळमध्ये सिमेंट प्रकल्पासाठी अतिरिक्त झाडे तोडण्याचा प्रस्ताव; पर्यावरणाचा प्रश्न ऐरणीवर"
   },
   "seoTitle": {
-    "en": "Yavatmal 50,000 Tree Cutting Proposal for Reliance Cement Project | MySamvidhan",
-    "mr": "यवतमाळ 50 हजार झाडांची वृक्षतोड प्रस्ताव | रिलायन्स सिमेंट प्रकल्प | MySamvidhan"
+    "en": "Yavatmal Additional Tree Cutting Proposal for Cement Project | MySamvidhan",
+    "mr": "यवतमाळ झाडांची वृक्षतोड प्रस्ताव | रिलायन्स सिमेंट प्रकल्प | MySamvidhan"
   },
   "shortDescription": {
-    "en": "A proposal to cut approximately 50,000 additional trees for the Reliance Cementation project in Zari-Jamni, Yavatmal, has raised concerns about forests, wildlife and ecological conservation.",
-    "mr": "यवतमाळच्या झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी सुमारे 50 हजार अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे वनसंवर्धन, वन्यजीव आणि पर्यावरणाबाबत चिंता व्यक्त केली जात आहे."
+    "en": "A media-reported proposal for additional tree cutting for a cement project in Zari-Jamni, Yavatmal, has raised concerns about forests, wildlife and ecological conservation.",
+    "mr": "यवतमाळच्या झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे वनसंवर्धन, वन्यजीव आणि पर्यावरणाबाबत चिंता व्यक्त केली जात आहे."
   },
   "category": "Environment",
   "categoryMr": "पर्यावरण",
   "date": "2026-11-27",
   "introduction": {
-    "en": "A proposal involving the cutting of approximately 50,000 additional trees for the Reliance Cementation project in Zari-Jamni taluka of Yavatmal district has brought forest conservation and environmental concerns into focus. The proposal reportedly involves 467.45 hectares of forest land and is scheduled for discussion before the Forest Advisory Committee.",
-    "mr": "यवतमाळ जिल्ह्यातील झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी सुमारे 50 हजार अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे वनसंवर्धन आणि पर्यावरणाचा मुद्दा पुन्हा चर्चेत आला आहे. या प्रस्तावाचा संबंध 467.45 हेक्टर वनक्षेत्राशी असून, केंद्रीय वन सल्लागार समितीच्या बैठकीत यावर चर्चा होणार असल्याचे वृत्त समोर आले आहे."
+    "en": "A media-reported proposal for additional tree cutting for a cement project in Zari-Jamni taluka of Yavatmal district has brought forest conservation and environmental concerns into focus. The exact tree and forest-area figures remain pending primary verification.",
+    "mr": "यवतमाळ जिल्ह्यातील झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे वनसंवर्धन आणि पर्यावरणाचा मुद्दा पुन्हा चर्चेत आला आहे. या प्रस्तावाचा संबंध वनक्षेत्राशी असून, केंद्रीय वन सल्लागार समितीच्या बैठकीत यावर चर्चा होणार असल्याचे वृत्त समोर आले आहे."
   },
   "simpleExplanation": {
     "en": "The proposal concerns additional forest land and tree removal for a cement-related project in Yavatmal. The area includes forest land associated with villages such as Pimparadwadi, Hirapur and Govindpur in Zari-Jamni. Reports indicate that the forest area is connected to a wildlife corridor associated with the Tadoba region and Tipeshwar Wildlife Sanctuary. The proposal has raised concerns among wildlife and environmental advocates. The committee discussion does not itself mean that the additional tree felling has received final approval.",
     "mr": "हा प्रस्ताव यवतमाळमधील सिमेंट प्रकल्पासाठी अतिरिक्त वनजमीन आणि वृक्षतोडीशी संबंधित आहे. झरी-जामणी तालुक्यातील पिंपरडवाड, हिरापूर आणि गोविंदपूर या गावांच्या परिसरातील वनक्षेत्राचा यामध्ये उल्लेख करण्यात आला आहे. या वनक्षेत्राचा संबंध ताडोबा परिसर आणि टिपेश्वर वन्यजीव अभयारण्याशी जोडल्या जाणाऱ्या वन्यजीव मार्गाशी असल्याचे वृत्तांत नमूद करण्यात आले आहे. त्यामुळे पर्यावरणप्रेमी आणि वन्यजीव संरक्षणाशी संबंधित व्यक्तींमध्ये चिंता व्यक्त होत आहे. समितीच्या बैठकीत प्रस्तावावर चर्चा होणे म्हणजे अतिरिक्त वृक्षतोडीला अंतिम मंजुरी मिळाली आहे, असे समजणे योग्य नाही."
   },
   "verySimple": {
-    "en": "A proposal to cut around 50,000 additional trees for a cement project in Yavatmal has raised concerns about forests and wildlife. The proposal is expected to be discussed by the Forest Advisory Committee.",
-    "mr": "यवतमाळमध्ये सिमेंट प्रकल्पासाठी सुमारे 50 हजार अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे पर्यावरण आणि वन्यजीव संरक्षणाचा प्रश्न निर्माण झाला आहे. या प्रस्तावावर वन सल्लागार समितीत चर्चा होणार आहे."
+    "en": "A reported proposal for additional tree cutting for a cement project in Yavatmal has raised concerns about forests and wildlife. The proposal is expected to be discussed by the Forest Advisory Committee.",
+    "mr": "यवतमाळमध्ये सिमेंट प्रकल्पासाठी अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे पर्यावरण आणि वन्यजीव संरक्षणाचा प्रश्न निर्माण झाला आहे. या प्रस्तावावर वन सल्लागार समितीत चर्चा होणार आहे."
   },
   "example": {
     "en": "When a large industrial project requires forest land, authorities must consider the impact on biodiversity, wildlife movement, forest ecosystems and the conditions attached to forest diversion. Development decisions therefore involve both economic considerations and environmental safeguards.",
     "mr": "एखाद्या मोठ्या औद्योगिक प्रकल्पासाठी वनजमीन आवश्यक असल्यास जैवविविधता, वन्यजीवांच्या हालचाली, वन परिसंस्था आणि वनजमीन वळवण्याशी संबंधित अटींचा विचार करणे आवश्यक असते. त्यामुळे विकासाशी संबंधित निर्णय घेताना आर्थिक गरजांसोबत पर्यावरणीय संरक्षणाचाही विचार महत्त्वाचा ठरतो."
   },
   "content": {
-    "en": "A proposal to cut approximately 50,000 additional trees for the Reliance Cementation project in Zari-Jamni taluka of Yavatmal district has raised environmental concerns. According to media reports published on November 26 and 27, 2026, the proposal concerns approximately 467.45 hectares of forest land and is scheduled for discussion before the Forest Advisory Committee of the Union Ministry of Environment, Forest and Climate Change. The forest area mentioned in the reports includes locations associated with Pimparadwadi, Hirapur and Govindpur villages. The region has been discussed in connection with wildlife movement and the forest corridor linking the broader Tadoba landscape with Tipeshwar Wildlife Sanctuary. Environmental and wildlife conservation advocates have expressed concern over the potential impact of additional tree removal. The proposal raises questions about forest protection, biodiversity, wildlife habitat and the environmental conditions required for industrial projects. The committee's consideration of the proposal should not be interpreted as confirmation of final approval for the additional tree felling. The outcome of the meeting and any subsequent official decision will determine the next steps in the process.",
-    "mr": "यवतमाळ जिल्ह्यातील झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी सुमारे 50 हजार अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे पर्यावरण संरक्षणाचा मुद्दा चर्चेत आला आहे. 26 आणि 27 नोव्हेंबर 2026 रोजी प्रकाशित झालेल्या वृत्तांनुसार, या प्रस्तावाचा संबंध सुमारे 467.45 हेक्टर वनक्षेत्राशी असून, केंद्रीय पर्यावरण, वन आणि हवामान बदल मंत्रालयाच्या वन सल्लागार समितीसमोर हा प्रस्ताव चर्चेसाठी ठेवण्यात येणार आहे. या वनक्षेत्राशी पिंपरडवाड, हिरापूर आणि गोविंदपूर या गावांचा संबंध असल्याचे वृत्तांत नमूद करण्यात आले आहे. हा परिसर ताडोबा वनक्षेत्र आणि टिपेश्वर वन्यजीव अभयारण्याशी संबंधित वन्यजीवांच्या हालचालींच्या दृष्टीने महत्त्वाचा असल्याचे सांगितले जात आहे. प्रस्तावित अतिरिक्त वृक्षतोडीमुळे वन्यजीवांचे अधिवास, जैवविविधता आणि नैसर्गिक वनसंपत्तीवर परिणाम होण्याची शक्यता व्यक्त करून पर्यावरणप्रेमी चिंता व्यक्त करत आहेत. मोठ्या औद्योगिक प्रकल्पांसाठी वनजमीन वळवताना पर्यावरणीय परिणाम, वन्यजीव संरक्षण आणि संबंधित कायदेशीर अटींचा विचार करणे महत्त्वाचे असते. वन सल्लागार समितीसमोर प्रस्तावाची चर्चा होणे म्हणजे वृक्षतोडीला अंतिम मंजुरी मिळाली आहे, असे नाही. बैठकीतील निर्णय आणि त्यानंतरच्या अधिकृत प्रक्रियेनुसार पुढील स्थिती स्पष्ट होईल."
+    "en": "A reported proposal for additional tree cutting for the Reliance Cementation project in Zari-Jamni taluka of Yavatmal district has raised environmental concerns. According to media reports published on November 26 and 27, 2026, the proposal concerns forest land and is scheduled for discussion before the Forest Advisory Committee of the Union Ministry of Environment, Forest and Climate Change. The forest area mentioned in the reports includes locations associated with Pimparadwadi, Hirapur and Govindpur villages. The region has been discussed in connection with wildlife movement and the forest corridor linking the broader Tadoba landscape with Tipeshwar Wildlife Sanctuary. Environmental and wildlife conservation advocates have expressed concern over the potential impact of additional tree removal. The proposal raises questions about forest protection, biodiversity, wildlife habitat and the environmental conditions required for industrial projects. The committee's consideration of the proposal should not be interpreted as confirmation of final approval for the additional tree felling. The outcome of the meeting and any subsequent official decision will determine the next steps in the process.",
+    "mr": "यवतमाळ जिल्ह्यातील झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी अतिरिक्त झाडे तोडण्याच्या प्रस्तावामुळे पर्यावरण संरक्षणाचा मुद्दा चर्चेत आला आहे. 26 आणि 27 नोव्हेंबर 2026 रोजी प्रकाशित झालेल्या वृत्तांनुसार, या प्रस्तावाचा संबंध सुमारे वनक्षेत्राशी असून, केंद्रीय पर्यावरण, वन आणि हवामान बदल मंत्रालयाच्या वन सल्लागार समितीसमोर हा प्रस्ताव चर्चेसाठी ठेवण्यात येणार आहे. या वनक्षेत्राशी पिंपरडवाड, हिरापूर आणि गोविंदपूर या गावांचा संबंध असल्याचे वृत्तांत नमूद करण्यात आले आहे. हा परिसर ताडोबा वनक्षेत्र आणि टिपेश्वर वन्यजीव अभयारण्याशी संबंधित वन्यजीवांच्या हालचालींच्या दृष्टीने महत्त्वाचा असल्याचे सांगितले जात आहे. प्रस्तावित अतिरिक्त वृक्षतोडीमुळे वन्यजीवांचे अधिवास, जैवविविधता आणि नैसर्गिक वनसंपत्तीवर परिणाम होण्याची शक्यता व्यक्त करून पर्यावरणप्रेमी चिंता व्यक्त करत आहेत. मोठ्या औद्योगिक प्रकल्पांसाठी वनजमीन वळवताना पर्यावरणीय परिणाम, वन्यजीव संरक्षण आणि संबंधित कायदेशीर अटींचा विचार करणे महत्त्वाचे असते. वन सल्लागार समितीसमोर प्रस्तावाची चर्चा होणे म्हणजे वृक्षतोडीला अंतिम मंजुरी मिळाली आहे, असे नाही. बैठकीतील निर्णय आणि त्यानंतरच्या अधिकृत प्रक्रियेनुसार पुढील स्थिती स्पष्ट होईल."
   },
   "seoSections": {
     "en": [
       {
         "heading": "What is the Yavatmal tree cutting proposal?",
-        "content": "The proposal reportedly involves cutting approximately 50,000 additional trees for the Reliance Cementation project in Zari-Jamni taluka of Yavatmal district. It is associated with approximately 467.45 hectares of forest land and is scheduled for consideration by the Forest Advisory Committee."
+        "content": "The proposal reportedly involves reported additional tree cutting for the Reliance Cementation project in Zari-Jamni taluka of Yavatmal district. It is associated with forest land and is scheduled for consideration by the Forest Advisory Committee."
       },
       {
         "heading": "Where is the proposed forest land located?",
@@ -590,7 +590,7 @@ const curatedCurrentAffairs = [
     "mr": [
       {
         "heading": "यवतमाळमधील वृक्षतोडीचा प्रस्ताव काय आहे?",
-        "content": "यवतमाळ जिल्ह्यातील झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी सुमारे 50 हजार अतिरिक्त झाडे तोडण्याचा प्रस्ताव चर्चेत आहे. या प्रस्तावाचा संबंध सुमारे 467.45 हेक्टर वनक्षेत्राशी असून, तो वन सल्लागार समितीसमोर विचारार्थ ठेवण्यात येणार असल्याचे वृत्त आहे."
+        "content": "यवतमाळ जिल्ह्यातील झरी-जामणी तालुक्यात रिलायन्स सिमेंटेशन प्रकल्पासाठी अतिरिक्त झाडे तोडण्याचा प्रस्ताव चर्चेत आहे. या प्रस्तावाचा संबंध सुमारे वनक्षेत्राशी असून, तो वन सल्लागार समितीसमोर विचारार्थ ठेवण्यात येणार असल्याचे वृत्त आहे."
       },
       {
         "heading": "प्रस्तावित वनक्षेत्र कुठे आहे?",
@@ -601,7 +601,7 @@ const curatedCurrentAffairs = [
         "content": "अतिरिक्त वृक्षतोडीमुळे वनक्षेत्राचे नुकसान, जैवविविधता, वन्यजीवांचे अधिवास आणि ताडोबा व टिपेश्वर परिसराशी संबंधित वन्यजीवांच्या हालचालींवर परिणाम होण्याची शक्यता असल्याने चिंता व्यक्त होत आहे."
       },
       {
-        "heading": "50 हजार अतिरिक्त झाडे तोडण्याला अंतिम मंजुरी मिळाली आहे का?",
+        "heading": "अतिरिक्त झाडे तोडण्याला अंतिम मंजुरी मिळाली आहे का?",
         "content": "वृत्तांनुसार, हा प्रस्ताव वन सल्लागार समितीच्या बैठकीत चर्चेसाठी ठेवण्यात येणार आहे. बैठकीत प्रस्तावाची चर्चा होणार असल्याने वृक्षतोडीला अंतिम मंजुरी मिळाली आहे, असा निष्कर्ष काढता येत नाही."
       }
     ]
@@ -614,11 +614,11 @@ const curatedCurrentAffairs = [
       },
       {
         "question": "How many additional trees are proposed to be cut?",
-        "answer": "Media reports refer to approximately 50,000 additional trees in the proposal."
+        "answer": "The exact number of additional trees is reported by the media but remains pending primary verification."
       },
       {
         "question": "How much forest land is associated with the proposal?",
-        "answer": "The reports refer to approximately 467.45 hectares of forest land."
+        "answer": "The reports refer to forest land."
       },
       {
         "question": "Has the proposal been finally approved?",
@@ -632,11 +632,11 @@ const curatedCurrentAffairs = [
       },
       {
         "question": "प्रस्तावात किती अतिरिक्त झाडे तोडण्याचा उल्लेख आहे?",
-        "answer": "मीडिया वृत्तांनुसार, सुमारे 50 हजार अतिरिक्त झाडे तोडण्याचा प्रस्ताव आहे."
+        "answer": "मीडिया वृत्तांनुसार, अतिरिक्त झाडे तोडण्याचा प्रस्ताव आहे."
       },
       {
         "question": "या प्रस्तावाचा संबंध किती वनजमिनीशी आहे?",
-        "answer": "या प्रस्तावाच्या वृत्तांत सुमारे 467.45 हेक्टर वनक्षेत्राचा उल्लेख करण्यात आला आहे."
+        "answer": "या प्रस्तावाच्या वृत्तांत सुमारे मोठ्या प्रमाणावर वनक्षेत्र वनक्षेत्राचा उल्लेख करण्यात आला आहे."
       },
       {
         "question": "या वृक्षतोडीला अंतिम मंजुरी मिळाली आहे का?",
@@ -657,14 +657,14 @@ const curatedCurrentAffairs = [
         "answer": "Yavatmal"
       },
       {
-        "question": "Approximately how many additional trees are mentioned in the proposal?",
+        "question": "What is the status of the exact tree count mentioned in the proposal?",
         "options": [
-          "10,000",
-          "25,000",
-          "50,000",
-          "1,50,000"
+          "Confirmed by a final forest-clearance order",
+          "Reported by the media and pending primary verification",
+          "A completed tree-felling count",
+          "An official census figure"
         ],
-        "answer": "50,000"
+        "answer": "Reported by the media and pending primary verification"
       },
       {
         "question": "Which taluka is associated with the proposal?",
@@ -689,14 +689,14 @@ const curatedCurrentAffairs = [
         "answer": "यवतमाळ"
       },
       {
-        "question": "प्रस्तावात अंदाजे किती अतिरिक्त झाडे तोडण्याचा उल्लेख आहे?",
+        "question": "प्रस्तावातील झाडांच्या नेमक्या संख्येची सध्याची स्थिती काय आहे?",
         "options": [
-          "10 हजार",
-          "25 हजार",
-          "50 हजार",
-          "1 लाख 50 हजार"
+          "अंतिम वन मंजुरीच्या आदेशाने निश्चित",
+          "मीडिया वृत्तात नोंदवलेली आणि प्राथमिक सत्यापन प्रलंबित",
+          "वृक्षतोड पूर्ण झाल्याची नोंद",
+          "अधिकृत जनगणनेचा आकडा"
         ],
-        "answer": "50 हजार"
+        "answer": "मीडिया वृत्तात नोंदवलेली आणि प्राथमिक सत्यापन प्रलंबित"
       },
       {
         "question": "या प्रस्तावाशी कोणत्या तालुक्याचा संबंध आहे?",
@@ -722,11 +722,11 @@ const curatedCurrentAffairs = [
     "Yavatmal 50000 trees",
     "Reliance Cementation Yavatmal",
     "Zari Jamni",
-    "467.45 hectares forest land",
+    "a large forest area forest land",
     "Tipeshwar Wildlife Sanctuary",
     "forest conservation Maharashtra",
     "यवतमाळ वृक्षतोड",
-    "यवतमाळ 50 हजार झाडे",
+    "यवतमाळ वृत्तात नोंदवलेला अतिरिक्त आकडा झाडे",
     "झरी जामणी",
     "वनसंवर्धन"
   ]
@@ -1377,6 +1377,33 @@ const delimitationStatus = {
   },
 }
 
+const editorialVerificationNotes = {
+  en: {
+    'cec-appointment-law-2023-supreme-court': 'Editorial verification: the underlying Supreme Court order should be checked before describing the 2023 Act as struck down or upheld. This story has not reproduced a verified final judgment.',
+    'election-commission-14-objections-10-months': 'Editorial verification: the 14-objection count is report-based. The underlying Election Commission records and complete primary documentation remain pending verification.',
+    'social-media-rules-minors-india-supreme-court-2026': 'Editorial verification: the 18-year proposal is based on court proceedings as reported by news outlets. No confirmed blanket rule or commencement order is reproduced here.',
+    'supreme-court-voter-list-election-commission': 'Editorial verification: issuance of notices is a procedural development. The underlying allegations remain subject to judicial proceedings.',
+    'belapur-tree-damage-investigation': 'Editorial verification: allegations of drilling, cuts and chemical treatment have not been established by an investigation finding reproduced in this story.',
+    'mumbai-tree-removal-approvals-2026': 'Editorial verification: exact tree totals require primary records from the BMC Tree Authority. The story therefore treats the news report as report-based evidence only.',
+    'yavatmal-reliance-cement-50000-tree-felling-proposal': 'Editorial verification: the exact tree and forest-area figures were reported in the media but remain pending primary forest-clearance verification.',
+    'maharashtra-drought-situation-administration-review-2026': 'Editorial verification: this story is based on a news report about administrative instructions. District-wise drought declarations and financial relief require separate official notifications.',
+    'malad-appapada-krantinagar-120-feet-dp-road-rehabilitation': 'Editorial verification: resident, notice and rehabilitation-size figures remain pending verification against BMC notices and the applicable Government Resolution.',
+    'vadhvan-port-palghar-land-acquisition-fisherfolk-environment': 'Editorial verification: protest and detention details are report-based; land-acquisition stages and individual household impacts remain pending primary project and environmental documents.',
+  },
+  mr: {
+    'cec-appointment-law-2023-supreme-court': 'संपादकीय सत्यापन: 2023 च्या कायद्याला सर्वोच्च न्यायालयाने कायम किंवा रद्द केले आहे, असा निष्कर्ष काढण्यापूर्वी मूळ न्यायालयीन आदेश तपासणे आवश्यक आहे. या कथनात अंतिम निर्णयाची पुष्टी केलेली नाही.',
+    'election-commission-14-objections-10-months': 'संपादकीय सत्यापन: 14 आक्षेपांचा आकडा वृत्तांवर आधारित आहे. निवडणूक आयोगाची मूळ नोंद आणि संपूर्ण प्राथमिक दस्तऐवज अद्याप सत्यापन प्रलंबित आहेत.',
+    'social-media-rules-minors-india-supreme-court-2026': 'संपादकीय सत्यापन: 18 वर्षांचा प्रस्ताव वृत्तांमध्ये नोंदवलेल्या न्यायालयीन कार्यवाहीवर आधारित आहे. कोणताही अंतिम किंवा अंमलबजावणी आदेश येथे निश्चित म्हणून दर्शवलेला नाही.',
+    'supreme-court-voter-list-election-commission': 'संपादकीय सत्यापन: नोटीस बजावणे ही न्यायालयीन प्रक्रियेतील विकास आहे; यातील आरोप न्यायालयीन कार्यवाहीमध्ये अद्याप सिद्ध होणे बाकी आहेत.',
+    'belapur-tree-damage-investigation': 'संपादकीय सत्यापन: झाडांना छिद्र, साल कापणे किंवा रासायनिक उपचार केलेले असल्याचे आरोप चौकशीचा अंतिम निष्कर्ष नव्हते.',
+    'mumbai-tree-removal-approvals-2026': 'संपादकीय सत्यापन: झाडांचे नेमके आकडे बीएमसी वृक्ष प्राधिकरणाच्या प्राथमिक नोंदीने पडताळणे आवश्यक आहे. म्हणून वृत्तातील आकडे केवळ वृत्तावर आधारित म्हणून घेतले आहेत.',
+    'yavatmal-reliance-cement-50000-tree-felling-proposal': 'संपादकीय सत्यापन: वृत्तांमध्ये नमूद झाडांची व वनक्षेत्राची नेमकी आकडेवारी प्राथमिक वन मंजुरीच्या कागदपत्रांवरून अद्याप सत्यापित करणे बाकी आहे.',
+    'maharashtra-drought-situation-administration-review-2026': 'संपादकीय सत्यापन: हा विषय प्रशासकीय निर्देशांबाबतच्या वृत्तावर आधारित आहे. जिल्हानिहाय दुष्काळ घोषणा आणि आर्थिक मदतीसाठी स्वतंत्र अधिकृत अधिसूचना आवश्यक आहे.',
+    'malad-appapada-krantinagar-120-feet-dp-road-rehabilitation': 'संपादकीय सत्यापन: नागरिकांची संख्या, नोटिसा आणि पुनर्वसनाच्या घरांचे क्षेत्रफळ बीएमसीच्या अधिकृत नोटिसा आणि लागू शासन निर्णयानुसार अद्याप सत्यापित करणे बाकी आहे.',
+    'vadhvan-port-palghar-land-acquisition-fisherfolk-environment': 'संपादकीय सत्यापन: आंदोलन आणि ताब्यात घेण्याचे तपशील वृत्तांवर आधारित आहेत; जमीन अधिग्रहणाचे टप्पे आणि प्रत्येक कुटुंबावर होणारा नेमका परिणाम प्राथमिक प्रकल्प व पर्यावरणीय कागदपत्रांद्वारे पडताळणे बाकी आहे.',
+  },
+}
+
 export const currentAffairs = [...migratedStories, ...curatedOnlyStories].map((story) => {
   const record = migratedBySlug.get(story.slug)
   let sourceTranslations = record || story.migration
@@ -1416,8 +1443,7 @@ export const currentAffairs = [...migratedStories, ...curatedOnlyStories].map((s
   }
   if (story.slug === 'vadhvan-port-palghar-land-acquisition-fisherfolk-environment') {
     sources = [
-      ...(story.sources || []),
-      { title: 'Jawaharlal Nehru Port Authority: Vadhvan Port project and approvals', url: 'https://www.jnport.gov.in/index.php/page/vadhvan-port/Yk83c1pmQUZsRHB3Y2VnNFRGelRkUT09' },
+      ...(story.sources || []).filter((source) => !source.title?.includes('Jawaharlal Nehru Port Authority')),
     ]
   }
   if (story.slug === 'two-child-norm-supreme-court-larger-bench-2026') {
@@ -1461,6 +1487,18 @@ export const currentAffairs = [...migratedStories, ...curatedOnlyStories].map((s
     updatedAt = '2026-12-04'
     introduction = sourceTranslations.introduction.en
     sources = story.sources
+  }
+  const englishVerification = editorialVerificationNotes.en[story.slug]
+  const marathiVerification = editorialVerificationNotes.mr[story.slug]
+  if (englishVerification) {
+    contentEn = [...contentEn, { heading: 'Editorial verification note', paragraphs: [englishVerification] }]
+    story = {
+      ...story,
+      content: [...(story.content || []), { heading: 'Editorial verification note', paragraphs: [englishVerification] }],
+    }
+  }
+  if (marathiVerification) {
+    contentMr = [...contentMr, { heading: 'संपादकीय सत्यापन टीप', paragraphs: [marathiVerification] }]
   }
   return { ...story, updatedAt, introduction, sources, sourceTranslations, contentEn, contentMr }
 })

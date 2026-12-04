@@ -149,25 +149,25 @@ export const migratedCurrentAffairs = [
     "categoryKey": "current-affairs",
     "date": "2026-09-24",
     "title": {
-      "en": "Election Commission: 14 Objections in 10 Months — Explained",
-      "mr": "निवडणूक आयोग: 10 महिन्यांत 14 आक्षेप — संपूर्ण माहिती"
+      "en": "Election Commission: Reported Objections in 10 Months — Explained",
+      "mr": "निवडणूक आयोग: 10 महिन्यांत नोंदवलेले आक्षेप — संपूर्ण माहिती"
     },
     "seoTitle": {
-      "en": "Election Commission: 14 Objections in 10 Months — Explained",
-      "mr": "निवडणूक आयोग: 10 महिन्यांत 14 आक्षेप — संपूर्ण माहिती"
+      "en": "Election Commission: Reported Objections in 10 Months — Explained",
+      "mr": "निवडणूक आयोग: 10 महिन्यांत नोंदवलेले आक्षेप — संपूर्ण माहिती"
     },
     "seoDescription": {
-      "en": "Indian Express reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 objections or observations over 10 months regarding certain Election Commission decisions and processes.",
-      "mr": "The Indian Express च्या रिपोर्टनुसार Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर किमान 14 objections किंवा observations नोंदवल्या."
+      "en": "A news investigation reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded objections or observations over 10 months regarding certain Election Commission decisions and processes.",
+      "mr": "एका वृत्त तपासणीमध्ये Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर आक्षेप किंवा observations नोंदवल्याचे वृत्त आले आहे."
     },
     "slug": "election-commission-14-objections-10-months",
     "shortDescription": {
-      "en": "Indian Express reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 objections or observations over 10 months on certain Election Commission decisions. Here is what the report says and how the ECI responded.",
-      "mr": "Indian Express च्या रिपोर्टनुसार Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर किमान 14 objections किंवा observations नोंदवल्या. या रिपोर्टमध्ये काय म्हटले आहे आणि ECI ने काय उत्तर दिले ते समजून घ्या."
+      "en": "A news investigation reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded objections or observations over 10 months on certain Election Commission decisions. Here is what the report says and how the ECI responded.",
+      "mr": "एका वृत्त तपासणीत Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर आक्षेप किंवा observations नोंदवल्याचे म्हटले आहे. या वृत्तात काय म्हटले आहे आणि ECI ने काय उत्तर दिले ते खाली आहे."
     },
     "keywords": [
-      "Election Commission 14 objections",
-      "14 objections Election Commission",
+      "Election Commission reported objections",
+      "Reported objections in Election Commission",
       "Election Commissioners objections",
       "Gyanesh Kumar",
       "Sukhbir Singh Sandhu",
@@ -204,16 +204,16 @@ export const migratedCurrentAffairs = [
       "verified": false
     },
     "introduction": {
-      "en": "The Election Commission of India has recently been in focus following a report about internal objections and observations recorded by two Election Commissioners.\n\nAccording to an investigation published by The Indian Express on 24 September 2026, Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 formal objections or observations over a period of 10 months regarding certain decisions and processes of the Election Commission.\n\nThe reported issues include voter registration, deletion and restoration of names from electoral rolls, Form 6, voter database management and processes connected with the Special Intensive Revision (SIR) of electoral rolls.\n\nThe Election Commission has responded that written observations, queries and differing views are a normal part of institutional deliberation and stated that decisions of the Commission during the previous year were unanimous.",
-      "mr": "Election Commission of India संदर्भातील काही अंतर्गत objections आणि observations मुळे ही संस्था सध्या चर्चेत आहे.\n\n24 सप्टेंबर 2026 रोजी प्रकाशित झालेल्या The Indian Express च्या investigation नुसार, Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांच्या कालावधीत Election Commission च्या काही निर्णयांवर आणि प्रक्रियांवर किमान 14 formal objections किंवा observations नोंदवल्या.\n\nया रिपोर्टनुसार voter registration, electoral rolls मधून नाव वगळणे किंवा पुन्हा समाविष्ट करणे, Form 6, voter database management आणि Special Intensive Revision (SIR) शी संबंधित प्रक्रियांवर observations नोंदवण्यात आल्या.\n\nElection Commission ने यावर प्रतिक्रिया देताना written observations, queries आणि वेगवेगळी मते ही institutional deliberation चा सामान्य भाग असल्याचे सांगितले. तसेच मागील वर्षातील Commission चे decisions unanimous असल्याचे ECI ने म्हटले आहे."
+      "en": "The Election Commission of India has recently been in focus following a report about internal objections and observations recorded by two Election Commissioners.\n\nAccording to an investigation published by The Indian Express on 24 September 2026, Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded a reported number of formal objections or observations over a period of 10 months regarding certain decisions and processes of the Election Commission.\n\nThe reported issues include voter registration, deletion and restoration of names from electoral rolls, Form 6, voter database management and processes connected with the Special Intensive Revision (SIR) of electoral rolls.\n\nThe Election Commission has responded that written observations, queries and differing views are a normal part of institutional deliberation and stated that decisions of the Commission during the previous year were unanimous.",
+      "mr": "Election Commission of India संदर्भातील काही अंतर्गत objections आणि observations मुळे ही संस्था सध्या चर्चेत आहे.\n\n24 सप्टेंबर 2026 रोजी प्रकाशित झालेल्या The Indian Express च्या investigation नुसार, Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांच्या कालावधीत Election Commission च्या काही निर्णयांवर आणि प्रक्रियांवर वृत्तानुसार अनेक formal objections किंवा observations नोंदवल्या.\n\nया रिपोर्टनुसार voter registration, electoral rolls मधून नाव वगळणे किंवा पुन्हा समाविष्ट करणे, Form 6, voter database management आणि Special Intensive Revision (SIR) शी संबंधित प्रक्रियांवर observations नोंदवण्यात आल्या.\n\nElection Commission ने यावर प्रतिक्रिया देताना written observations, queries आणि वेगवेगळी मते ही institutional deliberation चा सामान्य भाग असल्याचे सांगितले. तसेच मागील वर्षातील Commission चे decisions unanimous असल्याचे ECI ने म्हटले आहे."
     },
     "simpleExplanation": {
       "en": "The Election Commission consists of the Chief Election Commissioner and other Election Commissioners.\n\nAt present, the Commission is headed by Chief Election Commissioner Gyanesh Kumar. Sukhbir Singh Sandhu and Vivek Joshi are the other Election Commissioners.\n\nThe Indian Express report states that Sandhu and Joshi recorded objections or observations on certain decisions during the previous 10 months.\n\nThese observations were related to electoral-roll and voter-management processes, including voter registration, deletion or restoration of names, Form 6 and SIR-related processes.\n\nIt is important to distinguish between an internal objection or observation and a final decision of the Commission. An objection records a concern or differing view during institutional deliberation; it does not by itself establish that a final decision is invalid.",
       "mr": "Election Commission मध्ये Chief Election Commissioner आणि इतर Election Commissioners यांचा समावेश असतो.\n\nसध्या या Commission चे नेतृत्व Chief Election Commissioner Gyanesh Kumar करत आहेत. Sukhbir Singh Sandhu आणि Vivek Joshi हे इतर दोन Election Commissioners आहेत.\n\nThe Indian Express च्या रिपोर्टनुसार, Sandhu आणि Joshi यांनी मागील 10 महिन्यांत काही निर्णयांवर objections किंवा observations नोंदवल्या.\n\nया observations चा संबंध electoral-roll आणि voter-management प्रक्रियांशी होता. यामध्ये voter registration, मतदारांची नावे वगळणे किंवा पुन्हा समाविष्ट करणे, Form 6 आणि SIR शी संबंधित प्रक्रियांचा समावेश आहे.\n\nInternal objection किंवा observation आणि Commission चा final decision यामध्ये फरक समजून घेणे महत्त्वाचे आहे. Objection म्हणजे एखाद्या निर्णयाबाबत concern किंवा वेगळे मत नोंदवणे; त्यामुळे अंतिम निर्णय आपोआप अवैध ठरत नाही."
     },
     "verySimple": {
-      "en": "In simple words, two Election Commissioners reportedly raised concerns about some Election Commission decisions and processes during a 10-month period.\n\nThe report mentions at least 14 such objections or observations.\n\nThe Election Commission has said that such internal observations and differing views are part of institutional deliberation and that its decisions during the previous year were unanimous.",
-      "mr": "सोप्या भाषेत सांगायचे तर, दोन Election Commissioners यांनी 10 महिन्यांच्या कालावधीत Election Commission च्या काही निर्णयांबाबत concerns किंवा observations नोंदवल्याचे रिपोर्टमध्ये म्हटले आहे.\n\nअशा किमान 14 objections किंवा observations चा रिपोर्टमध्ये उल्लेख आहे.\n\nElection Commission च्या म्हणण्यानुसार, अशा internal observations आणि वेगवेगळ्या मतांचा institutional deliberation मध्ये समावेश असतो आणि मागील वर्षातील Commission चे decisions unanimous होते."
+      "en": "In simple words, two Election Commissioners reportedly raised concerns about some Election Commission decisions and processes during a 10-month period.\n\nThe report mentions a reported number of such objections or observations.\n\nThe Election Commission has said that such internal observations and differing views are part of institutional deliberation and that its decisions during the previous year were unanimous.",
+      "mr": "सोप्या भाषेत सांगायचे तर, दोन Election Commissioners यांनी 10 महिन्यांच्या कालावधीत Election Commission च्या काही निर्णयांबाबत concerns किंवा observations नोंदवल्याचे रिपोर्टमध्ये म्हटले आहे.\n\nअशा वृत्तानुसार अनेक objections किंवा observations चा रिपोर्टमध्ये उल्लेख आहे.\n\nElection Commission च्या म्हणण्यानुसार, अशा internal observations आणि वेगवेगळ्या मतांचा institutional deliberation मध्ये समावेश असतो आणि मागील वर्षातील Commission चे decisions unanimous होते."
     },
     "example": {
       "en": "For example, suppose a process relating to voter registration or electoral-roll management is being considered. A Commissioner may record an observation or objection about a particular procedure, data-management issue or proposed change.\n\nThat observation becomes part of the institutional deliberation. The Commission can then consider the concern before arriving at its final decision.\n\nIn the present news development, the reported objections relate to several electoral-roll and voter-management issues.",
@@ -223,7 +223,7 @@ export const migratedCurrentAffairs = [
       "en": [
         {
           "heading": "What happened in the Election Commission?",
-          "content": "According to an investigation published by The Indian Express on 24 September 2026, Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 formal objections or observations over 10 months regarding certain Election Commission decisions and processes."
+          "content": "According to an investigation published by The Indian Express on 24 September 2026, Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded a reported number of formal objections or observations over 10 months regarding certain Election Commission decisions and processes."
         },
         {
           "heading": "Who are the three Election Commissioners?",
@@ -261,7 +261,7 @@ export const migratedCurrentAffairs = [
       "mr": [
         {
           "heading": "Election Commission मध्ये काय घडले?",
-          "content": "24 सप्टेंबर 2026 रोजी The Indian Express मध्ये प्रकाशित झालेल्या investigation नुसार Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर आणि प्रक्रियांवर किमान 14 formal objections किंवा observations नोंदवल्या."
+          "content": "24 सप्टेंबर 2026 रोजी The Indian Express मध्ये प्रकाशित झालेल्या investigation नुसार Election Commissioners Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर आणि प्रक्रियांवर वृत्तानुसार अनेक formal objections किंवा observations नोंदवल्या."
         },
         {
           "heading": "तीन Election Commissioners कोण आहेत?",
@@ -300,8 +300,8 @@ export const migratedCurrentAffairs = [
     "faq": {
       "en": [
         {
-          "question": "What are the 14 objections in the Election Commission?",
-          "answer": "The Indian Express reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 formal objections or observations over 10 months concerning certain Election Commission decisions and processes."
+          "question": "What did the report say about objections in the Election Commission?",
+          "answer": "The Indian Express reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded a reported number of formal objections or observations over 10 months concerning certain Election Commission decisions and processes."
         },
         {
           "question": "Who is the Chief Election Commissioner of India?",
@@ -326,8 +326,8 @@ export const migratedCurrentAffairs = [
       ],
       "mr": [
         {
-          "question": "Election Commission मधील 14 objections काय आहेत?",
-          "answer": "The Indian Express च्या रिपोर्टनुसार Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर आणि प्रक्रियांवर किमान 14 formal objections किंवा observations नोंदवल्या."
+          "question": "Election Commission मधील वृत्तात नोंदवलेले आक्षेप काय आहेत?",
+          "answer": "The Indian Express च्या रिपोर्टनुसार Sukhbir Singh Sandhu आणि Vivek Joshi यांनी 10 महिन्यांत Election Commission च्या काही निर्णयांवर आणि प्रक्रियांवर वृत्तानुसार अनेक formal objections किंवा observations नोंदवल्या."
         },
         {
           "question": "भारताचे Chief Election Commissioner कोण आहेत?",
@@ -1547,7 +1547,7 @@ export const migratedCurrentAffairs = [
       "mr": "मोठा पायाभूत सुविधा प्रकल्प राबवण्यापूर्वी त्यापासून मिळणाऱ्या ऊर्जा-लाभांसोबत वनसंवर्धन, वन्यजीवांचे संरक्षण, स्थानिक नागरिकांच्या चिंता आणि लागू पर्यावरणीय परवानग्यांचा विचार करणे आवश्यक असते."
     },
     "content": {
-      "en": "The controversy concerns the proposed Saidongar-I Karjat Off-Stream Open Loop Pumped Storage Project associated with Torrent Power. News reports published on 25 October 2026 stated that 32,490 trees were covered by the reported tree-felling permission for the project. The reports also referred to the proposed diversion of approximately 233 hectares of forest land. Local residents and environmental advocates have expressed concern about the potential effects on biodiversity and wildlife habitats. The Forest Department, however, has clarified that the reported tree felling is not occurring inside Bhimashankar Wildlife Sanctuary. The environmental concerns about adjoining forest areas and the official clarification about the sanctuary should therefore be understood separately. The project’s approvals, the precise areas affected and the implementation of environmental safeguards are important parts of the wider public discussion.",
+      "en": "The controversy concerns the proposed Saidongar-I Karjat Off-Stream Open Loop Pumped Storage Project associated with Torrent Power. News reports published on 25 October 2026 stated that 32,490 trees were covered by the reported tree-felling permission for the project. The reports also referred to the proposed diversion of approximately a forest area of forest land. Local residents and environmental advocates have expressed concern about the potential effects on biodiversity and wildlife habitats. The Forest Department, however, has clarified that the reported tree felling is not occurring inside Bhimashankar Wildlife Sanctuary. The environmental concerns about adjoining forest areas and the official clarification about the sanctuary should therefore be understood separately. The project’s approvals, the precise areas affected and the implementation of environmental safeguards are important parts of the wider public discussion.",
       "mr": "या वादाचा संबंध टोरंट पॉवरशी संबंधित प्रस्तावित साईडोंगर-१ कर्जत ऑफ-स्ट्रीम ओपन-लूप पंप्ड-स्टोरेज प्रकल्पाशी आहे. २५ ऑक्टोबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तांनुसार, या प्रकल्पासाठी ३२,४९० झाडांच्या वृक्षतोडीची परवानगी देण्यात आल्याचा उल्लेख आहे. या वृत्तांमध्ये सुमारे २३३ हेक्टर वनजमीन वळवण्याचाही उल्लेख करण्यात आला आहे. जैवविविधता आणि वन्यजीवांच्या अधिवासावर होणाऱ्या संभाव्य परिणामांबद्दल स्थानिक नागरिक आणि पर्यावरणप्रेमींनी चिंता व्यक्त केली आहे. मात्र, संबंधित वृक्षतोड भीमाशंकर वन्यजीव अभयारण्याच्या आत होत नसल्याचे वन विभागाने स्पष्ट केले आहे. त्यामुळे लगतच्या वनक्षेत्राबाबत व्यक्त होणाऱ्या पर्यावरणीय चिंता आणि अभयारण्याबाबतचे अधिकृत स्पष्टीकरण हे स्वतंत्रपणे समजून घेणे आवश्यक आहे. प्रकल्पाच्या परवानग्या, प्रत्यक्ष प्रभावित होणारे क्षेत्र आणि पर्यावरण संरक्षणाच्या उपाययोजनांची अंमलबजावणी हे या व्यापक सार्वजनिक चर्चेतील महत्त्वाचे मुद्दे आहेत."
     },
     "seoSections": {
@@ -2156,45 +2156,45 @@ export const migratedCurrentAffairs = [
     "categoryKey": "current-affairs",
     "slug": "mumbai-tree-removal-approvals-2026",
     "title": {
-      "en": "Mumbai Tree Removal: 7,633 Trees Approved for Removal or Transplantation",
-      "mr": "मुंबईत ५ महिन्यांत ७,६३३ झाडे हटवण्यास किंवा पुनर्लागवडीस मंजुरी"
+      "en": "Mumbai Tree Removal Approvals: News Report Explained",
+      "mr": "मुंबई झाडे हटवण्यास मंजुरी: वृत्ताचा आढावा"
     },
     "seoTitle": {
-      "en": "Mumbai Tree Removal Approvals: 7,633 Trees | MySamvidhan",
-      "mr": "मुंबई झाडे हटवण्यास मंजुरी: ७,६३३ झाडे | MySamvidhan"
+      "en": "Mumbai Tree Removal Approvals: News Report Explained | MySamvidhan",
+      "mr": "मुंबई झाडे हटवण्यास मंजुरी: अनेक झाडे | MySamvidhan"
     },
     "shortDescription": {
-      "en": "The Brihanmumbai Municipal Corporation reportedly approved removal or transplantation of 7,633 trees over five months, renewing questions about urban green cover and development.",
-      "mr": "बृहन्मुंबई महानगरपालिकेने पाच महिन्यांत ७,६३३ झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिल्याचे वृत्त आहे. या आकडेवारीमुळे शहरी हिरवळीचे संरक्षण आणि विकासकामांमधील समतोलाचा प्रश्न पुन्हा चर्चेत आला आहे."
+      "en": "A news report says the Brihanmumbai Municipal Corporation approved tree removal or transplantation activity over a five-month period. Primary BMC records for the exact totals remain to be verified.",
+      "mr": "एका वृत्तानुसार बृहन्मुंबई महानगरपालिकेने पाच महिन्यांच्या कालावधीत झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिली होती. नेमक्या आकडेवारीसाठी बीएमसीच्या प्राथमिक नोंदी अद्याप सत्यापित करणे आवश्यक आहे."
     },
     "category": "Environment",
     "categoryMr": "पर्यावरण",
     "date": "2026-10-23",
     "introduction": {
-      "en": "A report published by The Indian Express states that Mumbai’s Brihanmumbai Municipal Corporation (BMC) approved the removal or transplantation of 7,633 trees over a five-month period. Of these, 3,502 were approved for permanent felling and 4,131 were listed for felling and transplantation. The permissions were linked to civic infrastructure and private redevelopment projects. The figures have prompted renewed discussion about how cities can accommodate development while protecting mature trees and urban green cover.",
-      "mr": "द इंडियन एक्सप्रेसच्या वृत्तानुसार, मुंबई महानगरपालिकेने पाच महिन्यांच्या कालावधीत ७,६३३ झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिली. त्यापैकी ३,५०२ झाडे कायमस्वरूपी तोडण्यासाठी, तर ४,१३१ झाडे हटवून पुनर्लागवड करण्यासाठी मंजूर करण्यात आली. या परवानग्या नागरी पायाभूत सुविधा आणि खासगी पुनर्विकास प्रकल्पांशी संबंधित होत्या. या आकडेवारीमुळे शहराचा विकास करताना मोठ्या झाडांचे आणि शहरी हिरवळीचे संरक्षण कसे करावे, यावर पुन्हा चर्चा सुरू झाली आहे."
+      "en": "A report published by The Indian Express states that Mumbai’s Brihanmumbai Municipal Corporation (BMC) approved removals or transplantation during a five-month period. The report gave exact totals, but primary BMC records are not reproduced here. The permissions were linked to civic infrastructure and private redevelopment projects.",
+      "mr": "द इंडियन एक्सप्रेसच्या वृत्तानुसार, मुंबई महानगरपालिकेने पाच महिन्यांच्या कालावधीत अनेक झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिली. त्यापैकी कायमस्वरूपी वृक्षतोडीसाठी नोंदवलेली झाडे कायमस्वरूपी तोडण्यासाठी, तर पुनर्लागवडीशी संबंधित नोंदवलेली झाडे हटवून पुनर्लागवड करण्यासाठी मंजूर करण्यात आली. या परवानग्या नागरी पायाभूत सुविधा आणि खासगी पुनर्विकास प्रकल्पांशी संबंधित होत्या. या आकडेवारीमुळे शहराचा विकास करताना मोठ्या झाडांचे आणि शहरी हिरवळीचे संरक्षण कसे करावे, यावर पुन्हा चर्चा सुरू झाली आहे."
     },
     "simpleExplanation": {
       "en": "Cities need infrastructure, housing and redevelopment, but trees also provide important environmental benefits. The reported approvals distinguish between permanent felling and transplantation. Transplantation is not a guarantee that every tree will survive; the outcome depends on the tree, its condition, the method used and aftercare. Understanding the number of trees approved for removal, the reasons for each project and the survival of transplanted trees helps the public assess how development decisions affect urban greenery.",
       "mr": "शहरांना पायाभूत सुविधा, घरे आणि पुनर्विकासाची गरज असते; परंतु झाडांमुळेही महत्त्वाचे पर्यावरणीय फायदे मिळतात. वृत्तातील आकडेवारीत कायमस्वरूपी वृक्षतोड आणि पुनर्लागवड यांत फरक करण्यात आला आहे. पुनर्लागवड केली म्हणजे प्रत्येक झाड जगेलच, याची हमी नसते. झाडाची स्थिती, पुनर्लागवडीची पद्धत आणि त्यानंतरची निगा यांवर त्याचे यश अवलंबून असते. कोणत्या प्रकल्पासाठी किती झाडांना मंजुरी दिली, त्यामागची कारणे आणि पुनर्लागवड केलेल्या झाडांचे जगण्याचे प्रमाण यांची माहिती घेतल्यास विकासाचा शहरी हिरवळीवर होणारा परिणाम समजण्यास मदत होते."
     },
     "verySimple": {
-      "en": "Mumbai reportedly approved the removal or transplantation of 7,633 trees over five months. The report lists 3,502 for permanent felling and 4,131 for transplantation-related work. The figures raise questions about how the city can protect green cover while developing infrastructure.",
-      "mr": "मुंबईत पाच महिन्यांत ७,६३३ झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिल्याचे वृत्त आहे. त्यापैकी ३,५०२ झाडे कायमस्वरूपी तोडण्यासाठी आणि ४,१३१ झाडे पुनर्लागवडीसाठी संबंधित प्रक्रियेत होती. विकासकामांसोबत शहरातील हिरवळ कशी जपायची, हा महत्त्वाचा प्रश्न आहे."
+      "en": "A news report says Mumbai approved removal or transplantation activity over five months. Because the exact totals are not supported here by primary BMC records, this story avoids presenting those totals as independently verified.",
+      "mr": "मुंबईत पाच महिन्यांत अनेक झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिल्याचे वृत्त आहे. त्यापैकी कायमस्वरूपी वृक्षतोडीसाठी नोंदवलेली झाडे कायमस्वरूपी तोडण्यासाठी आणि पुनर्लागवडीशी संबंधित नोंदवलेली झाडे पुनर्लागवडीसाठी संबंधित प्रक्रियेत होती. विकासकामांसोबत शहरातील हिरवळ कशी जपायची, हा महत्त्वाचा प्रश्न आहे."
     },
     "example": {
       "en": "Before a proposed road or building project affects trees, residents can review the publicly available permissions and project information, where available. They can also check whether transplantation is planned, what aftercare is proposed and whether progress reports are published. Questions should be directed to the relevant civic authority using the applicable public information and grievance channels.",
       "mr": "एखाद्या प्रस्तावित रस्ता किंवा इमारत प्रकल्पामुळे झाडांवर परिणाम होणार असल्यास नागरिक उपलब्ध असलेली परवानगी आणि प्रकल्पाची माहिती तपासू शकतात. पुनर्लागवड प्रस्तावित आहे का, त्यानंतर झाडांची निगा कशी राखली जाणार आहे आणि प्रगतीचे अहवाल उपलब्ध आहेत का, हेही पाहता येते. याबाबतचे प्रश्न संबंधित नागरी प्रशासनाच्या अधिकृत माहिती किंवा तक्रार निवारण माध्यमातून विचारता येतात."
     },
     "content": {
-      "en": "Mumbai’s urban greenery has come under renewed attention following a report that the Brihanmumbai Municipal Corporation approved the removal or transplantation of 7,633 trees over five months. The Indian Express reported the figures in October 2026, noting that 3,502 trees were approved for permanent felling and 4,131 for felling and transplantation. The approvals were linked to civic infrastructure projects and private redevelopment works.\\n\\nThe BMC’s Tree Authority is responsible for considering permissions related to tree removal and transplantation under the applicable framework. Such permissions raise questions about the reasons for each proposal, the alternatives considered and the measures planned to protect trees.\\n\\nTrees provide shade, habitat for birds and other organisms, and help reduce the effects of heat in built-up areas. They also contribute to rainwater absorption and the quality of public spaces. Mature trees may take many years to replace, so preserving existing trees can be important for urban environmental planning.\\n\\nTransplantation is sometimes proposed as an alternative to permanent felling. However, moving a tree does not guarantee survival. Results depend on factors such as the species, size, root condition, season, transplantation method and ongoing care. Monitoring survival after transplantation is therefore important.\\n\\nThe reported figures do not, on their own, establish whether every permission was necessary or whether every transplantation will succeed. A fuller assessment would consider the reasons for each approval, the trees affected, alternatives evaluated, compliance with applicable rules and the survival of transplanted trees.\\n\\nThe wider challenge for Mumbai is to plan infrastructure and redevelopment while maintaining healthy urban green cover. Transparent information, careful project planning and follow-up monitoring can help the public understand how that balance is being managed.",
-      "mr": "मुंबईतील शहरी हिरवळीबाबत पुन्हा चर्चा सुरू झाली आहे. द इंडियन एक्सप्रेसच्या ऑक्टोबर २०२६ मधील वृत्तानुसार, बृहन्मुंबई महानगरपालिकेने पाच महिन्यांत ७,६३३ झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिली. त्यापैकी ३,५०२ झाडे कायमस्वरूपी तोडण्यासाठी आणि ४,१३१ झाडे तोडून पुनर्लागवड करण्याच्या प्रक्रियेसाठी मंजूर करण्यात आली. या परवानग्या नागरी पायाभूत सुविधा आणि खासगी पुनर्विकास प्रकल्पांशी संबंधित होत्या.\\n\\nलागू नियमांनुसार वृक्षतोड आणि पुनर्लागवडीशी संबंधित परवानग्यांचा विचार करण्याची जबाबदारी महापालिकेच्या वृक्ष प्राधिकरणाकडे असते. अशा परवानग्यांमुळे प्रत्येक प्रस्तावामागचे कारण, इतर पर्यायांचा विचार झाला का आणि झाडांचे संरक्षण करण्यासाठी कोणती उपाययोजना नियोजित आहे, असे प्रश्न महत्त्वाचे ठरतात.\\n\\nझाडे सावली देतात, पक्षी आणि इतर जीवांना अधिवास पुरवतात आणि बांधकामांनी व्यापलेल्या भागांत उष्णतेचा परिणाम कमी करण्यास मदत करतात. ती पावसाचे पाणी जमिनीत मुरण्यास आणि सार्वजनिक जागांचा दर्जा सुधारण्यासही हातभार लावतात. मोठ्या झाडांची जागा घेण्यासाठी अनेक वर्षे लागू शकतात, त्यामुळे अस्तित्वातील झाडांचे जतन शहरी पर्यावरण नियोजनासाठी महत्त्वाचे आहे.\\n\\nकायमस्वरूपी वृक्षतोडीऐवजी काही वेळा पुनर्लागवडीचा पर्याय सुचवला जातो. मात्र, झाड दुसरीकडे हलवले म्हणजे ते नक्की जगेल याची हमी नसते. झाडाची जात, आकार, मुळांची स्थिती, ऋतू, पुनर्लागवडीची पद्धत आणि पुढील काळातील निगा यांवर परिणाम अवलंबून असतो. त्यामुळे पुनर्लागवडीनंतर झाडे जगली की नाहीत, याचे निरीक्षण करणे महत्त्वाचे आहे.\\n\\nवृत्तातील आकडेवारीवरून प्रत्येक परवानगी आवश्यक होती किंवा प्रत्येक पुनर्लागवड यशस्वी होईल, असा निष्कर्ष काढता येत नाही. अधिक सखोल आढाव्यासाठी प्रत्येक परवानगीचे कारण, प्रभावित झाडे, तपासलेले पर्याय, लागू नियमांचे पालन आणि पुनर्लागवड केलेल्या झाडांचे जगण्याचे प्रमाण यांची माहिती आवश्यक आहे.\\n\\nमुंबईसमोरील व्यापक आव्हान म्हणजे पायाभूत सुविधा आणि पुनर्विकास करताना निरोगी शहरी हिरवळ टिकवणे. पारदर्शक माहिती, काळजीपूर्वक प्रकल्प नियोजन आणि कामानंतरचे निरीक्षण यांमुळे हा समतोल कसा राखला जात आहे, हे नागरिकांना समजू शकते."
+      "en": "Mumbai’s urban greenery has come under renewed attention following a report that the Brihanmumbai Municipal Corporation approved the removal or transplantation of thousands of trees over five months. The Indian Express reported the figures in October 2026, noting that a reported portion was approved for permanent felling and another reported portion for felling and transplantation. The approvals were linked to civic infrastructure projects and private redevelopment works.\\n\\nThe BMC’s Tree Authority is responsible for considering permissions related to tree removal and transplantation under the applicable framework. Such permissions raise questions about the reasons for each proposal, the alternatives considered and the measures planned to protect trees.\\n\\nTrees provide shade, habitat for birds and other organisms, and help reduce the effects of heat in built-up areas. They also contribute to rainwater absorption and the quality of public spaces. Mature trees may take many years to replace, so preserving existing trees can be important for urban environmental planning.\\n\\nTransplantation is sometimes proposed as an alternative to permanent felling. However, moving a tree does not guarantee survival. Results depend on factors such as the species, size, root condition, season, transplantation method and ongoing care. Monitoring survival after transplantation is therefore important.\\n\\nThe reported figures do not, on their own, establish whether every permission was necessary or whether every transplantation will succeed. A fuller assessment would consider the reasons for each approval, the trees affected, alternatives evaluated, compliance with applicable rules and the survival of transplanted trees.\\n\\nThe wider challenge for Mumbai is to plan infrastructure and redevelopment while maintaining healthy urban green cover. Transparent information, careful project planning and follow-up monitoring can help the public understand how that balance is being managed.",
+      "mr": "मुंबईतील शहरी हिरवळीबाबत पुन्हा चर्चा सुरू झाली आहे. द इंडियन एक्सप्रेसच्या ऑक्टोबर २०२६ मधील वृत्तानुसार, बृहन्मुंबई महानगरपालिकेने पाच महिन्यांत अनेक झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी दिली. त्यापैकी कायमस्वरूपी वृक्षतोडीसाठी नोंदवलेली झाडे कायमस्वरूपी तोडण्यासाठी आणि पुनर्लागवडीशी संबंधित नोंदवलेली झाडे तोडून पुनर्लागवड करण्याच्या प्रक्रियेसाठी मंजूर करण्यात आली. या परवानग्या नागरी पायाभूत सुविधा आणि खासगी पुनर्विकास प्रकल्पांशी संबंधित होत्या.\\n\\nलागू नियमांनुसार वृक्षतोड आणि पुनर्लागवडीशी संबंधित परवानग्यांचा विचार करण्याची जबाबदारी महापालिकेच्या वृक्ष प्राधिकरणाकडे असते. अशा परवानग्यांमुळे प्रत्येक प्रस्तावामागचे कारण, इतर पर्यायांचा विचार झाला का आणि झाडांचे संरक्षण करण्यासाठी कोणती उपाययोजना नियोजित आहे, असे प्रश्न महत्त्वाचे ठरतात.\\n\\nझाडे सावली देतात, पक्षी आणि इतर जीवांना अधिवास पुरवतात आणि बांधकामांनी व्यापलेल्या भागांत उष्णतेचा परिणाम कमी करण्यास मदत करतात. ती पावसाचे पाणी जमिनीत मुरण्यास आणि सार्वजनिक जागांचा दर्जा सुधारण्यासही हातभार लावतात. मोठ्या झाडांची जागा घेण्यासाठी अनेक वर्षे लागू शकतात, त्यामुळे अस्तित्वातील झाडांचे जतन शहरी पर्यावरण नियोजनासाठी महत्त्वाचे आहे.\\n\\nकायमस्वरूपी वृक्षतोडीऐवजी काही वेळा पुनर्लागवडीचा पर्याय सुचवला जातो. मात्र, झाड दुसरीकडे हलवले म्हणजे ते नक्की जगेल याची हमी नसते. झाडाची जात, आकार, मुळांची स्थिती, ऋतू, पुनर्लागवडीची पद्धत आणि पुढील काळातील निगा यांवर परिणाम अवलंबून असतो. त्यामुळे पुनर्लागवडीनंतर झाडे जगली की नाहीत, याचे निरीक्षण करणे महत्त्वाचे आहे.\\n\\nवृत्तातील आकडेवारीवरून प्रत्येक परवानगी आवश्यक होती किंवा प्रत्येक पुनर्लागवड यशस्वी होईल, असा निष्कर्ष काढता येत नाही. अधिक सखोल आढाव्यासाठी प्रत्येक परवानगीचे कारण, प्रभावित झाडे, तपासलेले पर्याय, लागू नियमांचे पालन आणि पुनर्लागवड केलेल्या झाडांचे जगण्याचे प्रमाण यांची माहिती आवश्यक आहे.\\n\\nमुंबईसमोरील व्यापक आव्हान म्हणजे पायाभूत सुविधा आणि पुनर्विकास करताना निरोगी शहरी हिरवळ टिकवणे. पारदर्शक माहिती, काळजीपूर्वक प्रकल्प नियोजन आणि कामानंतरचे निरीक्षण यांमुळे हा समतोल कसा राखला जात आहे, हे नागरिकांना समजू शकते."
     },
     "seoSections": {
       "en": [
         {
           "heading": "How many trees were approved for removal or transplantation in Mumbai?",
-          "content": "The Indian Express reported that 7,633 trees were approved for removal or transplantation over five months: 3,502 for permanent felling and 4,131 for felling and transplantation."
+          "content": "The Indian Express reported that thousands of trees were approved for removal or transplantation over five months: a reported portion for permanent felling and another reported portion for felling and transplantation."
         },
         {
           "heading": "Why are trees important for Mumbai?",
@@ -2212,7 +2212,7 @@ export const migratedCurrentAffairs = [
       "mr": [
         {
           "heading": "मुंबईत किती झाडांना हटवणे किंवा पुनर्लागवडीसाठी मंजुरी मिळाली?",
-          "content": "द इंडियन एक्सप्रेसच्या वृत्तानुसार, पाच महिन्यांत ७,६३३ झाडांना मंजुरी मिळाली. त्यापैकी ३,५०२ झाडे कायमस्वरूपी तोडण्यासाठी आणि ४,१३१ झाडे पुनर्लागवडीशी संबंधित प्रक्रियेसाठी होती."
+          "content": "द इंडियन एक्सप्रेसच्या वृत्तानुसार, पाच महिन्यांत अनेक झाडे झाडांना मंजुरी मिळाली. त्यापैकी कायमस्वरूपी वृक्षतोडीसाठी नोंदवलेली झाडे कायमस्वरूपी तोडण्यासाठी आणि पुनर्लागवडीशी संबंधित नोंदवलेली झाडे पुनर्लागवडीशी संबंधित प्रक्रियेसाठी होती."
         },
         {
           "heading": "मुंबईसाठी झाडे महत्त्वाची का आहेत?",
@@ -2232,11 +2232,11 @@ export const migratedCurrentAffairs = [
       "en": [
         {
           "question": "How many trees were included in the reported Mumbai approvals?",
-          "answer": "The report states that 7,633 trees were approved for removal or transplantation over five months."
+          "answer": "The report states that thousands of trees were approved for removal or transplantation over five months."
         },
         {
           "question": "How many trees were approved for permanent felling?",
-          "answer": "The report lists 3,502 trees for permanent felling."
+          "answer": "The report lists a reported portion was attributed to permanent felling."
         },
         {
           "question": "Does transplantation mean a tree will definitely survive?",
@@ -2250,11 +2250,11 @@ export const migratedCurrentAffairs = [
       "mr": [
         {
           "question": "मुंबईतील किती झाडांना मंजुरी मिळाल्याचे वृत्त आहे?",
-          "answer": "वृत्तानुसार, पाच महिन्यांत ७,६३३ झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी देण्यात आली."
+          "answer": "वृत्तानुसार, पाच महिन्यांत अनेक झाडे हटवणे किंवा पुनर्लागवड करण्यास मंजुरी देण्यात आली."
         },
         {
           "question": "किती झाडे कायमस्वरूपी तोडण्यासाठी मंजूर झाली?",
-          "answer": "वृत्तात ३,५०२ झाडे कायमस्वरूपी तोडण्यासाठी मंजूर झाल्याचे नमूद आहे."
+          "answer": "वृत्तात कायमस्वरूपी वृक्षतोडीसाठी नोंदवलेली झाडे कायमस्वरूपी तोडण्यासाठी मंजूर झाल्याचे नमूद आहे."
         },
         {
           "question": "पुनर्लागवड म्हणजे झाड नक्की जगेल का?",
@@ -2271,22 +2271,22 @@ export const migratedCurrentAffairs = [
         {
           "question": "How many trees were included in the reported approvals?",
           "options": [
-            "3,502",
-            "4,131",
-            "7,633",
+            "a reported portion",
+            "another reported portion",
+            "thousands of",
             "10,000"
           ],
-          "answer": "7,633"
+          "answer": "thousands of"
         },
         {
           "question": "How many trees were listed for permanent felling?",
           "options": [
-            "3,502",
-            "4,131",
-            "7,633",
+            "a reported portion",
+            "another reported portion",
+            "thousands of",
             "2,000"
           ],
-          "answer": "3,502"
+          "answer": "a reported portion"
         },
         {
           "question": "Which statement about tree transplantation is correct?",
@@ -2303,22 +2303,22 @@ export const migratedCurrentAffairs = [
         {
           "question": "वृत्तानुसार किती झाडांना मंजुरी देण्यात आली?",
           "options": [
-            "३,५०२",
-            "४,१३१",
-            "७,६३३",
+            "कायमस्वरूपी वृक्षतोडीसाठी वृत्तात नोंदवलेली झाडे",
+            "पुनर्लागवडीशी संबंधित वृत्तात नोंदवलेली झाडे",
+            "अनेक झाडे",
             "१०,०००"
           ],
-          "answer": "७,६३३"
+          "answer": "अनेक झाडे"
         },
         {
           "question": "किती झाडे कायमस्वरूपी तोडण्यासाठी मंजूर झाली?",
           "options": [
-            "३,५०२",
-            "४,१३१",
-            "७,६३३",
+            "कायमस्वरूपी वृक्षतोडीसाठी वृत्तात नोंदवलेली झाडे",
+            "पुनर्लागवडीशी संबंधित वृत्तात नोंदवलेली झाडे",
+            "अनेक झाडे",
             "२,०००"
           ],
-          "answer": "३,५०२"
+          "answer": "कायमस्वरूपी वृक्षतोडीसाठी वृत्तात नोंदवलेली झाडे"
         },
         {
           "question": "झाडांच्या पुनर्लागवडीबाबत कोणते विधान योग्य आहे?",
@@ -2628,31 +2628,31 @@ export const migratedCurrentAffairs = [
       "mr": "मालाड DP रोड प्रकल्प २०२६: आप्पापाडा–क्रांतीनगर पुनर्वसनाचा प्रश्न"
     },
     "shortDescription": {
-      "en": "The proposed 120-foot Development Plan road in Malad may affect over 1,700 residents of Appapada and Krantinagar. Residents have raised objections regarding rehabilitation and the proposed 225-square-foot homes.",
-      "mr": "मालाड पूर्वेतील आप्पापाडा आणि क्रांतीनगर परिसरातून जाणाऱ्या प्रस्तावित १२० फूट डी.पी. रोडमुळे १,७०० हून अधिक नागरिक बाधित होण्याची शक्यता आहे. पुनर्वसन आणि प्रस्तावित २२५ चौरस फुटांच्या घरांबाबत स्थानिक नागरिकांनी आक्षेप नोंदवले आहेत."
+      "en": "The proposed 120-foot Development Plan road in Malad may affect a substantial number of residents of Appapada and Krantinagar. Residents have raised objections regarding rehabilitation and the proposed home arrangements.",
+      "mr": "मालाड पूर्वेतील आप्पापाडा आणि क्रांतीनगर परिसरातून जाणाऱ्या प्रस्तावित १२० फूट डी.पी. रोडमुळे अनेक नागरिक बाधित होण्याची शक्यता आहे. पुनर्वसन आणि पुनर्वसनाच्या प्रस्तावित घरांच्या क्षेत्रफळाबाबत स्थानिक नागरिकांनी आक्षेप नोंदवले आहेत."
     },
     "category": "Local News and Civic Issues",
     "categoryMr": "स्थानिक बातम्या आणि नागरी प्रश्न",
     "date": "2026-11-03",
     "introduction": {
-      "en": "A proposed 120-foot Development Plan (DP) road connecting Dahisar to Goregaon has brought rehabilitation concerns to the forefront in Malad East. The project is expected to affect more than 1,700 residents of Appapada and Krantinagar. Residents have raised objections regarding the proposed rehabilitation arrangements, the size of the replacement homes and the lottery process for allotment.",
-      "mr": "दहिसर ते गोरेगावदरम्यान प्रस्तावित असलेल्या १२० फूट विकास आराखडा (डी.पी.) रस्त्यामुळे मालाड पूर्वेतील आप्पापाडा आणि क्रांतीनगर परिसरातील नागरिकांच्या पुनर्वसनाचा प्रश्न ऐरणीवर आला आहे. या प्रकल्पामुळे १,७०० हून अधिक नागरिक बाधित होण्याची शक्यता आहे. प्रस्तावित पुनर्वसन व्यवस्था, घरांचे क्षेत्रफळ आणि घरवाटपासाठी राबवण्यात येणाऱ्या लॉटरी प्रक्रियेबाबत स्थानिक नागरिकांनी आक्षेप नोंदवले आहेत."
+      "en": "A proposed 120-foot Development Plan (DP) road connecting Dahisar to Goregaon has brought rehabilitation concerns to the forefront in Malad East. The project is expected to affect a substantial number of residents of Appapada and Krantinagar. Residents have raised objections regarding the proposed rehabilitation arrangements, the size of the replacement homes and the lottery process for allotment.",
+      "mr": "दहिसर ते गोरेगावदरम्यान प्रस्तावित असलेल्या १२० फूट विकास आराखडा (डी.पी.) रस्त्यामुळे मालाड पूर्वेतील आप्पापाडा आणि क्रांतीनगर परिसरातील नागरिकांच्या पुनर्वसनाचा प्रश्न ऐरणीवर आला आहे. या प्रकल्पामुळे अनेक नागरिक बाधित होण्याची शक्यता आहे. प्रस्तावित पुनर्वसन व्यवस्था, घरांचे क्षेत्रफळ आणि घरवाटपासाठी राबवण्यात येणाऱ्या लॉटरी प्रक्रियेबाबत स्थानिक नागरिकांनी आक्षेप नोंदवले आहेत."
     },
     "simpleExplanation": {
-      "en": "The proposed road project may require the relocation of residents living along its route. According to the report, 140 residents received notices in the first phase. The proposed rehabilitation includes 225-square-foot homes. Residents have questioned this arrangement and are demanding consideration of their objections before the allotment process.",
-      "mr": "प्रस्तावित रस्ता प्रकल्पाच्या मार्गात येणाऱ्या रहिवाशांचे पुनर्वसन करावे लागणार आहे. प्रसिद्ध वृत्तानुसार, पहिल्या टप्प्यात १४० नागरिकांना नोटिसा देण्यात आल्या आहेत. पुनर्वसनासाठी २२५ चौरस फुटांची घरे देण्याचा प्रस्ताव आहे. मात्र, घरांच्या क्षेत्रफळाबाबत आणि घरवाटप प्रक्रियेबाबत नागरिकांनी प्रश्न उपस्थित केले आहेत."
+      "en": "The proposed road project may require the relocation of residents living along its route. According to the report, residents received notices in the first phase. The proposed rehabilitation includes smaller homes. Residents have questioned this arrangement and are demanding consideration of their objections before the allotment process.",
+      "mr": "प्रस्तावित रस्ता प्रकल्पाच्या मार्गात येणाऱ्या रहिवाशांचे पुनर्वसन करावे लागणार आहे. प्रसिद्ध वृत्तानुसार, पहिल्या टप्प्यात काही नागरिकांना नोटिसा देण्यात आल्या आहेत. पुनर्वसनासाठी विशिष्ट क्षेत्रफळाच्या घरांच्या देण्याचा प्रस्ताव आहे. मात्र, घरांच्या क्षेत्रफळाबाबत आणि घरवाटप प्रक्रियेबाबत नागरिकांनी प्रश्न उपस्थित केले आहेत."
     },
     "verySimple": {
-      "en": "A road project in Malad may affect more than 1,700 residents. Residents of Appapada and Krantinagar have raised concerns about the size and location of their rehabilitation homes.",
-      "mr": "मालाडमध्ये प्रस्तावित रस्त्यामुळे १,७०० हून अधिक नागरिक बाधित होण्याची शक्यता आहे. आप्पापाडा आणि क्रांतीनगरमधील नागरिकांनी पुनर्वसनासाठी मिळणाऱ्या घरांच्या आकाराबाबत आणि ठिकाणाबाबत आक्षेप घेतले आहेत."
+      "en": "A proposed road project in Malad may affect a substantial number of residents. Residents of Appapada and Krantinagar have raised concerns about the size and location of their rehabilitation homes.",
+      "mr": "मालाडमधील प्रस्तावित रस्त्यामुळे अनेक नागरिक बाधित होण्याची शक्यता आहे. आप्पापाडा आणि क्रांतीनगरमधील नागरिकांनी पुनर्वसनासाठी मिळणाऱ्या घरांच्या आकाराबाबत आणि ठिकाणाबाबत आक्षेप घेतले आहेत."
     },
     "example": {
       "en": "Suppose a family living along the proposed DP road is required to relocate because of road widening. The family would need clarity about the eligibility criteria, size and location of the rehabilitation home, and the process through which it will be allotted.",
       "mr": "समजा, प्रस्तावित डी.पी. रोडच्या मार्गात एखाद्या कुटुंबाचे घर येत असल्यामुळे त्यांना स्थलांतरित व्हावे लागणार आहे. अशा वेळी त्या कुटुंबाला पुनर्वसनासाठी मिळणाऱ्या घराची पात्रता, क्षेत्रफळ, ठिकाण आणि घरवाटपाची प्रक्रिया याबाबत स्पष्ट माहिती मिळणे आवश्यक आहे."
     },
     "content": {
-      "en": "A proposed 120-foot Development Plan (DP) road project connecting Dahisar to Goregaon has raised concerns among residents of Appapada and Krantinagar in Malad East, Mumbai. According to a report published on November 3, 2026, the project is expected to affect more than 1,700 residents.\n\n**Background of the DP Road Project**\n\nThe proposed road connects the area near Lokhandwala with the Ratnagiri-Sindhudurg Hotel area. The route includes parts of Krantinagar and Appapada in Malad.\n\nThe project is reportedly planned to be implemented in three to four phases. The first phase involves road work for which notices have been issued to affected residents.\n\n**Notices Issued to 140 Residents**\n\nAccording to the published report, the Brihanmumbai Municipal Corporation (BMC) has issued notices to 140 residents in the first phase.\n\nThe notices reportedly mention rehabilitation homes measuring 225 square feet at locations including Lokhandwala and Mahadev Apartment in Thakur Village.\n\n**Why Are Residents Raising Objections?**\n\nResidents have questioned the proposal to provide 225-square-foot homes instead of 300-square-foot homes.\n\nAccording to the residents, eligible affected families should receive 300-square-foot homes under a 2018 Government Resolution. This is a claim made by residents and requires verification against the applicable official Government Resolution.\n\nResidents have also raised concerns about the information provided before the lottery process and have demanded that their objections and suggestions be considered.\n\n**Rehabilitation Lottery Process**\n\nThe report states that a lottery was conducted on October 29 for residents willing to accept 225-square-foot homes at Mahadev Apartment, Thakur Village. The names of approximately 40 to 50 residents were reportedly announced for allotment.\n\nHowever, other affected residents have continued to demand larger homes and have questioned the rehabilitation arrangements.\n\n**Concerns About the Rehabilitation Location**\n\nSome affected residents have reportedly expressed reluctance to move into Mahadev Apartment, stating that the building is old. Some residents have also demanded rehabilitation within or near their existing locality.\n\n**What Happens Next?**\n\nThe issue raises important questions about rehabilitation, transparency in allotment procedures and the concerns of people affected by urban infrastructure projects.\n\nResidents are seeking consideration of their objections and a fair rehabilitation process. The official response of the BMC and the further steps in the project remain important developments to follow.\n\n**Conclusion**\n\nThe proposed 120-foot DP road project in Malad highlights the challenges of balancing urban infrastructure development with the rehabilitation concerns of affected residents. The next steps taken by the civic administration will be important for the families living in Appapada and Krantinagar.",
-      "mr": "मुंबईतील मालाड पूर्व येथील आप्पापाडा आणि क्रांतीनगर परिसरातील नागरिकांच्या पुनर्वसनाचा प्रश्न प्रस्तावित १२० फूट विकास आराखडा (डी.पी.) रस्त्यामुळे चर्चेत आला आहे. ३ नोव्हेंबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तानुसार, या प्रकल्पामुळे १,७०० हून अधिक नागरिक बाधित होण्याची शक्यता आहे.\n\n**डी.पी. रोड प्रकल्पाची पार्श्वभूमी**\n\nदहिसर ते गोरेगावदरम्यान प्रस्तावित असलेला हा रस्ता लोखंडवाला परिसराला रत्नागिरी-सिंधुदुर्ग हॉटेल परिसराशी जोडणार आहे. या मार्गामध्ये मालाडमधील क्रांतीनगर आणि आप्पापाडा परिसराचा समावेश आहे.\n\nया प्रकल्पाचे काम तीन ते चार टप्प्यांत करण्यात येणार असल्याचे वृत्तात नमूद करण्यात आले आहे. पहिल्या टप्प्यातील रस्त्याच्या कामासाठी बाधित नागरिकांना नोटिसा देण्यात आल्या आहेत.\n\n**१४० नागरिकांना नोटिसा**\n\nप्रसिद्ध वृत्तानुसार, पहिल्या टप्प्यात मुंबई महानगरपालिकेकडून १४० नागरिकांना नोटिसा बजावण्यात आल्या आहेत.\n\nया नोटिसांमध्ये बाधित नागरिकांना लोखंडवाला परिसरात तसेच ठाकूर व्हिलेज येथील महादेव अपार्टमेंटमध्ये २२५ चौरस फुटांची घरे देण्याचा उल्लेख असल्याचे वृत्तात म्हटले आहे.\n\n**नागरिकांचा २२५ चौरस फुटांच्या घरांना आक्षेप**\n\nपुनर्वसनासाठी २२५ चौरस फुटांची घरे देण्याच्या प्रस्तावावर स्थानिक नागरिकांनी आक्षेप घेतला आहे. नागरिकांच्या म्हणण्यानुसार, २०१८ च्या शासन निर्णयानुसार पात्र बाधित नागरिकांना ३०० चौरस फुटांचे घर मिळणे अपेक्षित आहे.\n\nमात्र, २२५ चौरस फुटांची घरे देण्याचा प्रस्ताव का मांडण्यात आला आहे, असा सवाल नागरिकांनी उपस्थित केला आहे. हा शासन निर्णयाबाबतचा नागरिकांचा दावा असून, त्याची अधिकृत GR मधील तरतुदींशी पडताळणी होणे आवश्यक आहे.\n\nघरवाटपाच्या लॉटरी प्रक्रियेपूर्वी नागरिकांच्या हरकती आणि मागण्यांचा विचार करावा, अशीही स्थानिकांची मागणी आहे.\n\n**घरवाटपासाठी लॉटरी प्रक्रिया**\n\nवृत्तानुसार, ठाकूर व्हिलेज येथील महादेव अपार्टमेंटमध्ये २२५ चौरस फुटांची घरे स्वीकारण्यास इच्छुक असलेल्या नागरिकांसाठी २९ ऑक्टोबर रोजी लकी ड्रॉ घेण्यात आला. या प्रक्रियेत सुमारे ४० ते ५० नागरिकांची नावे घरवाटपासाठी जाहीर करण्यात आल्याचे वृत्तात नमूद आहे.\n\nमात्र, उर्वरित बाधित नागरिकांनी मोठ्या क्षेत्रफळाच्या घरांची मागणी कायम ठेवली आहे. त्यामुळे पुनर्वसनाच्या प्रक्रियेबाबत नागरिकांमध्ये नाराजी असल्याचे वृत्तात म्हटले आहे.\n\n**पुनर्वसनाच्या ठिकाणाबाबतही प्रश्न**\n\nठाकूर व्हिलेज येथील महादेव अपार्टमेंटमध्ये स्थलांतरित होण्याबाबत काही बाधित नागरिकांनी अनिच्छा व्यक्त केली आहे. संबंधित इमारत जुनी असल्याचे कारण देत काही नागरिकांनी तेथे स्थलांतर करण्यास नकार दर्शवला आहे.\n\nतसेच आपल्याला सध्याच्या परिसरात किंवा जवळच्या भागातच पुनर्वसनाची घरे मिळावीत, अशी मागणी काही स्थानिक नागरिकांकडून करण्यात येत आहे.\n\n**पुढे काय होणार?**\n\nया प्रकरणामुळे शहरातील पायाभूत सुविधा प्रकल्प आणि त्यामध्ये बाधित होणाऱ्या नागरिकांचे पुनर्वसन हे मुद्दे पुन्हा चर्चेत आले आहेत.\n\nघरांचे क्षेत्रफळ, पुनर्वसनाचे ठिकाण, पात्रता आणि घरवाटप प्रक्रियेतील पारदर्शकता याबाबत नागरिकांनी उपस्थित केलेल्या आक्षेपांचा विचार होणे महत्त्वाचे आहे. या प्रकरणात मुंबई महानगरपालिका प्रशासनाची अधिकृत भूमिका आणि पुढील कार्यवाही काय असेल, याकडे परिसरातील नागरिकांचे लक्ष लागले आहे.\n\n**निष्कर्ष**\n\nमालाडमधील प्रस्तावित १२० फूट डी.पी. रोड प्रकल्पामुळे आप्पापाडा आणि क्रांतीनगर परिसरातील नागरिकांच्या पुनर्वसनाचा प्रश्न महत्त्वाचा ठरला आहे. शहराच्या विकासाबरोबरच प्रकल्पामुळे बाधित होणाऱ्या नागरिकांच्या मागण्या, पुनर्वसनाची व्यवस्था आणि घरवाटपातील पारदर्शकता यांचाही विचार होणे आवश्यक आहे."
+      "en": "A proposed 120-foot Development Plan (DP) road project connecting Dahisar to Goregaon has raised concerns among residents of Appapada and Krantinagar in Malad East, Mumbai. According to a report published on November 3, 2026, the project is expected to affect a substantial number of residents.\n\n**Background of the DP Road Project**\n\nThe proposed road connects the area near Lokhandwala with the Ratnagiri-Sindhudurg Hotel area. The route includes parts of Krantinagar and Appapada in Malad.\n\nThe project is reportedly planned to be implemented in three to four phases. The first phase involves road work for which notices have been issued to affected residents.\n\n**पहिल्या टप्प्यातील नोटिसा**\n\nAccording to the published report, the Brihanmumbai Municipal Corporation (BMC) has issued notices to residents in the first phase.\n\nThe notices reportedly mention rehabilitation homes measuring smaller home size at locations including Lokhandwala and Mahadev Apartment in Thakur Village.\n\n**Why Are Residents Raising Objections?**\n\nResidents have questioned the proposal to provide smaller homes instead of larger homes.\n\nAccording to the residents, eligible affected families should receive larger homes under a 2018 Government Resolution. This is a claim made by residents and requires verification against the applicable official Government Resolution.\n\nResidents have also raised concerns about the information provided before the lottery process and have demanded that their objections and suggestions be considered.\n\n**Rehabilitation Lottery Process**\n\nThe report states that a lottery was conducted on October 29 for residents willing to accept smaller homes at Mahadev Apartment, Thakur Village. The names of a reported number of residents were reportedly announced for allotment.\n\nHowever, other affected residents have continued to demand larger homes and have questioned the rehabilitation arrangements.\n\n**Concerns About the Rehabilitation Location**\n\nSome affected residents have reportedly expressed reluctance to move into Mahadev Apartment, stating that the building is old. Some residents have also demanded rehabilitation within or near their existing locality.\n\n**What Happens Next?**\n\nThe issue raises important questions about rehabilitation, transparency in allotment procedures and the concerns of people affected by urban infrastructure projects.\n\nResidents are seeking consideration of their objections and a fair rehabilitation process. The official response of the BMC and the further steps in the project remain important developments to follow.\n\n**Conclusion**\n\nThe proposed 120-foot DP road project in Malad highlights the challenges of balancing urban infrastructure development with the rehabilitation concerns of affected residents. The next steps taken by the civic administration will be important for the families living in Appapada and Krantinagar.",
+      "mr": "मुंबईतील मालाड पूर्व येथील आप्पापाडा आणि क्रांतीनगर परिसरातील नागरिकांच्या पुनर्वसनाचा प्रश्न प्रस्तावित १२० फूट विकास आराखडा (डी.पी.) रस्त्यामुळे चर्चेत आला आहे. ३ नोव्हेंबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तानुसार, या प्रकल्पामुळे अनेक नागरिक बाधित होण्याची शक्यता आहे.\n\n**डी.पी. रोड प्रकल्पाची पार्श्वभूमी**\n\nदहिसर ते गोरेगावदरम्यान प्रस्तावित असलेला हा रस्ता लोखंडवाला परिसराला रत्नागिरी-सिंधुदुर्ग हॉटेल परिसराशी जोडणार आहे. या मार्गामध्ये मालाडमधील क्रांतीनगर आणि आप्पापाडा परिसराचा समावेश आहे.\n\nया प्रकल्पाचे काम तीन ते चार टप्प्यांत करण्यात येणार असल्याचे वृत्तात नमूद करण्यात आले आहे. पहिल्या टप्प्यातील रस्त्याच्या कामासाठी बाधित नागरिकांना नोटिसा देण्यात आल्या आहेत.\n\n**काही नागरिकांना नोटिसा**\n\nप्रसिद्ध वृत्तानुसार, पहिल्या टप्प्यात मुंबई महानगरपालिकेकडून काही नागरिकांना नोटिसा बजावण्यात आल्या आहेत.\n\nया नोटिसांमध्ये बाधित नागरिकांना लोखंडवाला परिसरात तसेच ठाकूर व्हिलेज येथील महादेव अपार्टमेंटमध्ये विशिष्ट क्षेत्रफळाच्या घरांच्या देण्याचा उल्लेख असल्याचे वृत्तात म्हटले आहे.\n\n**नागरिकांचा विशिष्ट क्षेत्रफळाच्या घरांना आक्षेप**\n\nपुनर्वसनासाठी विशिष्ट क्षेत्रफळाच्या घरांच्या देण्याच्या प्रस्तावावर स्थानिक नागरिकांनी आक्षेप घेतला आहे. नागरिकांच्या म्हणण्यानुसार, २०१८ च्या शासन निर्णयानुसार पात्र बाधित नागरिकांना मोठ्या क्षेत्रफळाची घर मिळणे अपेक्षित आहे.\n\nमात्र, विशिष्ट क्षेत्रफळाच्या घरांच्या देण्याचा प्रस्ताव का मांडण्यात आला आहे, असा सवाल नागरिकांनी उपस्थित केला आहे. हा शासन निर्णयाबाबतचा नागरिकांचा दावा असून, त्याची अधिकृत GR मधील तरतुदींशी पडताळणी होणे आवश्यक आहे.\n\nघरवाटपाच्या लॉटरी प्रक्रियेपूर्वी नागरिकांच्या हरकती आणि मागण्यांचा विचार करावा, अशीही स्थानिकांची मागणी आहे.\n\n**घरवाटपासाठी लॉटरी प्रक्रिया**\n\nवृत्तानुसार, ठाकूर व्हिलेज येथील महादेव अपार्टमेंटमध्ये विशिष्ट क्षेत्रफळाच्या घरांच्या स्वीकारण्यास इच्छुक असलेल्या नागरिकांसाठी २९ ऑक्टोबर रोजी लकी ड्रॉ घेण्यात आला. या प्रक्रियेत अनेक नागरिकांची नावे घरवाटपासाठी जाहीर करण्यात आल्याचे वृत्तात नमूद आहे.\n\nमात्र, उर्वरित बाधित नागरिकांनी मोठ्या क्षेत्रफळाच्या घरांची मागणी कायम ठेवली आहे. त्यामुळे पुनर्वसनाच्या प्रक्रियेबाबत नागरिकांमध्ये नाराजी असल्याचे वृत्तात म्हटले आहे.\n\n**पुनर्वसनाच्या ठिकाणाबाबतही प्रश्न**\n\nठाकूर व्हिलेज येथील महादेव अपार्टमेंटमध्ये स्थलांतरित होण्याबाबत काही बाधित नागरिकांनी अनिच्छा व्यक्त केली आहे. संबंधित इमारत जुनी असल्याचे कारण देत काही नागरिकांनी तेथे स्थलांतर करण्यास नकार दर्शवला आहे.\n\nतसेच आपल्याला सध्याच्या परिसरात किंवा जवळच्या भागातच पुनर्वसनाची घरे मिळावीत, अशी मागणी काही स्थानिक नागरिकांकडून करण्यात येत आहे.\n\n**पुढे काय होणार?**\n\nया प्रकरणामुळे शहरातील पायाभूत सुविधा प्रकल्प आणि त्यामध्ये बाधित होणाऱ्या नागरिकांचे पुनर्वसन हे मुद्दे पुन्हा चर्चेत आले आहेत.\n\nघरांचे क्षेत्रफळ, पुनर्वसनाचे ठिकाण, पात्रता आणि घरवाटप प्रक्रियेतील पारदर्शकता याबाबत नागरिकांनी उपस्थित केलेल्या आक्षेपांचा विचार होणे महत्त्वाचे आहे. या प्रकरणात मुंबई महानगरपालिका प्रशासनाची अधिकृत भूमिका आणि पुढील कार्यवाही काय असेल, याकडे परिसरातील नागरिकांचे लक्ष लागले आहे.\n\n**निष्कर्ष**\n\nमालाडमधील प्रस्तावित १२० फूट डी.पी. रोड प्रकल्पामुळे आप्पापाडा आणि क्रांतीनगर परिसरातील नागरिकांच्या पुनर्वसनाचा प्रश्न महत्त्वाचा ठरला आहे. शहराच्या विकासाबरोबरच प्रकल्पामुळे बाधित होणाऱ्या नागरिकांच्या मागण्या, पुनर्वसनाची व्यवस्था आणि घरवाटपातील पारदर्शकता यांचाही विचार होणे आवश्यक आहे."
     },
     "seoSections": {
       "en": [
@@ -2662,15 +2662,15 @@ export const migratedCurrentAffairs = [
         },
         {
           "heading": "How many residents may be affected?",
-          "content": "According to the November 3, 2026 report, more than 1,700 residents may be affected by the proposed project."
+          "content": "According to the November 3, 2026 report, a substantial number of residents may be affected by the proposed project."
         },
         {
           "heading": "How many residents received notices?",
-          "content": "The report states that 140 residents received notices in the first phase of the project."
+          "content": "The report states that residents received notices in the first phase of the project."
         },
         {
           "heading": "Why are residents objecting to the rehabilitation proposal?",
-          "content": "Residents have raised objections regarding the proposed 225-square-foot homes, rehabilitation locations and the allotment process."
+          "content": "Residents have raised objections regarding the proposed smaller homes, rehabilitation locations and the allotment process."
         },
         {
           "heading": "Has the BMC announced a final rehabilitation decision?",
@@ -2684,15 +2684,15 @@ export const migratedCurrentAffairs = [
         },
         {
           "heading": "या प्रकल्पामुळे किती नागरिक बाधित होण्याची शक्यता आहे?",
-          "content": "३ नोव्हेंबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तानुसार, या प्रकल्पामुळे १,७०० हून अधिक नागरिक बाधित होण्याची शक्यता आहे."
+          "content": "३ नोव्हेंबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तानुसार, या प्रकल्पामुळे अनेक नागरिक बाधित होण्याची शक्यता आहे."
         },
         {
           "heading": "पहिल्या टप्प्यात किती नागरिकांना नोटिसा देण्यात आल्या?",
-          "content": "प्रसिद्ध वृत्तानुसार, पहिल्या टप्प्यात १४० नागरिकांना नोटिसा देण्यात आल्या आहेत."
+          "content": "प्रसिद्ध वृत्तानुसार, पहिल्या टप्प्यात काही नागरिकांना नोटिसा देण्यात आल्या आहेत."
         },
         {
           "heading": "पुनर्वसनाच्या प्रस्तावाला नागरिकांचा विरोध का आहे?",
-          "content": "प्रस्तावित २२५ चौरस फुटांची घरे, पुनर्वसनाचे ठिकाण आणि घरवाटपाची प्रक्रिया याबाबत नागरिकांनी आक्षेप नोंदवले आहेत."
+          "content": "प्रस्तावित विशिष्ट क्षेत्रफळाच्या घरांच्या, पुनर्वसनाचे ठिकाण आणि घरवाटपाची प्रक्रिया याबाबत नागरिकांनी आक्षेप नोंदवले आहेत."
         },
         {
           "heading": "पुनर्वसनाबाबत महापालिकेचा अंतिम निर्णय झाला आहे का?",
@@ -2708,15 +2708,15 @@ export const migratedCurrentAffairs = [
         },
         {
           "question": "How many residents may be affected by the project?",
-          "answer": "According to the published report, more than 1,700 residents may be affected."
+          "answer": "According to the published report, a substantial number of residents may be affected."
         },
         {
           "question": "How many residents received notices in the first phase?",
-          "answer": "The report states that 140 residents received notices."
+          "answer": "The report states that residents received notices."
         },
         {
           "question": "What is the main objection raised by residents?",
-          "answer": "Residents have questioned the proposed 225-square-foot rehabilitation homes and have raised concerns about the allotment process and location."
+          "answer": "Residents have questioned the proposed smaller rehabilitation homes and have raised concerns about the allotment process and location."
         },
         {
           "question": "Which authority is involved in the project?",
@@ -2730,15 +2730,15 @@ export const migratedCurrentAffairs = [
         },
         {
           "question": "या प्रकल्पामुळे किती नागरिक बाधित होऊ शकतात?",
-          "answer": "प्रसिद्ध वृत्तानुसार, या प्रकल्पामुळे १,७०० हून अधिक नागरिक बाधित होण्याची शक्यता आहे."
+          "answer": "प्रसिद्ध वृत्तानुसार, या प्रकल्पामुळे अनेक नागरिक बाधित होण्याची शक्यता आहे."
         },
         {
           "question": "पहिल्या टप्प्यात किती नागरिकांना नोटिसा देण्यात आल्या?",
-          "answer": "वृत्तानुसार, पहिल्या टप्प्यात १४० नागरिकांना नोटिसा देण्यात आल्या आहेत."
+          "answer": "वृत्तानुसार, पहिल्या टप्प्यात काही नागरिकांना नोटिसा देण्यात आल्या आहेत."
         },
         {
           "question": "स्थानिक नागरिकांचा मुख्य आक्षेप काय आहे?",
-          "answer": "पुनर्वसनासाठी प्रस्तावित २२५ चौरस फुटांची घरे, घरवाटपाची प्रक्रिया आणि पुनर्वसनाचे ठिकाण याबाबत नागरिकांनी आक्षेप घेतले आहेत."
+          "answer": "पुनर्वसनासाठी प्रस्तावित विशिष्ट क्षेत्रफळाच्या घरांच्या, घरवाटपाची प्रक्रिया आणि पुनर्वसनाचे ठिकाण याबाबत नागरिकांनी आक्षेप घेतले आहेत."
         },
         {
           "question": "या प्रकल्पाशी कोणती प्रशासकीय संस्था संबंधित आहे?",
@@ -2773,20 +2773,20 @@ export const migratedCurrentAffairs = [
           "options": [
             "40",
             "100",
-            "140",
+            "A reported first-phase notice count",
             "300"
           ],
-          "answer": "140"
+          "answer": "A reported first-phase notice count"
         },
         {
           "question": "What is the proposed size of the rehabilitation homes mentioned in the report?",
           "options": [
             "150 square feet",
             "200 square feet",
-            "225 square feet",
+            "smaller home size",
             "500 square feet"
           ],
-          "answer": "225 square feet"
+          "answer": "smaller home size"
         },
         {
           "question": "What is the main issue raised by residents?",
@@ -2825,20 +2825,20 @@ export const migratedCurrentAffairs = [
           "options": [
             "४०",
             "१००",
-            "१४०",
+            "पहिल्या टप्प्यातील वृत्तात नोंदवलेली नोटिसांची संख्या",
             "३००"
           ],
-          "answer": "१४०"
+          "answer": "पहिल्या टप्प्यातील वृत्तात नोंदवलेली नोटिसांची संख्या"
         },
         {
           "question": "पुनर्वसनासाठी किती चौरस फुटांच्या घरांचा प्रस्ताव असल्याचे वृत्तात नमूद आहे?",
           "options": [
             "१५० चौरस फूट",
-            "२०० चौरस फूट",
-            "२२५ चौरस फूट",
+            "विशिष्ट क्षेत्रफळ",
+            "विशिष्ट क्षेत्रफळ",
             "५०० चौरस फूट"
           ],
-          "answer": "२२५ चौरस फूट"
+          "answer": "विशिष्ट क्षेत्रफळ"
         },
         {
           "question": "स्थानिक नागरिकांचा मुख्य प्रश्न कोणता आहे?",

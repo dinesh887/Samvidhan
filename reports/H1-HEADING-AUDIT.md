@@ -93,7 +93,7 @@
 | /fundamental-rights/cultural-and-educational-rights | 1 | Cultural and Educational Rights |
 | /fundamental-rights/right-to-constitutional-remedies | 1 | Right to Constitutional Remedies |
 | /current-affairs/cec-appointment-law-2023-supreme-court | 1 | CEC Appointment Law 2023: Supreme Court Split Verdict Explained |
-| /current-affairs/election-commission-14-objections-10-months | 1 | Election Commission: 14 Objections in 10 Months — Explained |
+| /current-affairs/election-commission-14-objections-10-months | 1 | Election Commission: Reported Objections in 10 Months — Explained |
 | /current-affairs/save-sahyadri-western-ghats-esa-draft-notification-2026 | 1 | Save Sahyadri: Western Ghats ESA Draft Notification 2026 Explained |
 | /current-affairs/social-media-rules-minors-india-supreme-court-2026 | 1 | Social Media Rules for Minors: Supreme Court and Centre Discussion Explained |
 | /current-affairs/supreme-court-voter-list-election-commission | 1 | Voter List Irregularities: Supreme Court Notice to Election Commission |
@@ -101,12 +101,12 @@
 | /current-affairs/save-bhimashankar-saidongar-karjat-tree-felling-2026 | 1 | Bhimashankar Hydropower Project Debate |
 | /current-affairs/belapur-tree-damage-investigation | 1 | Belapur Tree Damage: Maharashtra Asked to Investigate |
 | /current-affairs/maharashtra-weather-water-availability | 1 | Maharashtra Weather: Humidity, Heat and Water Concerns |
-| /current-affairs/mumbai-tree-removal-approvals-2026 | 1 | Mumbai Tree Removal: 7,633 Trees Approved for Removal or Transplantation |
+| /current-affairs/mumbai-tree-removal-approvals-2026 | 1 | Mumbai Tree Removal Approvals: News Report Explained |
 | /current-affairs/two-child-norm-supreme-court-larger-bench-2026 | 1 | Two-Child Norm and Indian Constitution: Supreme Court Seeks Reconsideration |
 | /current-affairs/malad-appapada-krantinagar-120-feet-dp-road-rehabilitation | 1 | Malad DP Road Project: Rehabilitation Concerns |
 | /current-affairs/shaktipeeth-expressway-land-acquisition-farmers-protests-maharashtra | 1 | Shaktipeeth Expressway: Farmers’ Concerns, Land Rights and Public Participation |
 | /current-affairs/vadhvan-port-palghar-land-acquisition-fisherfolk-environment | 1 | Vadhvan Port Project: Land, Coastal Livelihoods and Local Opposition |
-| /current-affairs/yavatmal-reliance-cement-50000-tree-felling-proposal | 1 | Yavatmal: Proposal to Cut 50,000 Additional Trees for Cement Project Raises Environmental Concerns |
+| /current-affairs/yavatmal-reliance-cement-50000-tree-felling-proposal | 1 | Yavatmal: Proposal for Additional Tree Cutting for Cement Project Raises Environmental Concerns |
 | /current-affairs/maharashtra-drought-situation-administration-review-2026 | 1 | Maharashtra Drought Situation: Revenue Officials Directed to Stay at Headquarters for Relief Measures |
 | /current-affairs/delimitation-2026-india-democracy-federalism-concerns | 1 | Delimitation 2026: Why Are States Opposing It? Concerns Over Democracy, Federalism and Political Representation |
 | /amendments/1st-amendment-1951 | 1 | The 1st Constitutional Amendment Act, 1951 |
