@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { Search, Menu, X } from 'lucide-react'
 import ChakraMark from './ChakraMark'
 import LanguageToggle from './LanguageToggle'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 
 export default function Navbar() {
   const { t, language } = useLanguage()

@@ -4,7 +4,7 @@ import { BookOpen, HelpCircle, Lightbulb, Link2, Sparkles } from 'lucide-react'
 
 import PageMeta from '../components/PageMeta'
 import CurrentAffairsCard from '../components/CurrentAffairsCard'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { currentAffairs, getCurrentAffairBySlug } from '../data/currentAffairs'
 
 function formatDate(date, language) {

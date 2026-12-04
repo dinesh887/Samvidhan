@@ -1,5 +1,5 @@
 import ChakraMark from '../components/ChakraMark'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { aboutContent } from '../data/aboutContent'
 
 export default function About() {

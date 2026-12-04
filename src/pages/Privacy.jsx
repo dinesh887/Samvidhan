@@ -1,6 +1,5 @@
-import { useEffect } from 'react'
 import ChakraMark from '../components/ChakraMark'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { privacyPolicy } from '../data/privacyPolicy'
 
 export default function Privacy() {

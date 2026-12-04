@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { useAuth } from '../context/AuthContext'
+import { useAuth } from '../context/useAuth'
 import { monetizationConfig } from '../data/monetizationConfig'
 
 export default function Advertisement({ placement = 'banner', className = '' }) {
@@ -22,7 +22,7 @@ export default function Advertisement({ placement = 'banner', className = '' }) 
       }
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); adRef.current.dataset.initialized = 'true' } catch { /* AdSense may be blocked locally. */ }
     }
-  }, [configured])
+  }, [configured, clientId])
 
   if (isPremium || !monetizationConfig.ads.enabled) return null
   if (!configured) return import.meta.env.DEV ? <div className={`py-3 text-center text-[10px] uppercase tracking-[0.2em] text-ink/35 dark:text-ink-dark/35 ${className}`}>Advertisement</div> : null

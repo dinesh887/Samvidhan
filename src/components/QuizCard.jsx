@@ -1,4 +1,4 @@
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { Link } from 'react-router-dom'
 
 export default function QuizCard({ question, index, total, selected, onSelect, showResult }) {

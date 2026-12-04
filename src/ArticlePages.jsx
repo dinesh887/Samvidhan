@@ -7,14 +7,15 @@ import { languageLabels } from './data/languageLabels.js'
 import { localizedArticle, localizedArticles } from './data/marathiArticles.js'
 import { socialLinks } from './data/socialLinks.js'
 import SocialLinks from './SocialLinks.jsx'
-import { SITE_ORIGIN, getCanonicalUrl } from './utils/siteUrls.js'
+import { SITE_ORIGIN } from './utils/siteUrls.js'
+import { getSeoMetadata } from './utils/seoMetadata.js'
 import ReadableText from './components/ReadableText.jsx'
 import './ArticleContent.css'
 import './ArticlePages.css'
 
 const origin = SITE_ORIGIN
 const constitutionText = 'https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf'
-const routeHref = (path) => path === '/' || path === '/articles' || path === '/current-affairs' || path === '/quiz' || path === '/faq' || path === '/learn' || path === '/exam-preparation' || path.startsWith('/article/') || path.startsWith('/fundamental-rights') || path.startsWith('/amendments') || path.startsWith('/current-affairs/') || ['/fundamental-duties','/directive-principles','/preamble','/about','/contact','/privacy','/privacy-policy','/terms','/terms-and-conditions','/disclaimer'].includes(path) ? (path==='/terms'?'/terms-and-conditions':path) : `${origin}${path}`
+const routeHref = (path) => path === '/' || path === '/articles' || path === '/current-affairs' || path === '/quiz' || path === '/faq' || path === '/learn' || path === '/exam-preparation' || path.startsWith('/article/') || path.startsWith('/fundamental-rights') || path.startsWith('/amendments') || path.startsWith('/current-affairs/') || ['/fundamental-duties','/directive-principles','/preamble','/about','/contact','/privacy','/privacy-policy','/terms','/terms-and-conditions','/disclaimer','/editorial-policy','/fact-checking-policy','/corrections-policy'].includes(path) ? (path==='/terms'?'/terms-and-conditions':path) : `${origin}${path}`
 const parts = [...new Set(articles.map((article) => article.part))]
 const textMeta = (name, content, property = false) => {
   const selector = property ? `meta[property="${name}"]` : `meta[name="${name}"]`
@@ -23,25 +24,33 @@ const textMeta = (name, content, property = false) => {
   tag.content = content
 }
 
-export function Seo({ title, description, path, schema }) {
+export function Seo({ title, description, path, robots = 'index, follow' }) {
+  const { language } = useLanguage()
   useEffect(() => {
-    document.title = title
-    textMeta('description', description)
-    textMeta('og:type', schema?.['@graph']?.some((item) => ['Article', 'NewsArticle'].includes(item['@type'])) ? 'article' : 'website', true)
-    textMeta('og:title', title, true)
-    textMeta('og:description', description, true)
-    textMeta('og:url', getCanonicalUrl(path), true)
-    textMeta('twitter:card', 'summary')
-    textMeta('twitter:title', title)
-    textMeta('twitter:description', description)
+    const metadata = getSeoMetadata(path, language, { title, description, robots })
+    const locale = language === 'mr' ? 'mr-IN' : 'en-IN'
+    document.title = metadata.title
+    document.documentElement.lang = locale
+    textMeta('description', metadata.description)
+    textMeta('robots', robots)
+    textMeta('og:type', metadata.ogType, true)
+    textMeta('og:title', metadata.title, true)
+    textMeta('og:description', metadata.description, true)
+    textMeta('og:url', metadata.canonicalUrl, true)
+    textMeta('og:site_name', 'MySamvidhan', true)
+    textMeta('og:image', metadata.image, true)
+    textMeta('og:image:alt', metadata.imageAlt, true)
+    textMeta('og:locale', locale.replace('-', '_'), true)
+    textMeta('twitter:card', metadata.ogType === 'article' ? 'summary_large_image' : 'summary')
+    textMeta('twitter:title', metadata.title)
+    textMeta('twitter:description', metadata.description)
+    textMeta('twitter:image', metadata.image)
+    textMeta('twitter:image:alt', metadata.imageAlt)
     let canonical = document.head.querySelector('link[rel="canonical"]')
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.append(canonical) }
-    canonical.href = getCanonicalUrl(path)
-    let script = document.head.querySelector('#page-schema')
-    if (!script) { script = document.createElement('script'); script.id = 'page-schema'; script.type = 'application/ld+json'; document.head.append(script) }
-    script.textContent = JSON.stringify(schema)
-    return () => { document.head.querySelector('#page-schema')?.remove() }
-  }, [title, description, path, schema])
+    canonical.href = metadata.canonicalUrl
+    document.head.querySelector('#page-schema')?.remove()
+  }, [title, description, path, robots, language])
   return null
 }
 
@@ -90,6 +99,9 @@ export function SiteFooter() {
         <a href={href('/privacy-policy')}>{labels.privacy}</a>
         <a href={href('/terms-and-conditions')}>{labels.terms}</a>
         <a href={href('/disclaimer')}>{labels.disclaimer}</a>
+        <a href={href('/editorial-policy')}>Editorial Policy</a>
+        <a href={href('/fact-checking-policy')}>Fact Checking Policy</a>
+        <a href={href('/corrections-policy')}>Corrections Policy</a>
       </nav>
     </div>
     <div className="footer-bottom"><span>&copy; {new Date().getFullYear()} MySamvidhan. {labels.rightsReserved}</span><span>{labels.educationalOnly}</span></div>
@@ -140,6 +152,7 @@ export function ArticleListingPage() {
   const pageCount=Math.max(1,Math.ceil(results.length/pageSize))
   const currentPage=Math.min(page,pageCount)
   const visible=results.slice((currentPage-1)*pageSize,currentPage*pageSize)
+  const listingRobots = query.trim() || part !== 'All' || currentPage > 1 ? 'noindex, follow' : 'index, follow'
   useEffect(()=>{
     const url=new URL(window.location.href)
     query?url.searchParams.set('search',query):url.searchParams.delete('search')
@@ -148,7 +161,7 @@ export function ArticleListingPage() {
     window.history.replaceState({},'',url)
   },[query,part,currentPage])
   const schema={'@context':'https://schema.org','@graph':[{'@type':'CollectionPage','name':'Articles of the Indian Constitution - Simple Explanations | MySamvidhan','description':'Explore the Articles of the Indian Constitution with simple explanations. Search constitutional Articles by number, topic and Part.','url':`${origin}/articles`},{'@type':'ItemList','name':'Constitutional Articles','itemListElement':articles.map((item,index)=>({'@type':'ListItem','position':index+1,'url':`${origin}${articlePath(item.number)}`,'name':`Article ${item.number}: ${item.title}`}))},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':origin},{'@type':'ListItem','position':2,'name':'Articles','item':`${origin}/articles`}] }] }
-  return <><Seo title="Articles of the Indian Constitution – Simple Explanations | MySamvidhan" description="Explore the Articles of the Indian Constitution with simple explanations. Search constitutional Articles by number, topic and Part." path="/articles" schema={schema}/><SiteHeader/><main className="article-listing"><nav className="article-breadcrumbs" aria-label={language === 'mr' ? 'मार्गक्रमण' : 'Breadcrumb'}><a href="/">{labels.home}</a><span aria-hidden="true">&gt;</span><span aria-current="page">{labels.articles}</span></nav>
+  return <><Seo title={language === 'mr' ? 'निवडक घटनात्मक कलमांची सोपी स्पष्टीकरणे | MySamvidhan' : 'Selected Constitutional Article Explanations | MySamvidhan'} description={language === 'mr' ? 'भारतीय संविधानातील निवडक कलमे शोधा आणि मराठी व इंग्रजीत सोपी स्पष्टीकरणे वाचा.' : 'Explore selected Articles of the Constitution of India through clear explanations in English and Marathi.'} path="/articles" robots={listingRobots} schema={schema}/><SiteHeader/><main className="article-listing"><nav className="article-breadcrumbs" aria-label={language === 'mr' ? 'मार्गक्रमण' : 'Breadcrumb'}><a href="/">{labels.home}</a><span aria-hidden="true">&gt;</span><span aria-current="page">{labels.articles}</span></nav>
     <section className="listing-hero"><div className="listing-hero-art" aria-hidden="true"><svg className="listing-chakra" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="3"/>{Array.from({length:12},(_,i)=><path key={i} d="M24 6v15" transform={`rotate(${i*30} 24 24)`}/>)}</svg><svg viewBox="0 0 580 220"><path d="M26 194h528M70 185h440M106 179V98h368v81M91 98h398L290 31 91 98Z" fill="#e6d1ae" stroke="#8c7250" strokeWidth="4"/><path d="M158 106v66m42-66v66m42-66v66m42-66v66m42-66v66m42-66v66m42-66v66" stroke="#947b5b" strokeWidth="13"/></svg><svg className="tiny-flag" viewBox="0 0 48 32"><path fill="#f28c28" d="M0 0h48v10.7H0z"/><path fill="#fff" d="M0 10.7h48v10.6H0z"/><path fill="#16804a" d="M0 21.3h48V32H0z"/><circle cx="24" cy="16" r="4.4" fill="none" stroke="#174b7a" strokeWidth="1.3"/><path d="M24 11v10m-5-5h10m-8.5-3.5 7 7m0-7-7 7" stroke="#174b7a" strokeWidth=".8"/></svg></div><div className="listing-hero-copy"><p className="eyebrow"><span/> {language === 'mr' ? 'विषय शोधा' : 'EXPLORE'}</p><h1>{copy.title}</h1><p>{copy.description}</p><a className="listing-cta" href="#article-results">{copy.browse}</a></div></section>
     <section className="listing-tools" aria-label={language === 'mr' ? 'कलमे शोधा आणि फिल्टर करा' : 'Search and filter articles'}><form id="article-search" className="article-search" role="search" onSubmit={(event)=>event.preventDefault()}><label className="sr-only" htmlFor="article-query">{copy.searchBy}</label><svg className="article-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 5 5"/></svg><input id="article-query" value={query} onChange={(event)=>{setQuery(event.target.value);setPage(1)}} placeholder={copy.searchPlaceholder}/><button type="submit" className="search-submit">{copy.search || (language === 'mr' ? 'शोधा' : 'Search')}</button>{query && <button type="button" className="search-clear" onClick={()=>{setQuery('');setPage(1)}}>{copy.clear}</button>}</form><div className="part-filter" aria-label={language === 'mr' ? 'संविधानाच्या भागानुसार फिल्टर करा' : 'Filter by constitutional Part'}><button className={part==='All'?'selected':''} aria-pressed={part==='All'} onClick={()=>{setPart('All');setPage(1)}}>{copy.all} <span>{articles.length}</span></button>{parts.map((value)=><button key={value} className={part===value?'selected':''} onClick={()=>{setPart(value);setPage(1)}} aria-pressed={part===value}>{copy.part} {value}</button>)}</div></section>
     <section id="article-results" className="listing-results" aria-live="polite"><div className="results-heading"><h2>{copy.results}</h2><p>{results.length} {results.length===1?copy.article:copy.articlesCount}{query?` matching “${query.trim()}”`:''}{part!=='All'?` · Part ${part}`:''}</p></div>{visible.length?<div className="article-list">{visible.map(article=><article key={article.number} className="article-list-row"><a className="article-number-box" href={articlePath(article.number)} aria-label={`${language === 'mr' ? 'कलम' : 'Read Article'} ${article.number}`}><small>{language === 'mr' ? 'कलम' : 'Article'}</small><strong>{article.number}</strong></a><div className="article-list-copy"><div className="article-list-title"><h3><a href={articlePath(article.number)}>{article.title}</a></h3><span className="part-badge">{copy.part} {article.part}</span></div><p className="article-category">{article.category}</p><p>{article.summary}</p></div><a className="list-read" href={articlePath(article.number)}>{copy.readMore} <svg className="list-read-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>)}</div>:<div className="no-results"><h3>{copy.noResults}</h3><p>{copy.noResultsHint}</p><button onClick={()=>{setQuery('');setPart('All')}}>{copy.clearFilters}</button></div>}
@@ -178,9 +191,9 @@ export function ArticleDetailPage({number}) {
     toc.forEach(item=>{const target=document.getElementById(item.id);if(target)observer.observe(target)})
     return()=>{window.removeEventListener('scroll',update);window.removeEventListener('resize',update);observer.disconnect()}
   },[article,toc])
-  if(!article) return <><Seo title="Article not found | MySamvidhan" description="This article could not be found in the available MySamvidhan article collection." path={`/article/${number}`} schema={{'@context':'https://schema.org','@type':'WebPage','name':'Article not found'}}/><SiteHeader/><main className="article-missing"><p className="eyebrow">{language === 'mr' ? 'कलम सापडले नाही' : 'ARTICLE NOT FOUND'}</p><h1>{labels.missing}</h1><p>{labels.missingHint}</p><a href="/articles">{labels.allAvailable}</a></main><SiteFooter/></>
+  if(!article) return <><Seo title="Article not found | MySamvidhan" description="This article could not be found in the available MySamvidhan article collection." path={`/article/${number}`} robots="noindex, follow"/><SiteHeader/><main className="article-missing"><p className="eyebrow">{language === 'mr' ? 'कलम सापडले नाही' : 'ARTICLE NOT FOUND'}</p><h1>{labels.missing}</h1><p>{labels.missingHint}</p><a href="/articles">{labels.allAvailable}</a></main><SiteFooter/></>
   async function shareArticle(){try{if(navigator.share)await navigator.share({title:`Article ${article.number}: ${article.title}`,url:window.location.href});else{await navigator.clipboard.writeText(window.location.href);setShareMessage(labels.copied);setTimeout(()=>setShareMessage(''),2200)}}catch{setShareMessage(labels.unavailable);setTimeout(()=>setShareMessage(''),2200)}}
-  return <><Seo title={article.seo?.title || `Article ${article.number} - ${article.title} | MySamvidhan`} description={(article.seo?.description || article.summary).slice(0,155)} path={articlePath(article.number)} schema={schema}/><SiteHeader/><div className="reading-progress" style={{width:`${progress}%`}} aria-hidden="true"/><main className="article-detail">
+  return <><Seo title={`${mr ? 'कलम' : 'Article'} ${article.number}: ${article.title} | MySamvidhan`} description={article.summary.slice(0,155)} path={articlePath(article.number)} schema={schema}/><SiteHeader/><div className="reading-progress" style={{width:`${progress}%`}} aria-hidden="true"/><main className="article-detail">
     <nav className="article-breadcrumbs" aria-label={language === 'mr' ? 'मार्गक्रमण' : 'Breadcrumb'}><a href="/">{language === 'mr' ? 'मुख्यपृष्ठ' : 'Home'}</a><span aria-hidden="true">&gt;</span><a href="/articles">{language === 'mr' ? 'कलमे' : 'Articles'}</a><span aria-hidden="true">&gt;</span><span aria-current="page">Article {article.number}</span></nav>
     <header className="detail-hero"><div><p className="detail-kicker">{labels.part} {article.part}</p><h1>{language==='mr'?'कलम':'Article'} {article.number} - {article.title}</h1><div className="detail-meta"><span>{language === 'mr' ? 'कलम' : 'Article'} {article.number}</span><span>{article.category}</span></div><p className="detail-intro">{article.introduction || article.summary}</p></div>{article.image?<img className="detail-image" src={article.image} alt={`${language==='mr'?'कलम':'Article'} ${article.number}: ${article.title}`} fetchPriority="high"/>:<div className="detail-art" aria-hidden="true"><span className="detail-chakra">&#x273A;</span><div className="gavel">&#x2696;</div></div>}</header>
     <div className="article-tools" aria-label="Article actions"><button onClick={()=>window.print()}>{labels.print}</button><button onClick={shareArticle}>{labels.share}</button>{shareMessage&&<span role="status">{shareMessage}</span>}</div>

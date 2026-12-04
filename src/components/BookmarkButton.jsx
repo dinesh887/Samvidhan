@@ -1,6 +1,6 @@
 import { Star } from 'lucide-react'
-import { useBookmarks } from '../context/BookmarkContext'
-import { useLanguage } from '../context/LanguageContext'
+import { useBookmarks } from '../context/useBookmarks'
+import { useLanguage } from '../context/useLanguage'
 
 export default function BookmarkButton({ articleId, size = 'default' }) {
   const { isBookmarked, toggleBookmark } = useBookmarks()

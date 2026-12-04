@@ -6,7 +6,7 @@ import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
 import PageMeta from './components/PageMeta'
 import SchemaJsonLd from './components/SchemaJsonLd'
-import { useLanguage } from './context/LanguageContext'
+import { useLanguage } from './context/useLanguage'
 
 export default function AppRoutes({ pages }) {
   const { pathname, search } = useLocation()

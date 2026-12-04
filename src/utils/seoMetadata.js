@@ -17,8 +17,8 @@ export function getSeoMetadata(pathname, language, overrides = {}) {
   const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '')
   const isFilteredArticleList = cleanPath === '/articles' && Boolean(overrides.search)
 
-  let title = ''
-  let description = ''
+  let title
+  let description
   let ogType = 'website'
   let image = `${SITE_URL}/images/mysamvidhan-logo.svg`
   let imageAlt = siteConfig.name
@@ -49,6 +49,11 @@ export function getSeoMetadata(pathname, language, overrides = {}) {
       ? currentAffair.migration?.shortDescription?.mr || currentAffair.summary
       : currentAffair.seo?.description || currentAffair.migration?.shortDescription?.en || currentAffair.summary
     ogType = 'article'
+    if (currentAffair.image) {
+      const imageUrl = typeof currentAffair.image === 'string' ? currentAffair.image : currentAffair.image.src
+      if (imageUrl) image = imageUrl.startsWith('http') ? imageUrl : getCanonicalUrl(imageUrl)
+      imageAlt = (typeof currentAffair.image === 'object' && currentAffair.image.alt) || currentAffair.title
+    }
   } else if (route.title && route.description && (seoRoutes[cleanPath] || route.indexable !== false)) {
     title = language === 'mr' ? route.title.mr : route.title.en
     description = language === 'mr' ? route.description.mr : route.description.en
@@ -69,9 +74,10 @@ export function getSeoMetadata(pathname, language, overrides = {}) {
       ? 'noindex, follow'
       : 'index, follow'
   )
+  const finalTitle = (overrides.title || title).replace(/\bSamvidhan\b/g, 'MySamvidhan')
 
   return {
-    title: overrides.title || title,
+    title: finalTitle,
     description: overrides.description || description,
     canonicalUrl: overrides.canonical
       ? getCanonicalUrl(overrides.canonical)

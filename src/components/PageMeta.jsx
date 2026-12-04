@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { getSeoMetadata } from '../utils/seoMetadata'
 
 function setMeta(attribute, value, content) {
@@ -27,12 +27,12 @@ function setLink(rel, href) {
   element.setAttribute('href', href)
 }
 
-export default function PageMeta(overrides = {}) {
+export default function PageMeta({ title, description, canonical, robots } = {}) {
   const { pathname, search } = useLocation()
   const { language } = useLanguage()
 
   useEffect(() => {
-    const metadata = getSeoMetadata(pathname, language, { ...overrides, search })
+    const metadata = getSeoMetadata(pathname, language, { title, description, canonical, robots, search })
     const lang = language === 'mr' ? 'mr-IN' : 'en-IN'
 
     document.title = metadata.title
@@ -63,7 +63,7 @@ export default function PageMeta(overrides = {}) {
     } else {
       document.head.querySelector('meta[name="keywords"]')?.remove()
     }
-  }, [pathname, search, language, overrides.title, overrides.description, overrides.canonical, overrides.robots])
+  }, [pathname, search, language, title, description, canonical, robots])
 
   return null
 }

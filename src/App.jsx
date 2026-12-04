@@ -1,10 +1,10 @@
-import { useState } from 'react'
-import { ArticleDetailPage, ArticleListingPage, SiteFooter } from './ArticlePages.jsx'
+import { createElement, useState } from 'react'
+import { ArticleDetailPage, ArticleListingPage, SiteFooter, SiteHeader, Seo } from './ArticlePages.jsx'
 import { FundamentalRightDetailPage, FundamentalRightsLandingPage } from './RightsPages.jsx'
 import { AmendmentsLandingPage, AmendmentDetailPage } from './AmendmentPages.jsx'
 import { CurrentAffairsDetailPage, CurrentAffairsListingPage } from './CurrentAffairsPages.jsx'
 import { FundamentalDutiesPage, DirectivePrinciplesPage, PreamblePage } from './CivicPages.jsx'
-import { AboutPage, ContactPage, PrivacyPage, TermsPage, DisclaimerPage } from './FooterPages.jsx'
+import { AboutPage, ContactPage, PrivacyPage, TermsPage, DisclaimerPage, EditorialPolicyPage, FactCheckingPolicyPage, CorrectionsPolicyPage } from './FooterPages.jsx'
 import { currentAffairs, currentAffairsPath } from './data/currentAffairs'
 import { localizedCurrentAffairs } from './data/marathiCurrentAffairs.js'
 import { localizedArticle } from './data/marathiArticles.js'
@@ -18,11 +18,12 @@ import { faqs } from './data/faqs.js'
 import { Brand } from './Brand.jsx'
 import { LanguageProvider, LanguageSwitch, useLanguage } from './LanguageContext.jsx'
 import SchemaJsonLd from './components/SchemaJsonLd.jsx'
+import Analytics from './components/Analytics.jsx'
 import { languageLabels } from './data/languageLabels.js'
 import './App.css'
 
 const site = 'https://www.mysamvidhan.in'
-const footerRoutes=['/about','/contact','/privacy','/privacy-policy','/terms','/terms-and-conditions','/disclaimer']
+const footerRoutes=['/about','/contact','/privacy','/privacy-policy','/terms','/terms-and-conditions','/disclaimer','/editorial-policy','/fact-checking-policy','/corrections-policy']
 const siteHref = (path) => path === '/' || path === '/articles' || path === '/current-affairs' || path === '/quiz' || path === '/faq' || path === '/learn' || path === '/exam-preparation' || path.startsWith('/article/') || path.startsWith('/fundamental-rights') || path.startsWith('/amendments') || path.startsWith('/current-affairs/') || ['/fundamental-duties','/directive-principles','/preamble',...footerRoutes].includes(path) ? (path==='/terms'?'/terms-and-conditions':path) : `${site}${path}`
 const articles = [
   { number: '14', title: 'Right to Equality', text: 'Article 14 guarantees equality before the law and equal protection of the laws to every person.', href: '/article/14', image: '/images/articles/article-14.webp' },
@@ -84,6 +85,7 @@ function HomePage() {
   const nav = [[labels.home,'/'],[labels.articles,'/articles'],[labels.currentAffairs,'/current-affairs'],[labels.fundamentalRights,'/fundamental-rights'],[labels.amendments,'/amendments'],[labels.quiz,'/quiz'],[labels.about,'/about']]
   function search(e) { e.preventDefault(); const term = query.trim(); if (term) window.location.href = `/search?q=${encodeURIComponent(term)}` }
   return <>
+    <Seo title={language === 'mr' ? 'MySamvidhan: भारताचे संविधान आणि आपले हक्क समजून घ्या' : 'MySamvidhan: Understand the Constitution of India and Your Rights'} description={copy.intro} path="/" />
     <a className="skip-link" href="#main">{copy.skip}</a>
     <header className="site-header"><Brand />
       <button className="menu-toggle" aria-expanded={menuOpen} aria-controls="main-nav" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={menuOpen ? 'm6 6 12 12M18 6 6 18' : 'M3 6h18M3 12h18M3 18h18'} /></svg></button>
@@ -112,8 +114,16 @@ function HomePage() {
     <SiteFooter />
   </>
 }
+
+function MissingPage({ path }) {
+  const { language } = useLanguage()
+  const title = language === 'mr' ? 'पृष्ठ सापडले नाही' : 'Page not found'
+  const description = language === 'mr' ? 'आपण शोधत असलेले पृष्ठ उपलब्ध नाही.' : 'The page you are looking for is not available.'
+  return <><Seo title={`${title} | MySamvidhan`} description={description} path={path} robots="noindex, follow"/><SiteHeader/><main className="article-missing"><p className="eyebrow">404</p><h1>{title}</h1><p>{description}</p><a href="/">{language === 'mr' ? 'मुख्यपृष्ठावर जा' : 'Go to the home page'}</a></main><SiteFooter/></>
+}
 function AppContent() {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
+  if (path === '/') return createElement(HomePage)
   if (path === '/faq') return <FAQPage />
   if (path === '/learn') return <LearnPage />
   if (path === '/exam-preparation') return <ExamPreparationPage />
@@ -130,6 +140,9 @@ function AppContent() {
   if (path === '/privacy-policy') return <PrivacyPage />
   if (path === '/terms' || path === '/terms-and-conditions') return <TermsPage />
   if (path === '/disclaimer') return <DisclaimerPage />
+  if (path === '/editorial-policy') return <EditorialPolicyPage />
+  if (path === '/fact-checking-policy') return <FactCheckingPolicyPage />
+  if (path === '/corrections-policy') return <CorrectionsPolicyPage />
   if (path === '/amendments') return <AmendmentsLandingPage />
   const amendmentMatch = path.match(/^\/amendments\/([\w-]+)$/i)
   if (amendmentMatch) return <AmendmentDetailPage slug={decodeURIComponent(amendmentMatch[1])} />
@@ -140,7 +153,7 @@ function AppContent() {
   if (rightMatch) return <FundamentalRightDetailPage slug={decodeURIComponent(rightMatch[1])} />
   const match = path.match(/^\/article\/([\w-]+)$/i)
   if (match) return <ArticleDetailPage number={decodeURIComponent(match[1])} />
-  return <HomePage />
+  return <MissingPage path={path} />
 }
 
 function PageSchema() {
@@ -148,5 +161,5 @@ function PageSchema() {
   return <SchemaJsonLd pathname={window.location.pathname} search={window.location.search} language={language} />
 }
 
-export default function App() { return <LanguageProvider><><PageSchema /><AppContent /></></LanguageProvider> }
+export default function App() { return <LanguageProvider><><PageSchema /><Analytics /><AppContent /></></LanguageProvider> }
 

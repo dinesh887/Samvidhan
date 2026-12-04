@@ -1,4 +1,3 @@
-import { SITE_ORIGIN } from '../src/utils/siteUrls.js'
 import { getIndexableSiteRoutes } from '../src/utils/siteRouteInventory.js'
 
 const escapeXml = (value) => String(value).replace(/[&<>"']/g, (character) => ({

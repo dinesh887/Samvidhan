@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import DynamicIcon from './DynamicIcon'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 
 export default function CategoryCard({ icon, title, description, path }) {
   const { pick, language } = useLanguage()

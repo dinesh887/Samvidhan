@@ -13,7 +13,7 @@ import {
 } from 'lucide-react'
 
 import BookmarkButton from '../components/BookmarkButton'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import {
   getArticleById,
   getRelatedArticles,
@@ -139,10 +139,6 @@ const articleImage = `/images/articles/article-${String(article.id).toLowerCase(
   // -----------------------------------------
   // ARTICLE LIST FOR PREVIOUS / NEXT
   // -----------------------------------------
-
-  const articleNumberValue = Number(
-    articleNumber.replace(/\D/g, '')
-  )
 
   const allArticles = Array.isArray(
     article.allArticles

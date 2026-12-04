@@ -1,7 +1,7 @@
 export const privacyPolicy = {
   title: { en: 'Privacy Policy', mr: 'गोपनीयता धोरण' },
   lastUpdated: { en: 'Last Updated:', mr: 'शेवटचे अद्यतन:' },
-  date: { en: 'October 25, 2026', mr: '२५ ऑक्टोबर २०२६' },
+  date: { en: 'December 4, 2026', mr: '४ डिसेंबर २०२६' },
 
   intro: {
     en: 'This policy explains how information may be handled when you visit https://www.mysamvidhan.in/. The site uses Google Analytics and Google AdSense services, and stores a small number of learning preferences in your browser. The information described in this policy depends on the features you use and the third-party services that are active.',

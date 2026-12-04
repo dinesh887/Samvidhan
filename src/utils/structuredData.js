@@ -1,7 +1,7 @@
 import { articles, getArticleById } from '../data/articles.js'
 import { currentAffairs, getCurrentAffairBySlug } from '../data/currentAffairs.js'
 import { faqs } from '../data/faqs.js'
-import { siteConfig, getSeoRoute } from '../data/seoConfig.js'
+import { getSeoRoute } from '../data/seoConfig.js'
 import { getBreadcrumbItems, translateBreadcrumb } from './breadcrumbItems.js'
 import { getCanonicalUrl } from './seoMetadata.js'
 import { SITE_ORIGIN } from './siteUrls.js'
@@ -58,7 +58,7 @@ function pageType(pathname, isSearch) {
 export function buildStructuredData(pathname, search = '', language = 'en') {
   const path = pathname.replace(/\/+$/, '') || '/'
   const route = getSeoRoute(path)
-  const isSearch = path === '/search' || (path === '/articles' && new URLSearchParams(search).has('q'))
+  const isSearch = path === '/search' || (path === '/articles' && ['q', 'search', 'part', 'page'].some((key) => new URLSearchParams(search).has(key)))
   const articleMatch = path.match(/^\/article\/([^/]+)$/)
   const affairMatch = path.match(/^\/current-affairs\/([^/]+)$/)
   const article = articleMatch ? getArticleById(decodeURIComponent(articleMatch[1])) : null

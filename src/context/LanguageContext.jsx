@@ -1,6 +1,5 @@
-import { createContext, useContext, useEffect, useState } from 'react'
-
-const LanguageContext = createContext(null)
+import { useEffect, useState } from 'react'
+import { LanguageContext } from './LanguageContextValue.js'
 
 const STORAGE_KEY = 'samvidhan_language'
 
@@ -251,8 +250,3 @@ export function LanguageProvider({ children }) {
   )
 }
 
-export function useLanguage() {
-  const ctx = useContext(LanguageContext)
-  if (!ctx) throw new Error('useLanguage must be used within LanguageProvider')
-  return ctx
-}

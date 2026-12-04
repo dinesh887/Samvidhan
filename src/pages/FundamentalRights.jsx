@@ -1,7 +1,6 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import DynamicIcon from '../components/DynamicIcon'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { fundamentalRights } from '../data/rights'
 import { getArticleById } from '../data/articles'
 import OfficialSourceLink from '../components/OfficialSourceLink'

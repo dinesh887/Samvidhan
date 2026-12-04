@@ -1,8 +1,7 @@
-import { useEffect } from 'react'
 import { Star } from 'lucide-react'
 import ArticleCard from '../components/ArticleCard'
-import { useLanguage } from '../context/LanguageContext'
-import { useBookmarks } from '../context/BookmarkContext'
+import { useLanguage } from '../context/useLanguage'
+import { useBookmarks } from '../context/useBookmarks'
 import { articles } from '../data/articles'
 
 export default function Bookmarks() {

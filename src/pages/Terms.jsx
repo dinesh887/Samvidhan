@@ -1,4 +1,4 @@
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { termsConditions } from '../data/termsConditions'
 
 export default function Terms() {

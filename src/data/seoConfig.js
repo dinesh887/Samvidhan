@@ -2,9 +2,9 @@ import { rightBySlug } from './fundamentalRights.js'
 import { amendments } from './amendments.js'
 
 export const siteConfig = {
-  name: 'Samvidhan',
+  name: 'MySamvidhan',
   url: 'https://www.mysamvidhan.in',
-  defaultTitle: 'Samvidhan | Understand the Constitution of India',
+  defaultTitle: 'MySamvidhan | Understand the Constitution of India',
   defaultDescription: 'Understand the Constitution of India with simple explanations in English and Marathi.',
 }
 
@@ -12,6 +12,7 @@ export const seoRoutes = {
   '/': { title: { en: siteConfig.defaultTitle, mr: 'संविधान | भारताचे संविधान समजून घ्या' }, description: { en: siteConfig.defaultDescription, mr: 'भारतीय संविधान, कलमे, मूलभूत अधिकार, कर्तव्ये आणि दुरुस्त्या सोप्या भाषेत समजून घ्या.' }, priority: '1.0', changefreq: 'weekly' },
   '/articles': { title: { en: 'Selected Constitutional Article Explanations | Samvidhan', mr: 'निवडक संवैधानिक कलमांची स्पष्टीकरणे | संविधान' }, description: { en: 'Search a selection of Indian Constitution Articles and read clear, simplified explanations in English and Marathi.', mr: 'भारतीय संविधानातील निवडक कलमे शोधा आणि मराठी व इंग्रजीत सोपी स्पष्टीकरणे वाचा.' }, priority: '0.9', changefreq: 'weekly' },
   '/current-affairs': { title: { en: 'Current Affairs | Indian Constitution & Polity | MySamvidhan', mr: 'चालू घडामोडी | भारतीय संविधान आणि राज्यशास्त्र | MySamvidhan' }, description: { en: 'Read current affairs and important developments related to the Indian Constitution, polity and Supreme Court in simple language.', mr: 'भारतीय संविधान, राज्यशास्त्र आणि सर्वोच्च न्यायालयाशी संबंधित चालू घडामोडी सोप्या भाषेत वाचा.' }, priority: '0.9', changefreq: 'daily' },
+  '/search': { title: { en: 'Search MySamvidhan', mr: 'MySamvidhan वर शोधा' }, description: { en: 'Search constitutional articles, rights, duties, amendments, current affairs and learning content.', mr: 'संविधानातील कलमे, हक्क, कर्तव्ये, घटनादुरुस्त्या, चालू घडामोडी आणि शैक्षणिक मजकूर शोधा.' }, indexable: false },
   '/fundamental-rights': { title: { en: 'Fundamental Rights | Samvidhan', mr: 'मूलभूत अधिकार | संविधान' }, description: { en: 'Understand the Fundamental Rights guaranteed by the Constitution of India.', mr: 'भारतीय संविधानाने दिलेले मूलभूत अधिकार समजून घ्या.' }, priority: '0.8', changefreq: 'monthly' },
   '/fundamental-duties': { title: { en: 'Fundamental Duties | Samvidhan', mr: 'मूलभूत कर्तव्ये | संविधान' }, description: { en: 'Learn the Fundamental Duties of citizens of India.', mr: 'भारताच्या नागरिकांची मूलभूत कर्तव्ये जाणून घ्या.' }, priority: '0.8', changefreq: 'monthly' },
   '/directive-principles': { title: { en: 'Directive Principles of State Policy | Samvidhan', mr: 'राज्याच्या धोरणाची मार्गदर्शक तत्त्वे | संविधान' }, description: { en: 'Explore the Directive Principles that guide governance and public policy.', mr: 'शासन आणि सार्वजनिक धोरणाला दिशा देणारी मार्गदर्शक तत्त्वे जाणून घ्या.' }, priority: '0.8', changefreq: 'monthly' },
@@ -24,6 +25,9 @@ export const seoRoutes = {
   '/privacy-policy': { title: { en: 'Privacy Policy | Samvidhan', mr: 'गोपनीयता धोरण | संविधान' }, description: { en: 'Read the Samvidhan Privacy Policy covering information, cookies, analytics and advertising.', mr: 'माहिती, कुकीज, विश्लेषण आणि जाहिरातींसंबंधी संविधानचे गोपनीयता धोरण वाचा.' }, priority: '0.3', changefreq: 'yearly' },
   '/terms': { title: { en: 'Terms & Conditions | Samvidhan', mr: 'नियम आणि अटी | संविधान' }, description: { en: 'Read the Samvidhan Terms and Conditions for using this educational website.', mr: 'या शैक्षणिक वेबसाइटच्या वापरासाठी संविधानचे नियम आणि अटी वाचा.' }, priority: '0.3', changefreq: 'yearly' },
   '/disclaimer': { title: { en: 'Disclaimer | Samvidhan', mr: 'अस्वीकरण | संविधान' }, description: { en: 'Read the Samvidhan educational and informational content disclaimer.', mr: 'संविधानच्या शैक्षणिक आणि माहितीपर सामग्रीचे अस्वीकरण वाचा.' }, priority: '0.3', changefreq: 'yearly' },
+  '/editorial-policy': { title: { en: 'Editorial Policy | MySamvidhan', mr: 'संपादकीय धोरण | MySamvidhan' }, description: { en: 'The scope, sources and authorship information for MySamvidhan content.', mr: 'MySamvidhan वरील सामग्रीची व्याप्ती, स्रोत आणि लेखकत्वाची माहिती.' }, priority: '0.3', changefreq: 'yearly' },
+  '/fact-checking-policy': { title: { en: 'Fact Checking Policy | MySamvidhan', mr: 'तथ्य पडताळणी धोरण | MySamvidhan' }, description: { en: 'How source links, dates and verification limits are described on MySamvidhan.', mr: 'MySamvidhan वरील स्रोत दुवे, तारखा आणि पडताळणीच्या मर्यादांची माहिती.' }, priority: '0.3', changefreq: 'yearly' },
+  '/corrections-policy': { title: { en: 'Corrections Policy | MySamvidhan', mr: 'दुरुस्ती धोरण | MySamvidhan' }, description: { en: 'How to send a source-backed correction to MySamvidhan.', mr: 'MySamvidhan कडे स्रोतांसह दुरुस्ती कशी पाठवावी.' }, priority: '0.3', changefreq: 'yearly' },
   '/learn': { title: { en: 'Learn Indian Constitution | Samvidhan', mr: 'भारतीय संविधान शिका | संविधान' }, description: { en: 'Learn the Indian Constitution through guided Articles, Rights and exam preparation paths.', mr: 'मार्गदर्शित कलमे, अधिकार आणि परीक्षा तयारीच्या माध्यमातून भारतीय संविधान शिका.' }, priority: '0.8', changefreq: 'monthly' },
   '/exam-preparation': { title: { en: 'Exam Preparation | Samvidhan', mr: 'परीक्षा तयारी | संविधान' }, description: { en: 'Prepare for MPSC and UPSC Constitution and polity examinations.', mr: 'MPSC आणि UPSC संविधान व राज्यशास्त्र परीक्षांची तयारी करा.' }, priority: '0.7', changefreq: 'monthly' },
   '/premium': { title: { en: 'Samvidhan Premium | Learn Better', mr: 'संविधान प्रीमियम | अधिक चांगले शिका' }, description: { en: 'Explore structured constitutional revision, advanced practice and exam preparation.', mr: 'संरचित संविधान उजळणी, प्रगत सराव आणि परीक्षा तयारीचा अनुभव घ्या.' }, indexable: false },

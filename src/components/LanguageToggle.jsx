@@ -1,6 +1,6 @@
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 
-export default function LanguageToggle({ compact = false }) {
+export default function LanguageToggle() {
   const { language, setLanguage } = useLanguage()
 
   return (

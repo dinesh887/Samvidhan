@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react'
-import { useAuth } from '../context/AuthContext'
-import { useLanguage } from '../context/LanguageContext'
+import { useAuth } from '../context/useAuth'
+import { useLanguage } from '../context/useLanguage'
 
 export default function PricingCard({ plan }) {
   const { isPremium, upgradeToPremium } = useAuth()

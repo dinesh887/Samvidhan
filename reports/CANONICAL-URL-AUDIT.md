@@ -1,11 +1,11 @@
 # Canonical URL and Sitemap Audit
 
-- Audit base: http://127.0.0.1:53193
+- Audit base: http://127.0.0.1:51206
 - Sitemap files discovered: 1
 - Sitemap XML validation: PASS
-- URLs discovered: 85
-- URLs audited: 85
-- Canonical URLs correct: 85
+- URLs discovered: 89
+- URLs audited: 89
+- Canonical URLs correct: 89
 - Incorrect canonical tags: 0
 - Duplicate sitemap URLs: 0
 - Duplicate canonical targets: 0

@@ -1,5 +1,5 @@
 import { ExternalLink } from "lucide-react";
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/useLanguage";
 import { monetizationConfig } from "../data/monetizationConfig";
 import AffiliateDisclosure from "./AffiliateDisclosure";
 

@@ -71,7 +71,7 @@ export function CurrentAffairsListingPage() {
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: origin }, { '@type': 'ListItem', position: 2, name: 'Current Affairs', item: `${origin}/current-affairs` }] },
   ] }
   const exploreLinks = [[languageLabels[language].articles, '/articles'], [languageLabels[language].fundamentalRights, '/fundamental-rights'], [languageLabels[language].fundamentalDuties, '/fundamental-duties'], [languageLabels[language].directivePrinciples, '/directive-principles'], [languageLabels[language].amendments, '/amendments'], [languageLabels[language].preamble, '/preamble']]
-  return <><Seo title="Constitutional Current Affairs | MySamvidhan" description="Follow important news, developments and events connected to the Indian Constitution, rights, governance and democracy." path="/current-affairs" schema={schema}/><SiteHeader/>
+  return <><Seo title={`${labels.title} | MySamvidhan`} description={labels.intro} path="/current-affairs" schema={schema}/><SiteHeader/>
     <main className="ca-page ca-listing-page">
       <nav className="ca-breadcrumb" aria-label="Breadcrumb"><a href="/">{languageLabels[language].home}</a><span aria-hidden="true">/</span><span aria-current="page">{languageLabels[language].currentAffairs}</span></nav>
       <header className="ca-listing-hero"><p className="ca-category">{labels.eyebrow}</p><h1>{labels.title}</h1><p>{labels.intro}</p></header>
@@ -171,7 +171,7 @@ export function CurrentAffairsDetailPage({ slug }) {
     return () => media.removeEventListener('change', update)
   }, [])
 
-  if (!item) return <><SiteHeader/><main className="ca-page ca-not-found"><h1>{labels.notFound}</h1><p>{labels.notFoundHint}</p><a href={`${origin}/current-affairs`}>{labels.browseAll}</a></main><SiteFooter/></>
+  if (!item) return <><Seo title={language === 'mr' ? 'घटना सापडली नाही | MySamvidhan' : 'Update not found | MySamvidhan'} description={labels.notFoundHint} path={currentAffairsPath(slug)} robots="noindex, follow"/><SiteHeader/><main className="ca-page ca-not-found"><h1>{labels.notFound}</h1><p>{labels.notFoundHint}</p><a href={`${origin}/current-affairs`}>{labels.browseAll}</a></main><SiteFooter/></>
 
   const articleLinks = [...new Set(item.relatedArticles || [])].map((number) => articles.find((article) => article.number === number)).filter(Boolean)
   const allLocalized = localizedCurrentAffairs(currentAffairs, language)

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import ChakraMark from "./ChakraMark";
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/useLanguage";
 import Advertisement from "./Advertisement";
 
 export default function Footer() {

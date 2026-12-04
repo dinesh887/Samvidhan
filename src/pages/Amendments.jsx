@@ -1,5 +1,4 @@
-import { useEffect } from 'react'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { amendments } from '../data/amendments'
 import OfficialSourceLink from '../components/OfficialSourceLink'
 

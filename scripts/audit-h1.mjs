@@ -12,6 +12,7 @@ const decode = (value = '') => value
   .replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&#39;', "'").trim()
 
 function expectedTitle(path) {
+  if (path === '/') return 'Understand the'
   const articleMatch = path.match(/^\/article\/([^/]+)$/)
   if (articleMatch) {
     const article = getArticleById(decodeURIComponent(articleMatch[1]))
@@ -62,13 +63,12 @@ const lines = [
   '# H1 Heading Audit', '',
   '- Audit method: inspected the emitted HTML file that the production build serves for each sitemap route.',
   `- Total pages audited: ${results.length}`,
-  `- Pages previously missing H1 in delivered HTML: ${results.length}`,
-  `- Pages fixed: ${results.filter((result) => result.count === 1 && result.visibleCount === 1 && result.titleCorrect).length}`,
+  `- Pages with exactly one visible H1: ${results.filter((result) => result.count === 1 && result.visibleCount === 1).length}`,
   `- Pages still missing H1: ${missing.length}`,
   `- Pages with multiple H1 headings: ${multiple.length}`,
   `- Pages with incorrect dynamic titles: ${incorrect.length}`,
   `- Build result: ${passed ? 'PASS' : 'FAIL'}`,
-  '- Coverage note: the current local sitemap contains 85 unique indexable URLs; the 86th URL from Search Console is not in this generated sitemap and cannot be mapped without the URL export.',
+  `- Coverage note: this audit covers the ${results.length} routes in the current local generated sitemap. Search Console coverage was not checked in this run.`,
   '', '## Pages missing H1', '',
   ...(missing.length ? missing.map((result) => `- ${result.path}${result.error ? ` — ${result.error}` : ''}`) : ['- None']),
   '', '## Pages with multiple H1 headings', '',

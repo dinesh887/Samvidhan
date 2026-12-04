@@ -1,14 +1,13 @@
 # H1 Heading Audit
 
 - Audit method: inspected the emitted HTML file that the production build serves for each sitemap route.
-- Total pages audited: 85
-- Pages previously missing H1 in delivered HTML: 85
-- Pages fixed: 85
+- Total pages audited: 89
+- Pages with exactly one visible H1: 89
 - Pages still missing H1: 0
 - Pages with multiple H1 headings: 0
 - Pages with incorrect dynamic titles: 0
 - Build result: PASS
-- Coverage note: the current local sitemap contains 85 unique indexable URLs; the 86th URL from Search Console is not in this generated sitemap and cannot be mapped without the URL export.
+- Coverage note: this audit covers the 89 routes in the current local generated sitemap. Search Console coverage was not checked in this run.
 
 ## Pages missing H1
 
@@ -42,6 +41,9 @@
 | /privacy-policy | 1 | Privacy Policy |
 | /terms-and-conditions | 1 | Terms and Conditions |
 | /disclaimer | 1 | Disclaimer |
+| /editorial-policy | 1 | Editorial Policy |
+| /fact-checking-policy | 1 | Fact Checking Policy |
+| /corrections-policy | 1 | Corrections Policy |
 | /article/5 | 1 | Article 5 - Citizenship at the Commencement of the Constitution |
 | /article/14 | 1 | Article 14 - Right to Equality |
 | /article/15 | 1 | Article 15 - Prohibition of Discrimination on Grounds of Religion, Race, Caste, Sex or Place of Birth |
@@ -105,6 +107,7 @@
 | /current-affairs/vadhvan-port-palghar-land-acquisition-fisherfolk-environment | 1 | Vadhvan Port Project: Land, Coastal Livelihoods and Local Opposition |
 | /current-affairs/yavatmal-reliance-cement-50000-tree-felling-proposal | 1 | Yavatmal: Proposal to Cut 50,000 Additional Trees for Cement Project Raises Environmental Concerns |
 | /current-affairs/maharashtra-drought-situation-administration-review-2026 | 1 | Maharashtra Drought Situation: Revenue Officials Directed to Stay at Headquarters for Relief Measures |
+| /current-affairs/delimitation-2026-india-democracy-federalism-concerns | 1 | Delimitation 2026: Why Are States Opposing It? Concerns Over Democracy, Federalism and Political Representation |
 | /amendments/1st-amendment-1951 | 1 | The 1st Constitutional Amendment Act, 1951 |
 | /amendments/42nd-amendment-1976 | 1 | The 42nd Constitutional Amendment Act, 1976 |
 | /amendments/44th-amendment-1978 | 1 | The 44th Constitutional Amendment Act, 1978 |

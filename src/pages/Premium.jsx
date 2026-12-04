@@ -1,11 +1,10 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import PremiumBadge from '../components/PremiumBadge'
 import PricingCard from '../components/PricingCard'
 import PremiumContent from '../components/PremiumContent'
 import { plans } from '../data/plans'
 import { premiumContent } from '../data/premiumContent'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 
 export default function Premium() {
   const { language, t, pick } = useLanguage()

@@ -51,7 +51,7 @@ export function AmendmentDetailPage({ slug }) {
   const { language } = useLanguage()
   const mr = language === 'mr'
   const source = amendments.find((entry) => entry.slug === slug)
-  if (!source) return <><SiteHeader/><main className="amendment-page amendment-not-found"><h1>{mr ? 'घटनादुरुस्ती सापडली नाही' : 'Amendment not found'}</h1><a href="/amendments">{mr ? 'सर्व घटनादुरुस्त्यांकडे परत जा' : 'Back to amendments'}</a></main><SiteFooter/></>
+  if (!source) return <><Seo title={mr ? 'घटनादुरुस्ती सापडली नाही | MySamvidhan' : 'Amendment not found | MySamvidhan'} description={mr ? 'ही घटनादुरुस्ती उपलब्ध संग्रहात नाही.' : 'This amendment is not in the available collection.'} path={`/amendments/${slug}`} robots="noindex, follow"/><SiteHeader/><main className="amendment-page amendment-not-found"><h1>{mr ? 'घटनादुरुस्ती सापडली नाही' : 'Amendment not found'}</h1><a href="/amendments">{mr ? 'सर्व घटनादुरुस्त्यांकडे परत जा' : 'Back to amendments'}</a></main><SiteFooter/></>
   const item = mr ? { ...source, ...marathiAmendments[source.slug] } : source
   const learning = amendmentLearning[source.slug]
   const numberLabel = ordinal(item.number, mr)

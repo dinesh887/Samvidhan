@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import ChakraMark from './ChakraMark'
 import SearchBar from './SearchBar'
 import { Link } from 'react-router-dom'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 
 export default function Hero() {
   const { t, language } = useLanguage()

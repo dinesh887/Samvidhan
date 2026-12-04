@@ -1,5 +1,5 @@
 import { ExternalLink } from 'lucide-react'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { constitutionSource } from '../data/officialSources'
 
 export default function OfficialSourceLink() {

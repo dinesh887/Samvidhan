@@ -1,4 +1,4 @@
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { disclaimerContent } from '../data/disclaimerContent'
 
 export default function Disclaimer() {

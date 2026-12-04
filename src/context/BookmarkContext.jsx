@@ -1,6 +1,5 @@
-import { createContext, useContext, useEffect, useState } from 'react'
-
-const BookmarkContext = createContext(null)
+import { useEffect, useState } from 'react'
+import { BookmarkContext } from './BookmarkContextValue.js'
 const STORAGE_KEY = 'samvidhan_bookmarks'
 
 export function BookmarkProvider({ children }) {
@@ -34,8 +33,3 @@ export function BookmarkProvider({ children }) {
   )
 }
 
-export function useBookmarks() {
-  const ctx = useContext(BookmarkContext)
-  if (!ctx) throw new Error('useBookmarks must be used within BookmarkProvider')
-  return ctx
-}

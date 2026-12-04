@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react'
+import { trackEvent } from './utils/analytics.js'
 
 const LanguageContext = createContext(null)
 
@@ -25,10 +26,15 @@ export function useLanguage() {
 
 export function LanguageSwitch() {
   const { language, setLanguage } = useLanguage()
+  function chooseLanguage(nextLanguage) {
+    if (nextLanguage === language) return
+    trackEvent('language_switch', { from_language: language, to_language: nextLanguage })
+    setLanguage(nextLanguage)
+  }
   return <div className="language-switch" role="group" aria-label="Choose website language">
-    <button type="button" onClick={() => setLanguage('en')} aria-pressed={language === 'en'}>EN</button>
+    <button type="button" onClick={() => chooseLanguage('en')} aria-pressed={language === 'en'}>EN</button>
     <span aria-hidden="true">|</span>
-    <button type="button" onClick={() => setLanguage('mr')} aria-pressed={language === 'mr'}>मराठी</button>
+    <button type="button" onClick={() => chooseLanguage('mr')} aria-pressed={language === 'mr'}>मराठी</button>
   </div>
 }
 

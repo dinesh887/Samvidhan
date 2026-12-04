@@ -24,7 +24,7 @@ Use [the audit](MYSAMVIDHAN_ADSENSE_AUDIT.md) for evidence and limitations. The 
 
 ### 2. Reconcile privacy disclosures with live behavior
 
-**Evidence:** Production HTML loads GA4 `G-6B60XXVX8E` and AdSense `ca-pub-9135851077311162`. Live Privacy says Analytics and AdSense are used. Workspace Privacy says no analytics. Google requires its advertising cookies, personalization and opt-out disclosures; the correct notice depends on actual settings and vendors.
+**Evidence:** Production HTML loads GA4 `[redacted GA4 Measurement ID]` and AdSense `[redacted AdSense publisher ID]`. Live Privacy says Analytics and AdSense are used. Workspace Privacy says no analytics. Google requires its advertising cookies, personalization and opt-out disclosures; the correct notice depends on actual settings and vendors.
 
 **Actions**
 - Decide whether GA4 remains in production and make the deployed policy match.

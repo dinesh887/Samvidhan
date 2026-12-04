@@ -10,6 +10,7 @@ const staticPaths = [
   '/fundamental-duties', '/directive-principles', '/amendments',
   '/preamble', '/quiz', '/faq', '/learn', '/exam-preparation',
   '/about', '/contact', '/privacy-policy', '/terms-and-conditions', '/disclaimer',
+  '/editorial-policy', '/fact-checking-policy', '/corrections-policy',
 ]
 
 export function getIndexableSiteRoutes() {

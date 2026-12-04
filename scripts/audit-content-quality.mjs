@@ -97,7 +97,7 @@ const report = [
   ...(repeatedParagraphs.length ? [`- ${repeatedParagraphs.length} distinct paragraphs of at least 12 words recur across multiple routes. Many are shared through site-wide and related-content templates; this count does not mean the pages themselves are duplicates.`] : ['- None detected.']),
   '', '## Notes', '',
   '- Low word count is treated as a review signal, not a target. Existing source completeness, usefulness, originality, and evidence determine whether a page needs expansion.',
-  '- The audit covers routes in the local generated sitemap. Search Console reported 86 URLs, while this sitemap currently contains 85 unique indexable routes; the extra URL is not present in the local route inventory.',
+  `- The audit covers the ${routes.length} routes in the local generated sitemap. Search Console coverage and indexing were not checked in this run.`,
 ].join('\n') + '\n'
 
 await mkdir(join(root, 'reports'), { recursive: true })

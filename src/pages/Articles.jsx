@@ -1,9 +1,9 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowUpDown, X, BookOpen } from 'lucide-react'
 import ArticleCard from '../components/ArticleCard'
 import PageMeta from '../components/PageMeta'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { articles } from '../data/articles'
 import { categories } from '../data/categories'
 import OfficialSourceLink from '../components/OfficialSourceLink'
@@ -17,16 +17,9 @@ import Advertisement from '../components/Advertisement'
 export default function Articles() {
   const { t, pick, language } = useLanguage()
   const [searchParams, setSearchParams] = useSearchParams()
-  const [query, setQuery] = useState(searchParams.get('q') || '')
-  const [category, setCategory] = useState(
-    searchParams.get('category') || 'all'
-  )
+  const query = searchParams.get('q') || ''
+  const category = searchParams.get('category') || 'all'
   const [sort, setSort] = useState('asc')
-
-  useEffect(() => {
-    setQuery(searchParams.get('q') || '')
-    setCategory(searchParams.get('category') || 'all')
-  }, [searchParams])
 
   const results = useMemo(() => {
     let list = searchArticles(query, articles)
@@ -124,7 +117,6 @@ export default function Articles() {
             type="search"
             value={query}
             onChange={(e) => {
-              setQuery(e.target.value)
               updateParams({ q: e.target.value })
             }}
             placeholder={t('search_placeholder')}
@@ -137,7 +129,6 @@ export default function Articles() {
             <button
               type="button"
               onClick={() => {
-                setQuery('')
                 updateParams({ q: '' })
               }}
               className="flex items-center gap-1 rounded-full border border-navy/15 dark:border-ink-dark/20 px-3 text-sm text-ink/60 dark:text-ink-dark/60"
@@ -154,7 +145,6 @@ export default function Articles() {
           <button
             type="button"
             onClick={() => {
-              setCategory('all')
               updateParams({ category: 'all' })
             }}
             className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${
@@ -172,7 +162,6 @@ export default function Articles() {
               key={c.key}
               type="button"
               onClick={() => {
-                setCategory(c.key)
                 updateParams({ category: c.key })
               }}
               lang={language}

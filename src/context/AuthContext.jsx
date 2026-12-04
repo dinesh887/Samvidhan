@@ -1,6 +1,5 @@
-import { createContext, useContext, useState } from 'react'
-
-const AuthContext = createContext(null)
+import { useState } from 'react'
+import { AuthContext } from './AuthContextValue.js'
 
 // Development-only account boundary. Replace this with Supabase Auth or Firebase Authentication
 // before using real accounts, subscriptions, or personal data.
@@ -13,8 +12,3 @@ export function AuthProvider({ children }) {
   return <AuthContext.Provider value={{ user, isPremium, upgradeToPremium }}>{children}</AuthContext.Provider>
 }
 
-export function useAuth() {
-  const context = useContext(AuthContext)
-  if (!context) throw new Error('useAuth must be used within AuthProvider')
-  return context
-}

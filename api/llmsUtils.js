@@ -1,3 +1,4 @@
+import process from 'node:process'
 import { articles, articlePath } from '../src/data/articles.js'
 import { currentAffairs, currentAffairsPath } from '../src/data/currentAffairs.js'
 
