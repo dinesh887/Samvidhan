@@ -1289,6 +1289,339 @@ const curatedCurrentAffairs = [
     "भारतीय राज्यघटना"
   ]
 },
+
+{
+  "id": "chennai-groundwater-pollution-ngt-safe-drinking-water-2026",
+  "articleNumber": "Current Affairs",
+  "categoryKey": "current-affairs",
+  "slug": "chennai-groundwater-pollution-ngt-safe-drinking-water-2026",
+  "title": {
+    "en": "Chennai Groundwater Pollution: NGT Directs Authorities to Ensure Safe Drinking Water for Residents",
+    "mr": "चेन्नईमध्ये भूजल प्रदूषणाचा प्रश्न: नागरिकांना सुरक्षित पिण्याचे पाणी देण्याचे NGT चे निर्देश"
+  },
+  "seoTitle": {
+    "en": "Chennai Groundwater Pollution 2026: NGT Order, Safe Drinking Water and Article 21 | MySamvidhan",
+    "mr": "चेन्नई भूजल प्रदूषण २०२६: NGT चे निर्देश, सुरक्षित पाणी आणि अनुच्छेद २१ | MySamvidhan"
+  },
+  "shortDescription": {
+    "en": "The National Green Tribunal has directed Chennai authorities to ensure safe drinking water for residents affected by petroleum-related groundwater contamination. Understand the case, environmental concerns, government responsibilities and the constitutional importance of safe drinking water under Article 21.",
+    "mr": "पेट्रोलियमजन्य घटकांमुळे भूजल दूषित झाल्याच्या प्रकरणात राष्ट्रीय हरित लवादाने चेन्नई प्रशासनाला नागरिकांसाठी सुरक्षित पिण्याच्या पाण्याची व्यवस्था करण्याचे निर्देश दिले आहेत. या प्रकरणाची पार्श्वभूमी, पर्यावरणीय चिंता, प्रशासनाची जबाबदारी आणि अनुच्छेद २१ अंतर्गत सुरक्षित पाण्याचे घटनात्मक महत्त्व जाणून घ्या."
+  },
+  "category": "Environment and Citizens' Rights",
+  "categoryMr": "पर्यावरण आणि नागरिकांचे अधिकार",
+  "date": "2026-12-08",
+  "introduction": {
+    "en": "Access to clean and safe drinking water is essential for human health and a dignified life. A groundwater contamination case in Chennai has brought this issue into focus after petroleum-related substances were detected in borewell water used by residents of a residential area. The National Green Tribunal's Southern Zone Bench directed the Chennai District Magistrate and Collector on December 1, 2026, to ensure safe drinking water for affected residents of Raj Paris Manasarovar Apartments and the surrounding area. The case has raised important questions about groundwater protection, pollution monitoring, administrative accountability and the responsibility of authorities to protect citizens from environmental hazards. Although petroleum contamination has been detected, the exact source of the pollution remains unresolved.",
+    "mr": "स्वच्छ आणि सुरक्षित पिण्याचे पाणी मिळणे हे मानवी आरोग्य आणि सन्मानाने जगण्यासाठी अत्यंत आवश्यक आहे. चेन्नईमधील भूजल प्रदूषणाच्या एका प्रकरणामुळे हा प्रश्न पुन्हा चर्चेत आला आहे. एका निवासी परिसरातील नागरिक वापरत असलेल्या बोअरवेलच्या पाण्यात पेट्रोलियमजन्य घटक आढळले आहेत. यानंतर राष्ट्रीय हरित लवादाच्या दक्षिण विभागीय खंडपीठाने १ डिसेंबर २०२६ रोजी चेन्नईचे जिल्हाधिकारी आणि जिल्हा दंडाधिकारी यांना राज पॅरिस मानसरोवर अपार्टमेंट्स आणि आसपासच्या परिसरातील प्रभावित रहिवाशांसाठी सुरक्षित पिण्याच्या पाण्याची व्यवस्था सुनिश्चित करण्याचे निर्देश दिले. या प्रकरणामुळे भूजल संरक्षण, प्रदूषण तपासणी, प्रशासनाची उत्तरदायित्वाची भूमिका आणि पर्यावरणीय धोक्यांपासून नागरिकांचे संरक्षण करण्याची सरकारी जबाबदारी हे महत्त्वाचे प्रश्न समोर आले आहेत. पाण्यात पेट्रोलियमजन्य प्रदूषक आढळले असले तरी प्रदूषणाचा नेमका स्रोत अद्याप निश्चित झालेला नाही."
+  },
+  "simpleExplanation": {
+    "en": "Groundwater is water stored beneath the Earth's surface. Many households depend on borewells for drinking and domestic use. When petroleum products, industrial chemicals or untreated waste enter the ground, they can contaminate underground water sources. In the Chennai case, tests detected petroleum-related substances in borewell water. The NGT directed local authorities to ensure that affected residents receive safe drinking water. The case highlights the importance of preventing pollution and responding quickly when water quality becomes unsafe.",
+    "mr": "जमिनीच्या पृष्ठभागाखाली साठलेल्या पाण्याला भूजल म्हणतात. अनेक कुटुंबे पिण्यासाठी आणि दैनंदिन वापरासाठी बोअरवेलच्या पाण्यावर अवलंबून असतात. पेट्रोलियम पदार्थ, औद्योगिक रसायने किंवा प्रक्रिया न केलेला कचरा जमिनीत मिसळल्यास भूजल दूषित होऊ शकते. चेन्नईमधील या प्रकरणात बोअरवेलच्या पाण्याच्या तपासणीत पेट्रोलियमजन्य घटक आढळले. त्यामुळे प्रभावित नागरिकांना सुरक्षित पिण्याचे पाणी उपलब्ध करून देण्याचे निर्देश NGT ने प्रशासनाला दिले. प्रदूषण रोखणे आणि पाण्याची गुणवत्ता धोकादायक झाल्यास तातडीने उपाययोजना करणे किती महत्त्वाचे आहे, हे या प्रकरणातून स्पष्ट होते."
+  },
+  "verySimple": {
+    "en": "People in a Chennai residential area noticed changes in the quality and smell of their borewell water. Laboratory tests detected petroleum-related pollutants. The National Green Tribunal directed authorities to arrange safe drinking water for affected residents. The case reminds us that clean water is essential for health and environmental protection.",
+    "mr": "चेन्नईमधील एका निवासी परिसरातील नागरिकांना बोअरवेलच्या पाण्याच्या गुणवत्तेत बदल आणि पेट्रोलसारखा वास जाणवला. प्रयोगशाळेच्या तपासणीत पाण्यात पेट्रोलियमजन्य प्रदूषक आढळले. त्यानंतर राष्ट्रीय हरित लवादाने प्रभावित नागरिकांसाठी सुरक्षित पिण्याच्या पाण्याची व्यवस्था करण्याचे निर्देश प्रशासनाला दिले. स्वच्छ पाणी हे आरोग्य आणि पर्यावरण संरक्षणासाठी किती महत्त्वाचे आहे, हे या प्रकरणातून समजते."
+  },
+  "example": {
+    "en": "Suppose a residential society depends on groundwater from borewells for its daily water requirements. If chemicals or petroleum substances enter the soil and reach the underground water, the water may become unsafe for consumption. Residents may not be able to identify the contamination simply by looking at the water. Laboratory testing is therefore important. Authorities must investigate the source, prevent further contamination and arrange an alternative safe water supply for affected households. This illustrates why environmental monitoring and administrative accountability are essential.",
+    "mr": "समजा एखादी निवासी सोसायटी दैनंदिन पाण्याच्या गरजांसाठी बोअरवेलच्या भूजलावर अवलंबून आहे. जर रसायने किंवा पेट्रोलियम पदार्थ जमिनीत मिसळून भूजलापर्यंत पोहोचले, तर ते पाणी वापरण्यास असुरक्षित होऊ शकते. केवळ पाण्याकडे पाहून त्यातील प्रदूषण ओळखणे नागरिकांना शक्य नसते. त्यामुळे प्रयोगशाळेतील तपासणी महत्त्वाची ठरते. प्रशासनाने प्रदूषणाचा स्रोत शोधणे, पुढील प्रदूषण रोखणे आणि प्रभावित कुटुंबांना पर्यायी सुरक्षित पाणी उपलब्ध करून देणे आवश्यक आहे. यावरून पर्यावरणीय देखरेख आणि प्रशासनाची जबाबदारी किती महत्त्वाची आहे हे स्पष्ट होते."
+  },
+  "content": {
+    "en": "Access to safe drinking water is one of the most important requirements for a healthy society. Groundwater supports millions of households across India, particularly in areas where residents depend on borewells for their daily water needs. However, groundwater can become contaminated when petroleum products, industrial chemicals, sewage or other pollutants enter the soil. Once contamination reaches underground water sources, identifying and removing it can be difficult and expensive. A recent case before the National Green Tribunal has highlighted these concerns in Chennai.\n\nThe case concerns Raj Paris Manasarovar Apartments and the surrounding residential area in Chennai. Residents depend substantially on borewells for domestic water requirements. According to the reported proceedings, residents began noticing a petroleum-like smell and deterioration in the quality of borewell water from around 2017–18. They raised concerns about possible contamination associated with an adjoining petroleum retail outlet. The residents alleged that petroleum leakage could be responsible for the deterioration in groundwater quality. However, the exact source of contamination has not yet been conclusively established.\n\nIndependent laboratory tests conducted in July 2024 reportedly detected petroleum odour, oil and grease, excessive iron and high turbidity in the water samples. The samples reportedly did not meet the applicable drinking water standards under IS 10500:2012. These findings raised serious concerns about the suitability of the borewell water for domestic consumption.\n\nThe Tamil Nadu Pollution Control Board (TNPCB) also conducted inspections and collected groundwater samples in March 2025. The reported findings included Total Petroleum Hydrocarbons (TPH) and Polycyclic Aromatic Hydrocarbons (PAHs). These substances are associated with petroleum-related contamination and require appropriate environmental investigation. However, their detection alone does not conclusively establish which facility or activity caused the contamination.\n\nThe petroleum retail outlet's operator and the concerned oil company disputed responsibility for the alleged leakage. Reports also indicate that inspections and pipeline pressure tests were cited in response to the allegations. This makes an independent investigation and scientific assessment particularly important. The responsible authorities need to establish the source of pollution through reliable sampling, laboratory analysis and environmental monitoring.\n\nThe matter came before the National Green Tribunal's Southern Zone Bench. On December 1, 2026, the Tribunal directed the District Magistrate and Collector of Chennai to ensure the provision of safe drinking water to residents of Raj Paris Manasarovar Apartments and the surrounding affected area. This direction is important because residents should not be forced to depend on potentially contaminated groundwater while the investigation continues.\n\nThe case also highlights the responsibility of pollution control authorities. The Tamil Nadu Pollution Control Board has a role in monitoring water quality, examining possible sources of contamination and directing appropriate corrective measures under applicable environmental laws. Where pollution is established, authorities must assess environmental damage and require suitable remediation measures. The objective should be to prevent further contamination and restore affected environmental resources wherever possible.\n\nGroundwater contamination is not merely a technical or administrative issue. It directly affects public health. Water contaminated with petroleum-related substances or other harmful chemicals may create risks depending on the type and concentration of pollutants and the duration of exposure. Residents therefore need reliable information about water quality and access to alternative safe drinking water. Authorities should communicate laboratory findings clearly and avoid allowing unverified water sources to be used for drinking until their safety has been established.\n\nThe Indian Constitution provides an important framework for understanding the relationship between environmental protection and citizens' rights. Article 21 guarantees the right to life and personal liberty. The Supreme Court has interpreted the right to life broadly, including the importance of a clean and healthy environment. Access to safe drinking water is closely connected with health, dignity and the ability to live safely.\n\nArticle 48A directs the State to protect and improve the environment and safeguard forests and wildlife. Although it is a Directive Principle of State Policy and is not directly enforceable in the same way as a Fundamental Right, it provides an important constitutional responsibility for governments. Article 51A(g) also establishes a fundamental duty of every citizen to protect and improve the natural environment, including forests, lakes, rivers and wildlife, and to show compassion for living creatures.\n\nThe Environment (Protection) Act, 1986 provides a broad legal framework for environmental protection and pollution control in India. The Water (Prevention and Control of Pollution) Act, 1974 is also important because it deals with the prevention and control of water pollution and the maintenance or restoration of water quality. These laws provide powers and responsibilities to relevant authorities to address pollution and take appropriate action.\n\nFor ordinary citizens, this case raises several important questions. Who is responsible when groundwater becomes contaminated? How quickly should authorities respond to complaints? Who should arrange safe alternative drinking water? How can residents obtain reliable information about the quality of their local water sources? These questions are relevant not only to Chennai but also to residential societies, villages and urban communities across India that depend on groundwater.\n\nCitizens who suspect groundwater contamination should avoid relying solely on smell, colour or appearance to determine whether water is safe. They can approach the relevant local water supply authority, municipal body or State Pollution Control Board and request appropriate testing. Where necessary, samples should be examined by recognised laboratories. Residents should also retain test reports and written complaints so that the matter can be followed up with the concerned authorities.\n\nThe Chennai groundwater case demonstrates that environmental protection must include the protection of drinking water sources. Identifying pollution, providing safe alternative water, investigating responsibility and carrying out effective remediation are all important parts of an appropriate response. The NGT's direction reinforces the importance of protecting residents while environmental investigations continue.\n\nUltimately, clean drinking water is not simply a convenience. It is essential for public health, human dignity and a healthy environment. Environmental governance must ensure that citizens are protected from pollution and that those responsible for environmental damage are held accountable in accordance with the law. The case is an important reminder that protecting groundwater also means protecting the lives and rights of ordinary people.",
+    "mr": "सुरक्षित पिण्याचे पाणी मिळणे ही निरोगी समाजाची सर्वात महत्त्वाची गरज आहे. भारतातील लाखो कुटुंबे भूजलावर अवलंबून आहेत. विशेषतः ज्या भागांमध्ये नागरिकांच्या दैनंदिन पाण्याच्या गरजा बोअरवेलमधून पूर्ण होतात, तेथे भूजलाची गुणवत्ता अत्यंत महत्त्वाची ठरते. मात्र, पेट्रोलियम पदार्थ, औद्योगिक रसायने, सांडपाणी किंवा इतर प्रदूषक जमिनीत मिसळल्यास भूजल दूषित होऊ शकते. एकदा प्रदूषण जमिनीखालील पाण्याच्या स्रोतांपर्यंत पोहोचले की ते ओळखणे आणि दूर करणे कठीण व खर्चिक ठरू शकते. चेन्नईमधील राष्ट्रीय हरित लवादासमोरील एका प्रकरणामुळे या समस्येकडे पुन्हा लक्ष वेधले गेले आहे.\n\nहे प्रकरण चेन्नईमधील राज पॅरिस मानसरोवर अपार्टमेंट्स आणि आसपासच्या निवासी परिसराशी संबंधित आहे. या परिसरातील नागरिक घरगुती वापरासाठी मोठ्या प्रमाणात बोअरवेलच्या पाण्यावर अवलंबून आहेत. उपलब्ध वृत्तानुसार, २०१७–१८ च्या सुमारास रहिवाशांना बोअरवेलच्या पाण्याच्या गुणवत्तेत बदल आणि पेट्रोलसारखा वास जाणवू लागला. जवळच्या पेट्रोलियम विक्री केंद्राशी संबंधित संभाव्य प्रदूषणाबाबत नागरिकांनी चिंता व्यक्त केली. पेट्रोलियम पदार्थांच्या गळतीमुळे भूजलाची गुणवत्ता खराब झाल्याचा आरोप रहिवाशांनी केला. मात्र, प्रदूषणाचा नेमका स्रोत अद्याप निर्णायकरीत्या निश्चित झालेला नाही.\n\nजुलै २०२४ मध्ये करण्यात आलेल्या स्वतंत्र प्रयोगशाळेतील तपासण्यांमध्ये पाण्याला पेट्रोलियमसारखा वास, तेल आणि ग्रीस, अतिरिक्त लोह तसेच जास्त गढूळपणा आढळल्याचे वृत्त आहे. पाण्याचे नमुने IS 10500:2012 या लागू पिण्याच्या पाण्याच्या मानकांची पूर्तता करत नसल्याचेही नमूद करण्यात आले. या निष्कर्षांमुळे बोअरवेलचे पाणी घरगुती वापरासाठी सुरक्षित आहे का, याबाबत गंभीर प्रश्न निर्माण झाले.\n\nतामिळनाडू प्रदूषण नियंत्रण मंडळाने (TNPCB) मार्च २०२५ मध्ये तपासणी करून भूजलाचे नमुने गोळा केले होते. उपलब्ध वृत्तानुसार, या नमुन्यांमध्ये Total Petroleum Hydrocarbons (TPH) आणि Polycyclic Aromatic Hydrocarbons (PAHs) आढळले. हे घटक पेट्रोलियमजन्य प्रदूषणाशी संबंधित आहेत आणि त्यासाठी योग्य पर्यावरणीय तपासणी आवश्यक असते. मात्र, या घटकांचे अस्तित्व आढळणे म्हणजे कोणत्या विशिष्ट केंद्रामुळे किंवा कृतीमुळे प्रदूषण झाले हे आपोआप सिद्ध होत नाही.\n\nसंबंधित पेट्रोलियम विक्री केंद्राच्या संचालकांनी आणि तेल कंपनीने कथित गळतीची जबाबदारी नाकारली होती. उपलब्ध वृत्तानुसार, आरोपांच्या उत्तरात तपासणी आणि पाइपलाइन प्रेशर टेस्टचा संदर्भही देण्यात आला. त्यामुळे स्वतंत्र तपासणी आणि वैज्ञानिक मूल्यांकन अत्यंत महत्त्वाचे ठरते. विश्वसनीय नमुना संकलन, प्रयोगशाळेतील विश्लेषण आणि पर्यावरणीय देखरेखीच्या आधारे प्रदूषणाचा स्रोत निश्चित करणे संबंधित अधिकाऱ्यांसाठी आवश्यक आहे.\n\nहे प्रकरण राष्ट्रीय हरित लवादाच्या दक्षिण विभागीय खंडपीठासमोर आले. १ डिसेंबर २०२६ रोजी लवादाने चेन्नईचे जिल्हाधिकारी आणि जिल्हा दंडाधिकारी यांना राज पॅरिस मानसरोवर अपार्टमेंट्स आणि आसपासच्या प्रभावित परिसरातील नागरिकांसाठी सुरक्षित पिण्याच्या पाण्याची व्यवस्था सुनिश्चित करण्याचे निर्देश दिले. तपासणी सुरू असताना नागरिकांना संभाव्य दूषित भूजलावर अवलंबून राहावे लागू नये, या दृष्टीने हे निर्देश महत्त्वाचे आहेत.\n\nया प्रकरणातून प्रदूषण नियंत्रण यंत्रणांची जबाबदारीही स्पष्ट होते. तामिळनाडू प्रदूषण नियंत्रण मंडळाची भूमिका पाण्याच्या गुणवत्तेवर देखरेख ठेवणे, प्रदूषणाचे संभाव्य स्रोत तपासणे आणि लागू पर्यावरणीय कायद्यांनुसार योग्य सुधारात्मक उपाययोजना करण्याचे निर्देश देणे अशी आहे. प्रदूषण सिद्ध झाल्यास पर्यावरणीय नुकसानीचे मूल्यांकन करून योग्य पुनर्स्थापना उपाययोजना करणे आवश्यक आहे. पुढील प्रदूषण रोखणे आणि प्रभावित पर्यावरणीय स्रोत शक्य तितके पूर्ववत करणे हे या उपाययोजनांचे उद्दिष्ट असले पाहिजे.\n\nभूजल प्रदूषण हा केवळ तांत्रिक किंवा प्रशासकीय प्रश्न नाही. त्याचा थेट परिणाम सार्वजनिक आरोग्यावर होऊ शकतो. पेट्रोलियमजन्य घटक किंवा इतर हानिकारक रसायनांनी दूषित झालेले पाणी त्यातील प्रदूषकांचे स्वरूप, प्रमाण आणि संपर्काचा कालावधी यानुसार आरोग्यासाठी धोका निर्माण करू शकते. त्यामुळे नागरिकांना पाण्याच्या गुणवत्तेबाबत विश्वसनीय माहिती आणि पर्यायी सुरक्षित पिण्याचे पाणी मिळणे आवश्यक आहे. प्रयोगशाळेतील निष्कर्ष प्रशासनाने स्पष्टपणे नागरिकांपर्यंत पोहोचवले पाहिजेत. पाण्याची सुरक्षितता निश्चित होईपर्यंत अप्रमाणित स्रोतांमधील पाणी पिण्यासाठी वापरले जाणार नाही याची काळजी घेणे आवश्यक आहे.\n\nभारतीय संविधान पर्यावरण संरक्षण आणि नागरिकांचे अधिकार यांच्यातील संबंध समजून घेण्यासाठी महत्त्वाची चौकट उपलब्ध करून देते. अनुच्छेद २१ नुसार प्रत्येक व्यक्तीला जीवनाचा आणि वैयक्तिक स्वातंत्र्याचा अधिकार आहे. सर्वोच्च न्यायालयाने या अधिकाराचा व्यापक अर्थ लावत स्वच्छ आणि आरोग्यदायी पर्यावरणाचे महत्त्व मान्य केले आहे. सुरक्षित पिण्याचे पाणी हे आरोग्य, मानवी प्रतिष्ठा आणि सुरक्षित जीवनाशी थेट संबंधित आहे.\n\nअनुच्छेद ४८A नुसार राज्याने पर्यावरणाचे संरक्षण आणि सुधारणा करणे तसेच वने आणि वन्यजीवांचे रक्षण करणे अपेक्षित आहे. हे राज्याच्या धोरणाची मार्गदर्शक तत्त्वे आहेत. मूलभूत अधिकारांप्रमाणे त्यांची थेट अंमलबजावणी करता येत नसली तरी शासनाच्या पर्यावरणविषयक जबाबदारीसाठी ते महत्त्वाचे घटनात्मक तत्त्व आहे. अनुच्छेद ५१A(g) नुसार जंगल, तलाव, नद्या आणि वन्यजीवांसह नैसर्गिक पर्यावरणाचे संरक्षण आणि सुधारणा करणे हे प्रत्येक नागरिकाचे मूलभूत कर्तव्य आहे. सजीव प्राण्यांबद्दल करुणा बाळगणेही या कर्तव्यात समाविष्ट आहे.\n\nपर्यावरण (संरक्षण) अधिनियम, १९८६ हा भारतातील पर्यावरण संरक्षण आणि प्रदूषण नियंत्रणासाठी महत्त्वाचा व्यापक कायदेशीर आधार आहे. तसेच जल (प्रदूषण प्रतिबंध आणि नियंत्रण) अधिनियम, १९७४ हा जलप्रदूषण रोखणे, त्यावर नियंत्रण ठेवणे आणि पाण्याची गुणवत्ता टिकवणे किंवा पूर्ववत करण्याच्या दृष्टीने महत्त्वाचा आहे. या कायद्यांद्वारे संबंधित अधिकाऱ्यांना प्रदूषणाच्या समस्यांवर उपाययोजना करण्यासाठी आवश्यक अधिकार आणि जबाबदाऱ्या देण्यात आल्या आहेत.\n\nसामान्य नागरिकांच्या दृष्टीने या प्रकरणातून अनेक महत्त्वाचे प्रश्न समोर येतात. भूजल दूषित झाल्यास जबाबदारी कोणाची असते? नागरिकांच्या तक्रारींवर प्रशासनाने किती लवकर कार्यवाही करावी? सुरक्षित पर्यायी पिण्याच्या पाण्याची व्यवस्था कोण करणार? आपल्या परिसरातील पाण्याच्या गुणवत्तेबाबत विश्वसनीय माहिती नागरिकांना कशी मिळू शकते? हे प्रश्न केवळ चेन्नईपुरते मर्यादित नसून भारतातील भूजलावर अवलंबून असलेल्या निवासी सोसायट्या, गावे आणि शहरी समुदायांसाठीही महत्त्वाचे आहेत.\n\nभूजल दूषित असल्याचा संशय आल्यास नागरिकांनी केवळ पाण्याचा वास, रंग किंवा दिसण्यावरून ते सुरक्षित आहे की नाही हे ठरवू नये. संबंधित स्थानिक पाणीपुरवठा प्राधिकरण, महानगरपालिका किंवा राज्य प्रदूषण नियंत्रण मंडळाकडे संपर्क साधून योग्य तपासणीची मागणी करता येते. आवश्यकतेनुसार मान्यताप्राप्त प्रयोगशाळेत पाण्याचे नमुने तपासले पाहिजेत. नागरिकांनी तपासणीचे अहवाल आणि लेखी तक्रारी जतन करून ठेवाव्यात, जेणेकरून संबंधित अधिकाऱ्यांकडे पुढील पाठपुरावा करता येईल.\n\nचेन्नईमधील भूजल प्रदूषणाचे प्रकरण दाखवून देते की पर्यावरण संरक्षणामध्ये पिण्याच्या पाण्याच्या स्रोतांचे संरक्षण करणेही आवश्यक आहे. प्रदूषण ओळखणे, सुरक्षित पर्यायी पाणी उपलब्ध करून देणे, जबाबदारी निश्चित करणे आणि प्रभावी पुनर्स्थापना करणे या सर्व गोष्टी योग्य कार्यवाहीचा भाग आहेत. पर्यावरणीय तपासणी सुरू असताना नागरिकांचे संरक्षण करण्याचे महत्त्व NGT च्या निर्देशांमधून अधोरेखित झाले आहे.\n\nशेवटी, स्वच्छ पिण्याचे पाणी ही केवळ सोयीची बाब नाही. ते सार्वजनिक आरोग्य, मानवी प्रतिष्ठा आणि आरोग्यदायी पर्यावरणासाठी अत्यावश्यक आहे. पर्यावरणीय प्रशासनाने नागरिकांचे प्रदूषणापासून संरक्षण केले पाहिजे आणि पर्यावरणीय नुकसानासाठी जबाबदार असलेल्यांवर कायद्यानुसार कार्यवाही केली पाहिजे. भूजलाचे संरक्षण करणे म्हणजे सामान्य नागरिकांचे जीवन आणि अधिकार सुरक्षित ठेवणे होय, याची आठवण हे प्रकरण करून देते."
+  },
+  "seoSections": {
+    "en": [
+      {
+        "heading": "What Happened in the Chennai Groundwater Pollution Case?",
+        "content": "Residents of Raj Paris Manasarovar Apartments and the surrounding area raised concerns about petroleum-like odour and deteriorating borewell water quality. Laboratory tests reportedly detected petroleum-related pollutants in groundwater."
+      },
+      {
+        "heading": "What Did the National Green Tribunal Direct?",
+        "content": "On December 1, 2026, the NGT Southern Zone Bench directed the Chennai District Magistrate and Collector to ensure safe drinking water for affected residents while the environmental investigation continues."
+      },
+      {
+        "heading": "What Are Total Petroleum Hydrocarbons and PAHs?",
+        "content": "Total Petroleum Hydrocarbons (TPH) and Polycyclic Aromatic Hydrocarbons (PAHs) are groups of substances associated with petroleum contamination. Their detection requires appropriate investigation and assessment of possible environmental and health risks."
+      },
+      {
+        "heading": "How Does Groundwater Become Polluted?",
+        "content": "Groundwater may become contaminated through leaking underground storage systems, industrial waste, sewage, chemical spills and improper disposal of pollutants. Identifying the source requires scientific testing and environmental monitoring."
+      },
+      {
+        "heading": "What Is the Connection Between Article 21 and Safe Drinking Water?",
+        "content": "Article 21 protects the right to life and personal liberty. The Supreme Court has interpreted this right to include the importance of a clean and healthy environment. Safe drinking water is closely connected with health and human dignity."
+      },
+      {
+        "heading": "What Do Articles 48A and 51A(g) Say About Environmental Protection?",
+        "content": "Article 48A directs the State to protect and improve the environment. Article 51A(g) establishes a fundamental duty of citizens to protect and improve the natural environment."
+      },
+      {
+        "heading": "Which Indian Laws Deal With Water Pollution?",
+        "content": "The Water (Prevention and Control of Pollution) Act, 1974 and the Environment (Protection) Act, 1986 provide important legal frameworks for preventing and controlling pollution in India."
+      },
+      {
+        "heading": "What Can Citizens Do If Groundwater Is Contaminated?",
+        "content": "Residents can approach their local water authority, municipal body or State Pollution Control Board and request laboratory testing. They should preserve test reports and written complaints and seek safe alternative drinking water where necessary."
+      }
+    ],
+    "mr": [
+      {
+        "heading": "चेन्नईमधील भूजल प्रदूषणाच्या प्रकरणात नेमके काय घडले?",
+        "content": "राज पॅरिस मानसरोवर अपार्टमेंट्स आणि आसपासच्या परिसरातील नागरिकांनी बोअरवेलच्या पाण्याला पेट्रोलसारखा वास येत असल्याची आणि पाण्याची गुणवत्ता खराब झाल्याची तक्रार केली. प्रयोगशाळेच्या तपासणीत भूजलामध्ये पेट्रोलियमजन्य प्रदूषक आढळल्याचे वृत्त आहे."
+      },
+      {
+        "heading": "राष्ट्रीय हरित लवादाने कोणते निर्देश दिले?",
+        "content": "१ डिसेंबर २०२६ रोजी NGT च्या दक्षिण विभागीय खंडपीठाने पर्यावरणीय तपासणी सुरू असताना प्रभावित नागरिकांसाठी सुरक्षित पिण्याच्या पाण्याची व्यवस्था सुनिश्चित करण्याचे निर्देश चेन्नईच्या जिल्हाधिकाऱ्यांना दिले."
+      },
+      {
+        "heading": "Total Petroleum Hydrocarbons आणि PAHs म्हणजे काय?",
+        "content": "Total Petroleum Hydrocarbons (TPH) आणि Polycyclic Aromatic Hydrocarbons (PAHs) हे पेट्रोलियम प्रदूषणाशी संबंधित घटकांचे समूह आहेत. ते आढळल्यास योग्य तपासणी आणि संभाव्य पर्यावरणीय व आरोग्यविषयक धोक्यांचे मूल्यांकन आवश्यक असते."
+      },
+      {
+        "heading": "भूजल प्रदूषित कसे होते?",
+        "content": "भूमिगत टाक्यांमधील गळती, औद्योगिक कचरा, सांडपाणी, रासायनिक पदार्थांची गळती आणि प्रदूषकांची अयोग्य विल्हेवाट यामुळे भूजल दूषित होऊ शकते. प्रदूषणाचा स्रोत शोधण्यासाठी वैज्ञानिक तपासणी आणि पर्यावरणीय देखरेख आवश्यक असते."
+      },
+      {
+        "heading": "अनुच्छेद २१ आणि सुरक्षित पिण्याच्या पाण्याचा काय संबंध आहे?",
+        "content": "अनुच्छेद २१ जीवनाचा आणि वैयक्तिक स्वातंत्र्याचा अधिकार देतो. सर्वोच्च न्यायालयाने या अधिकाराचा अर्थ स्पष्ट करताना स्वच्छ आणि आरोग्यदायी पर्यावरणाचे महत्त्व मान्य केले आहे. सुरक्षित पिण्याचे पाणी हे आरोग्य आणि मानवी प्रतिष्ठेशी संबंधित आहे."
+      },
+      {
+        "heading": "पर्यावरण संरक्षणाबाबत अनुच्छेद ४८A आणि ५१A(g) काय सांगतात?",
+        "content": "अनुच्छेद ४८A नुसार राज्याने पर्यावरणाचे संरक्षण आणि सुधारणा करणे अपेक्षित आहे. अनुच्छेद ५१A(g) नुसार नैसर्गिक पर्यावरणाचे संरक्षण आणि सुधारणा करणे हे प्रत्येक नागरिकाचे मूलभूत कर्तव्य आहे."
+      },
+      {
+        "heading": "जलप्रदूषणाबाबत भारतात कोणते कायदे आहेत?",
+        "content": "जल (प्रदूषण प्रतिबंध आणि नियंत्रण) अधिनियम, १९७४ आणि पर्यावरण (संरक्षण) अधिनियम, १९८६ हे भारतातील प्रदूषण रोखण्यासाठी आणि त्यावर नियंत्रण ठेवण्यासाठी महत्त्वाचे कायदेशीर आधार आहेत."
+      },
+      {
+        "heading": "भूजल दूषित असल्यास नागरिक काय करू शकतात?",
+        "content": "नागरिक स्थानिक पाणीपुरवठा प्राधिकरण, महानगरपालिका किंवा राज्य प्रदूषण नियंत्रण मंडळाकडे संपर्क साधून प्रयोगशाळेतील तपासणीची मागणी करू शकतात. त्यांनी तपासणी अहवाल आणि लेखी तक्रारी जतन करून ठेवाव्यात आणि आवश्यकतेनुसार सुरक्षित पर्यायी पिण्याच्या पाण्याची मागणी करावी."
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      {
+        "question": "What is the Chennai groundwater pollution case about?",
+        "answer": "The case concerns petroleum-related pollutants detected in borewell water used by residents of Raj Paris Manasarovar Apartments and the surrounding area in Chennai."
+      },
+      {
+        "question": "What did the NGT order on December 1, 2026?",
+        "answer": "The NGT directed the Chennai District Magistrate and Collector to ensure safe drinking water for affected residents."
+      },
+      {
+        "question": "Has the source of groundwater contamination been confirmed?",
+        "answer": "No. Although petroleum-related substances were detected in water samples, the exact source of contamination remains unresolved."
+      },
+      {
+        "question": "Which constitutional Article is related to the right to a clean and healthy environment?",
+        "answer": "Article 21 is particularly important because the Supreme Court has interpreted the right to life to include the importance of a clean and healthy environment."
+      },
+      {
+        "question": "What is the role of the National Green Tribunal?",
+        "answer": "The NGT deals with environmental disputes and matters involving the protection of the environment, forests and natural resources under applicable environmental laws."
+      },
+      {
+        "question": "What should residents do if their borewell water smells like petrol?",
+        "answer": "They should avoid assuming that the water is safe, seek testing from an appropriate recognised laboratory, inform local authorities and use an alternative safe drinking water source until safety is established."
+      }
+    ],
+    "mr": [
+      {
+        "question": "चेन्नईमधील भूजल प्रदूषणाचे प्रकरण कशाशी संबंधित आहे?",
+        "answer": "हे प्रकरण चेन्नईतील राज पॅरिस मानसरोवर अपार्टमेंट्स आणि आसपासच्या परिसरातील नागरिक वापरत असलेल्या बोअरवेलच्या पाण्यात आढळलेल्या पेट्रोलियमजन्य प्रदूषकांशी संबंधित आहे."
+      },
+      {
+        "question": "१ डिसेंबर २०२६ रोजी NGT ने कोणते निर्देश दिले?",
+        "answer": "प्रभावित नागरिकांसाठी सुरक्षित पिण्याच्या पाण्याची व्यवस्था सुनिश्चित करण्याचे निर्देश NGT ने चेन्नईच्या जिल्हाधिकारी आणि जिल्हा दंडाधिकारी यांना दिले."
+      },
+      {
+        "question": "भूजल प्रदूषणाचा स्रोत निश्चित झाला आहे का?",
+        "answer": "नाही. पाण्याच्या नमुन्यांमध्ये पेट्रोलियमजन्य घटक आढळले असले तरी प्रदूषणाचा नेमका स्रोत अद्याप निश्चित झालेला नाही."
+      },
+      {
+        "question": "स्वच्छ आणि आरोग्यदायी पर्यावरणाच्या अधिकाराशी कोणता घटनात्मक अनुच्छेद संबंधित आहे?",
+        "answer": "अनुच्छेद २१ महत्त्वाचा आहे. सर्वोच्च न्यायालयाने जीवनाच्या अधिकाराचा अर्थ स्पष्ट करताना स्वच्छ आणि आरोग्यदायी पर्यावरणाचे महत्त्व मान्य केले आहे."
+      },
+      {
+        "question": "राष्ट्रीय हरित लवादाची भूमिका काय आहे?",
+        "answer": "लागू पर्यावरणीय कायद्यांनुसार पर्यावरण, वने आणि नैसर्गिक साधनसंपत्तीच्या संरक्षणाशी संबंधित पर्यावरणीय वाद आणि प्रकरणांवर राष्ट्रीय हरित लवाद सुनावणी करतो."
+      },
+      {
+        "question": "बोअरवेलच्या पाण्याला पेट्रोलसारखा वास येत असल्यास नागरिकांनी काय करावे?",
+        "answer": "पाणी सुरक्षित आहे असे गृहीत धरू नये. मान्यताप्राप्त प्रयोगशाळेत तपासणी करून घ्यावी, स्थानिक प्रशासनाला कळवावे आणि पाण्याची सुरक्षितता निश्चित होईपर्यंत पर्यायी सुरक्षित पिण्याच्या पाण्याचा वापर करावा."
+      }
+    ]
+  },
+  "mcqs": {
+    "en": [
+      {
+        "question": "Which tribunal issued directions in the Chennai groundwater contamination case?",
+        "options": [
+          "Supreme Court of India",
+          "National Green Tribunal",
+          "National Consumer Commission",
+          "Election Commission"
+        ],
+        "answer": "National Green Tribunal"
+      },
+      {
+        "question": "On which date did the NGT issue the reported safe drinking water directions?",
+        "options": [
+          "December 1, 2026",
+          "December 5, 2026",
+          "December 8, 2026",
+          "November 30, 2026"
+        ],
+        "answer": "December 1, 2026"
+      },
+      {
+        "question": "Which constitutional Article is associated with the right to life and personal liberty?",
+        "options": [
+          "Article 14",
+          "Article 19",
+          "Article 21",
+          "Article 32"
+        ],
+        "answer": "Article 21"
+      },
+      {
+        "question": "Which Article directs the State to protect and improve the environment?",
+        "options": [
+          "Article 40",
+          "Article 48A",
+          "Article 51",
+          "Article 72"
+        ],
+        "answer": "Article 48A"
+      },
+      {
+        "question": "Which Article establishes the fundamental duty of citizens to protect the natural environment?",
+        "options": [
+          "Article 51A(g)",
+          "Article 21",
+          "Article 32",
+          "Article 110"
+        ],
+        "answer": "Article 51A(g)"
+      },
+      {
+        "question": "Which Act deals specifically with the prevention and control of water pollution?",
+        "options": [
+          "Environment Protection Act, 1986",
+          "Water Act, 1974",
+          "Forest Rights Act, 2006",
+          "Wildlife Protection Act, 1972"
+        ],
+        "answer": "Water Act, 1974"
+      }
+    ],
+    "mr": [
+      {
+        "question": "चेन्नईमधील भूजल प्रदूषणाच्या प्रकरणात कोणत्या लवादाने निर्देश दिले?",
+        "options": [
+          "भारताचे सर्वोच्च न्यायालय",
+          "राष्ट्रीय हरित लवाद",
+          "राष्ट्रीय ग्राहक आयोग",
+          "निवडणूक आयोग"
+        ],
+        "answer": "राष्ट्रीय हरित लवाद"
+      },
+      {
+        "question": "NGT ने सुरक्षित पिण्याच्या पाण्याबाबत कोणत्या दिवशी निर्देश दिले?",
+        "options": [
+          "१ डिसेंबर २०२६",
+          "५ डिसेंबर २०२६",
+          "८ डिसेंबर २०२६",
+          "३० नोव्हेंबर २०२६"
+        ],
+        "answer": "१ डिसेंबर २०२६"
+      },
+      {
+        "question": "जीवनाचा आणि वैयक्तिक स्वातंत्र्याचा अधिकार कोणत्या अनुच्छेदात दिला आहे?",
+        "options": [
+          "अनुच्छेद १४",
+          "अनुच्छेद १९",
+          "अनुच्छेद २१",
+          "अनुच्छेद ३२"
+        ],
+        "answer": "अनुच्छेद २१"
+      },
+      {
+        "question": "राज्याने पर्यावरणाचे संरक्षण आणि सुधारणा करावी, असे कोणत्या अनुच्छेदात सांगितले आहे?",
+        "options": [
+          "अनुच्छेद ४०",
+          "अनुच्छेद ४८A",
+          "अनुच्छेद ५१",
+          "अनुच्छेद ७२"
+        ],
+        "answer": "अनुच्छेद ४८A"
+      },
+      {
+        "question": "नैसर्गिक पर्यावरणाचे संरक्षण करणे हे नागरिकांचे मूलभूत कर्तव्य कोणत्या अनुच्छेदात नमूद आहे?",
+        "options": [
+          "अनुच्छेद ५१A(g)",
+          "अनुच्छेद २१",
+          "अनुच्छेद ३२",
+          "अनुच्छेद ११०"
+        ],
+        "answer": "अनुच्छेद ५१A(g)"
+      },
+      {
+        "question": "जलप्रदूषण प्रतिबंध आणि नियंत्रणासाठी कोणता कायदा आहे?",
+        "options": [
+          "पर्यावरण संरक्षण अधिनियम, १९८६",
+          "जल अधिनियम, १९७४",
+          "वन हक्क अधिनियम, २००६",
+          "वन्यजीव संरक्षण अधिनियम, १९७२"
+        ],
+        "answer": "जल अधिनियम, १९७४"
+      }
+    ]
+  },
+  "source": {
+    "name": "Down To Earth - Daily Court Digest, December 8, 2026",
+    "url": "https://www.downtoearth.org.in/pollution/daily-court-digest-major-environment-orders-december-8-2026"
+  },
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "relatedSlugs": [],
+  "keywords": [
+    "Chennai Groundwater Pollution",
+    "चेन्नई भूजल प्रदूषण",
+    "National Green Tribunal",
+    "राष्ट्रीय हरित लवाद",
+    "NGT Chennai",
+    "Safe Drinking Water",
+    "सुरक्षित पिण्याचे पाणी",
+    "Groundwater Contamination",
+    "भूजल प्रदूषण",
+    "Petroleum Hydrocarbons",
+    "TPH",
+    "PAH",
+    "Environmental Protection",
+    "पर्यावरण संरक्षण",
+    "Article 21",
+    "अनुच्छेद २१",
+    "Article 48A",
+    "अनुच्छेद ४८A",
+    "Article 51A(g)",
+    "अनुच्छेद ५१A(g)",
+    "Water Pollution",
+    "जलप्रदूषण",
+    "Tamil Nadu Pollution Control Board",
+    "TNPCB",
+    "Indian Constitution",
+    "भारतीय राज्यघटना",
+    "Citizens Rights",
+    "नागरिकांचे अधिकार",
+    "Water Act 1974",
+    "जल अधिनियम १९७४",
+    "Environment Protection Act 1986",
+    "पर्यावरण संरक्षण अधिनियम १९८६"
+  ]
+},
 ]
 
 const cleanSourceText = (value) => String(value || '').replace(/<br\s*\/?\s*>/gi, '\n').replace(/<li\b[^>]*>/gi, '• ').replace(/<\/li\s*>/gi, '\n').replace(/<\/p\s*>/gi, '\n\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim()
