@@ -1622,6 +1622,295 @@ const curatedCurrentAffairs = [
     "पर्यावरण संरक्षण अधिनियम १९८६"
   ]
 },
+
+{
+  "id": "mumbai-four-rivers-rejuvenation-no-proposal-centre-2026",
+  "articleNumber": "Current Affairs",
+  "categoryKey": "current-affairs",
+  "slug": "mumbai-four-rivers-rejuvenation-no-proposal-centre-mithi-dahisar-poisar-oshiwara-2026",
+  "title": {
+    "en": "Mumbai's Four Rivers Await Rejuvenation: No Proposal Submitted to Centre Under NRCP",
+    "mr": "मुंबईच्या चार नद्यांच्या पुनरुज्जीवनासाठी केंद्राकडे अद्याप प्रस्ताव नाही"
+  },
+  "seoTitle": {
+    "en": "Mumbai River Pollution: Mithi, Dahisar, Poisar and Oshiwara Rejuvenation | MySamvidhan",
+    "mr": "मुंबई नदी प्रदूषण: मिठी, दहिसर, पोईसर आणि ओशिवरा नदी पुनरुज्जीवन | MySamvidhan"
+  },
+  "shortDescription": {
+    "en": "The Centre has reportedly received no proposal under the National River Conservation Plan for pollution control and rejuvenation of Mumbai's Mithi, Dahisar, Poisar and Oshiwara rivers. The issue highlights the need for coordinated action by Maharashtra and the BMC.",
+    "mr": "मुंबईतील मिठी, दहिसर, पोईसर आणि ओशिवरा या चार नद्यांच्या प्रदूषण नियंत्रण व पुनरुज्जीवनासाठी राष्ट्रीय नदी संवर्धन योजनेअंतर्गत केंद्राकडे अद्याप प्रस्ताव प्राप्त झालेला नाही. या पार्श्वभूमीवर राज्य सरकार आणि मुंबई महापालिकेच्या पुढाकाराची गरज अधोरेखित झाली आहे."
+  },
+  "category": "Environment and Ecology",
+  "categoryMr": "पर्यावरण आणि परिसंस्था",
+  "date": "2026-12-08",
+  "introduction": {
+    "en": "Mumbai's four major rivers — Mithi, Dahisar, Poisar and Oshiwara — have once again come into focus over concerns about pollution and ecological restoration. According to media reports published on December 3, 2026, Union Environment Minister Bhupender Yadav informed Lok Sabha MP Ravindra Waikar in a letter dated November 27 that the Centre had not received a proposal under the National River Conservation Plan (NRCP) for pollution control and rejuvenation of these four rivers. The development raises questions about river conservation planning, sewage treatment and coordination between government authorities.",
+    "mr": "मुंबईतील मिठी, दहिसर, पोईसर आणि ओशिवरा या चार प्रमुख नद्यांच्या प्रदूषणाचा आणि पुनरुज्जीवनाचा प्रश्न पुन्हा चर्चेत आला आहे. ३ डिसेंबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तानुसार, केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव यांनी २७ नोव्हेंबर रोजी खासदार रवींद्र वायकर यांना पाठवलेल्या पत्रात या चार नद्यांच्या प्रदूषण नियंत्रण व पुनरुज्जीवनासाठी राष्ट्रीय नदी संवर्धन योजनेअंतर्गत केंद्राकडे प्रस्ताव प्राप्त झालेला नसल्याचे कळवले. या घडामोडीमुळे नदी संवर्धनाचे नियोजन, सांडपाणी प्रक्रिया आणि विविध सरकारी यंत्रणांमधील समन्वय यांचे महत्त्व पुन्हा अधोरेखित झाले आहे."
+  },
+  "simpleExplanation": {
+    "en": "The National River Conservation Plan is a central government scheme that provides financial and technical assistance to states for reducing pollution in identified rivers. A detailed proposal is generally needed to assess the pollution problem, required infrastructure, costs and proposed restoration work. In this case, the Centre reportedly stated that it had not received an NRCP proposal for Mumbai's four rivers.",
+    "mr": "राष्ट्रीय नदी संवर्धन योजना ही केंद्र सरकारची योजना आहे. या योजनेद्वारे निवडलेल्या नद्यांमधील प्रदूषण कमी करण्यासाठी राज्यांना आर्थिक आणि तांत्रिक मदत दिली जाते. नदीतील प्रदूषणाची स्थिती, आवश्यक सुविधा, खर्च आणि पुनरुज्जीवनाची कामे यांचा समावेश असलेला सविस्तर प्रस्ताव तयार करणे आवश्यक असते. या प्रकरणात मुंबईच्या चार नद्यांसाठी NRCP अंतर्गत प्रस्ताव केंद्राकडे प्राप्त झालेला नसल्याचे वृत्त आहे."
+  },
+  "verySimple": {
+    "en": "Mumbai has four important rivers: Mithi, Dahisar, Poisar and Oshiwara. The Centre has reportedly not received a proposal under its river conservation scheme to support pollution control and restoration of these rivers. The Maharashtra government and BMC have an important role in preparing a detailed plan and managing sewage before it enters rivers.",
+    "mr": "मुंबईत मिठी, दहिसर, पोईसर आणि ओशिवरा या चार महत्त्वाच्या नद्या आहेत. या नद्यांचे प्रदूषण कमी करून त्यांचे पुनरुज्जीवन करण्यासाठी केंद्राच्या नदी संवर्धन योजनेअंतर्गत अद्याप प्रस्ताव प्राप्त झालेला नाही. या नद्यांसाठी सविस्तर योजना तयार करणे आणि नदीत जाणाऱ्या सांडपाण्यावर प्रक्रिया करणे यामध्ये राज्य सरकार आणि मुंबई महापालिकेची महत्त्वाची भूमिका आहे."
+  },
+  "example": {
+    "en": "Imagine a river flowing through a city. If untreated household sewage and industrial wastewater enter it, the water quality can deteriorate and the surrounding ecosystem can be affected. A river restoration plan may include sewage treatment plants, drainage improvements, regular water-quality monitoring and protection of riverbanks.",
+    "mr": "समजा एखादी नदी शहरातून वाहते. घरगुती सांडपाणी आणि औद्योगिक दूषित पाणी प्रक्रिया न करता नदीत सोडले, तर पाण्याची गुणवत्ता खराब होऊ शकते आणि नदीच्या आसपासच्या परिसंस्थेवर परिणाम होऊ शकतो. नदी पुनरुज्जीवनाच्या योजनेत सांडपाणी प्रक्रिया केंद्रे, नाल्यांमधील सुधारणा, पाण्याच्या गुणवत्तेची नियमित तपासणी आणि नदीकाठांचे संरक्षण यांचा समावेश असू शकतो."
+  },
+  "content": {
+    "en": "Mumbai's four rivers in focus\n\nThe Mithi, Dahisar, Poisar and Oshiwara rivers are important parts of Mumbai's urban environment and drainage network. Like many rivers flowing through densely populated cities, they face pressure from urban wastewater, waste disposal and changes in their surrounding areas. Effective restoration requires coordinated planning, pollution monitoring and sewage management.\n\nWhat did the Centre communicate?\n\nAccording to reports published on December 3, 2026, Union Environment, Forest and Climate Change Minister Bhupender Yadav informed Mumbai North-West MP Ravindra Waikar through a letter dated November 27, 2026, that no proposal had been received under the National River Conservation Plan for pollution abatement and ecological rejuvenation of Mumbai's Mithi, Dahisar, Poisar and Oshiwara rivers.\n\nThe issue had been raised in Parliament by the MP, who sought ecological restoration of the four rivers along the lines of the Namami Gange programme. The matter was subsequently reviewed by the Union Environment Ministry in consultation with the National River Conservation Directorate and the Central Pollution Control Board, as reported by media outlets.\n\nProjects approved for six other rivers in Maharashtra\n\nThe minister's communication also referred to projects worth ₹3,109.85 crore approved under the NRCP for six other rivers in Maharashtra: Krishna, Panchganga, Godavari, Tapi, Nag and Mula-Mutha. The projects are associated with sewage treatment capacity of 341 million litres per day (MLD) in cities along these rivers.\n\nThe comparison highlights that river conservation projects have been approved for other parts of Maharashtra, while no proposal for the four Mumbai rivers had been received under this particular central scheme at the time of the communication.\n\nWho is responsible for river pollution control?\n\nThe Centre provides financial and technical assistance to state governments and Union Territories for river conservation outside the Ganga basin under the NRCP. However, the responsibility for ensuring that domestic sewage and industrial effluents are treated properly before being discharged into water bodies or onto land rests primarily with state governments and local bodies.\n\nFor Mumbai, this means that the Maharashtra government and the Brihanmumbai Municipal Corporation have important responsibilities in identifying pollution sources, planning sewage infrastructure, monitoring water quality and enforcing applicable pollution-control requirements.\n\nWhy is river rejuvenation important?\n\nUrban rivers are connected to public health, drainage, biodiversity and the environment. Untreated sewage and industrial discharge can affect water quality, aquatic life and the surrounding ecosystem. River restoration therefore requires more than cleaning visible waste from the river. It also requires treatment of wastewater at its source, regular monitoring and long-term maintenance.\n\nWhat needs to happen next?\n\nA detailed proposal would need to identify the condition of each river, major pollution sources, sewage-treatment requirements, infrastructure gaps, estimated costs and a clear implementation plan. Coordination between the state government, BMC, pollution-control authorities and central agencies would be important.\n\nThe reported absence of an NRCP proposal does not by itself establish that no river-related work is taking place in Mumbai. It specifically concerns the absence of a proposal under this central scheme for the four rivers. The next step highlighted in the reports is for the Maharashtra government and BMC to prepare and submit a comprehensive proposal for consideration.\n\nThe larger environmental lesson\n\nProtecting urban rivers is a shared responsibility. Government planning, effective sewage treatment, enforcement of environmental standards and public awareness all play a role. Mumbai's four rivers show why long-term river conservation must be treated as an important part of sustainable urban development.",
+    "mr": "चर्चेत मुंबईच्या चार नद्या\n\nमिठी, दहिसर, पोईसर आणि ओशिवरा या नद्या मुंबईच्या शहरी पर्यावरणाचा आणि पाणी निचरा व्यवस्थेचा महत्त्वाचा भाग आहेत. दाट लोकवस्ती असलेल्या शहरांमधून वाहणाऱ्या अनेक नद्यांप्रमाणे या नद्यांवरही शहरी सांडपाणी, कचरा आणि परिसरातील बदलांचा दबाव असतो. त्यांचे प्रभावी पुनरुज्जीवन करण्यासाठी एकत्रित नियोजन, प्रदूषणावर नियंत्रण आणि सांडपाणी व्यवस्थापन आवश्यक आहे.\n\nकेंद्र सरकारने काय माहिती दिली?\n\n३ डिसेंबर २०२६ रोजी प्रसिद्ध झालेल्या वृत्तानुसार, केंद्रीय पर्यावरण, वन आणि हवामान बदल मंत्री भूपेंद्र यादव यांनी २७ नोव्हेंबर २०२६ रोजी मुंबई उत्तर-पश्चिमचे खासदार रवींद्र वायकर यांना पत्र पाठवून मिठी, दहिसर, पोईसर आणि ओशिवरा या चार नद्यांच्या प्रदूषण नियंत्रण व पर्यावरणीय पुनरुज्जीवनासाठी राष्ट्रीय नदी संवर्धन योजनेअंतर्गत केंद्राकडे कोणताही प्रस्ताव प्राप्त झालेला नसल्याचे कळवले.\n\nखासदारांनी लोकसभेत हा मुद्दा उपस्थित करून नमामि गंगे प्रकल्पाच्या धर्तीवर मुंबईतील चार नद्यांचे पर्यावरणीय पुनरुज्जीवन करण्याची मागणी केली होती. त्यानंतर केंद्रीय पर्यावरण मंत्रालयाने राष्ट्रीय नदी संवर्धन संचालनालय आणि केंद्रीय प्रदूषण नियंत्रण मंडळाच्या सल्ल्याने या विषयाचा आढावा घेतल्याचे वृत्तात नमूद करण्यात आले आहे.\n\nमहाराष्ट्रातील इतर सहा नद्यांसाठी मंजूर प्रकल्प\n\nकेंद्रीय मंत्र्यांच्या पत्रात महाराष्ट्रातील कृष्णा, पंचगंगा, गोदावरी, तापी, नाग आणि मुळा-मुठा या सहा नद्यांच्या संवर्धनासाठी राष्ट्रीय नदी संवर्धन योजनेअंतर्गत ३,१०९.८५ कोटी रुपयांच्या प्रकल्पांना मंजुरी मिळाल्याचा उल्लेख आहे. या प्रकल्पांशी संबंधित शहरांमध्ये दररोज ३४१ दशलक्ष लिटर (MLD) सांडपाण्यावर प्रक्रिया करण्याची क्षमता नमूद करण्यात आली आहे.\n\nमहाराष्ट्रातील इतर भागांतील नद्यांसाठी संवर्धन प्रकल्पांना मंजुरी मिळाली असताना मुंबईतील चार नद्यांसाठी या विशिष्ट केंद्रीय योजनेअंतर्गत प्रस्ताव प्राप्त झालेला नसल्याचे या तुलनेतून स्पष्ट होते.\n\nनदी प्रदूषण नियंत्रणाची जबाबदारी कोणाची?\n\nगंगा नदीच्या खोऱ्याबाहेरील नद्यांच्या संवर्धनासाठी राष्ट्रीय नदी संवर्धन योजनेअंतर्गत केंद्र सरकार राज्यांना आणि केंद्रशासित प्रदेशांना आर्थिक व तांत्रिक मदत देते. मात्र, घरगुती सांडपाणी आणि औद्योगिक दूषित पाणी जलस्रोतांमध्ये किंवा जमिनीवर सोडण्यापूर्वी त्यावर योग्य प्रक्रिया करण्याची प्राथमिक जबाबदारी राज्य सरकारे आणि स्थानिक स्वराज्य संस्थांची असते.\n\nमुंबईच्या बाबतीत प्रदूषणाचे स्रोत ओळखणे, सांडपाणी प्रक्रिया सुविधांचे नियोजन करणे, पाण्याच्या गुणवत्तेवर देखरेख ठेवणे आणि लागू असलेल्या प्रदूषण नियंत्रण नियमांची अंमलबजावणी करणे यामध्ये महाराष्ट्र सरकार आणि बृहन्मुंबई महानगरपालिकेची महत्त्वाची भूमिका आहे.\n\nनद्यांचे पुनरुज्जीवन का महत्त्वाचे आहे?\n\nशहरी नद्यांचा संबंध नागरिकांचे आरोग्य, पाणी निचरा, जैवविविधता आणि पर्यावरणाशी असतो. प्रक्रिया न केलेले सांडपाणी आणि औद्योगिक दूषित पाणी नदीत गेल्यास पाण्याची गुणवत्ता, जलचर आणि आसपासच्या परिसंस्थेवर परिणाम होऊ शकतो. त्यामुळे नदी पुनरुज्जीवन म्हणजे केवळ नदीपात्रातील दिसणारा कचरा साफ करणे नव्हे. सांडपाण्यावर त्याच्या उगमस्थानी प्रक्रिया करणे, नियमित तपासणी आणि दीर्घकालीन देखभालही आवश्यक आहे.\n\nपुढे काय होणे आवश्यक आहे?\n\nसविस्तर प्रस्तावामध्ये प्रत्येक नदीची सद्यस्थिती, प्रदूषणाचे प्रमुख स्रोत, सांडपाणी प्रक्रिया करण्याची गरज, पायाभूत सुविधांमधील कमतरता, अंदाजित खर्च आणि अंमलबजावणीचे स्पष्ट नियोजन असणे आवश्यक आहे. राज्य सरकार, मुंबई महापालिका, प्रदूषण नियंत्रण यंत्रणा आणि केंद्र सरकारच्या संबंधित विभागांमध्ये समन्वय असणे महत्त्वाचे ठरेल.\n\nNRCP अंतर्गत प्रस्ताव प्राप्त झालेला नसल्याचा अर्थ मुंबईत नद्यांसंबंधी कोणतेही काम सुरू नाही असा होत नाही. ही बाब विशेषतः या चार नद्यांसाठी केंद्राच्या या विशिष्ट योजनेअंतर्गत प्रस्ताव नसल्याशी संबंधित आहे. उपलब्ध वृत्तानुसार पुढील महत्त्वाचे पाऊल म्हणजे महाराष्ट्र सरकार आणि मुंबई महापालिकेने सविस्तर प्रस्ताव तयार करून केंद्राकडे सादर करणे.\n\nपर्यावरणाच्या दृष्टीने व्यापक संदेश\n\nशहरी नद्यांचे संरक्षण ही सामूहिक जबाबदारी आहे. सरकारी नियोजन, प्रभावी सांडपाणी प्रक्रिया, पर्यावरणीय नियमांची अंमलबजावणी आणि नागरिकांमध्ये जागरूकता या सर्वांचा त्यात सहभाग असतो. मुंबईतील चार नद्यांचा प्रश्न शाश्वत शहरी विकासामध्ये दीर्घकालीन नदी संवर्धनाला महत्त्व देण्याची गरज अधोरेखित करतो."
+  },
+  "seoSections": [
+    {
+      "heading": {
+        "en": "Which Four Rivers in Mumbai Are Awaiting Rejuvenation?",
+        "mr": "मुंबईतील कोणत्या चार नद्यांच्या पुनरुज्जीवनाचा प्रश्न चर्चेत आहे?"
+      },
+      "content": {
+        "en": "The four rivers are Mithi, Dahisar, Poisar and Oshiwara. They form part of Mumbai's urban river and drainage systems and require pollution monitoring, sewage management and ecological protection.",
+        "mr": "मिठी, दहिसर, पोईसर आणि ओशिवरा या चार नद्यांचा या विषयात समावेश आहे. या नद्या मुंबईच्या शहरी नदी आणि पाणी निचरा व्यवस्थेचा भाग आहेत. त्यांच्यासाठी प्रदूषण नियंत्रण, सांडपाणी व्यवस्थापन आणि पर्यावरणीय संरक्षण आवश्यक आहे."
+      }
+    },
+    {
+      "heading": {
+        "en": "What Is the National River Conservation Plan?",
+        "mr": "राष्ट्रीय नदी संवर्धन योजना म्हणजे काय?"
+      },
+      "content": {
+        "en": "The NRCP is a central scheme that supports states and Union Territories with financial and technical assistance for pollution abatement and conservation of identified rivers outside the Ganga basin.",
+        "mr": "राष्ट्रीय नदी संवर्धन योजना ही गंगा नदीच्या खोऱ्याबाहेरील निवडक नद्यांमधील प्रदूषण कमी करणे आणि त्यांचे संवर्धन करण्यासाठी राज्यांना व केंद्रशासित प्रदेशांना आर्थिक आणि तांत्रिक मदत देणारी केंद्र सरकारची योजना आहे."
+      }
+    },
+    {
+      "heading": {
+        "en": "Why Has the Mumbai Rivers Proposal Become an Issue?",
+        "mr": "मुंबईच्या नद्यांसाठी प्रस्तावाचा मुद्दा का महत्त्वाचा ठरला?"
+      },
+      "content": {
+        "en": "A letter dated November 27, 2026, reportedly stated that the Centre had not received an NRCP proposal for the four rivers. This has brought attention to the need for a detailed plan covering pollution sources, sewage treatment and restoration work.",
+        "mr": "२७ नोव्हेंबर २०२६ रोजीच्या पत्रानुसार या चार नद्यांसाठी NRCP अंतर्गत केंद्राकडे प्रस्ताव प्राप्त झालेला नव्हता. त्यामुळे प्रदूषणाचे स्रोत, सांडपाणी प्रक्रिया आणि पुनरुज्जीवनाच्या कामांचा समावेश असलेली सविस्तर योजना तयार करण्याची गरज अधोरेखित झाली आहे."
+      }
+    },
+    {
+      "heading": {
+        "en": "What Is the Responsibility of Maharashtra Government and BMC?",
+        "mr": "महाराष्ट्र सरकार आणि मुंबई महापालिकेची जबाबदारी काय?"
+      },
+      "content": {
+        "en": "State governments and local bodies have primary responsibility for ensuring that domestic sewage and industrial effluents are treated before discharge. They also play a key role in planning, monitoring and implementing river restoration measures.",
+        "mr": "घरगुती सांडपाणी आणि औद्योगिक दूषित पाणी नदीत सोडण्यापूर्वी त्यावर प्रक्रिया करण्याची प्राथमिक जबाबदारी राज्य सरकार आणि स्थानिक स्वराज्य संस्थांची आहे. नदी पुनरुज्जीवनाचे नियोजन, देखरेख आणि अंमलबजावणीमध्येही त्यांची महत्त्वाची भूमिका आहे."
+      }
+    },
+    {
+      "heading": {
+        "en": "How Can River Pollution Be Reduced?",
+        "mr": "नदी प्रदूषण कसे कमी करता येऊ शकते?"
+      },
+      "content": {
+        "en": "Measures can include sewage treatment plants, interception and diversion of drains, industrial effluent treatment, regular water-quality monitoring, solid-waste management and restoration of riverbank ecosystems.",
+        "mr": "सांडपाणी प्रक्रिया केंद्रे उभारणे, नाल्यांमधील सांडपाणी योग्य ठिकाणी वळवणे, औद्योगिक सांडपाण्यावर प्रक्रिया करणे, पाण्याच्या गुणवत्तेची नियमित तपासणी, घनकचरा व्यवस्थापन आणि नदीकाठच्या परिसंस्थेचे पुनरुज्जीवन अशा उपाययोजना करता येऊ शकतात."
+      }
+    },
+    {
+      "heading": {
+        "en": "Why Does River Conservation Matter to Citizens?",
+        "mr": "नदी संवर्धन नागरिकांसाठी का महत्त्वाचे आहे?"
+      },
+      "content": {
+        "en": "Healthy rivers support urban ecosystems, biodiversity and better environmental conditions. Preventing untreated wastewater from entering rivers is an important part of protecting public and environmental well-being.",
+        "mr": "स्वच्छ आणि निरोगी नद्या शहरी परिसंस्था, जैवविविधता आणि पर्यावरणीय संतुलनासाठी महत्त्वाच्या असतात. प्रक्रिया न केलेले सांडपाणी नदीत जाण्यापासून रोखणे हे नागरिकांचे आणि पर्यावरणाचे हित जपण्याचा महत्त्वाचा भाग आहे."
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "en": "Which four rivers in Mumbai are included in this issue?",
+        "mr": "या प्रकरणात मुंबईतील कोणत्या चार नद्यांचा समावेश आहे?"
+      },
+      "answer": {
+        "en": "The four rivers are Mithi, Dahisar, Poisar and Oshiwara.",
+        "mr": "या चार नद्या म्हणजे मिठी, दहिसर, पोईसर आणि ओशिवरा."
+      }
+    },
+    {
+      "question": {
+        "en": "Has the Centre received an NRCP proposal for these four rivers?",
+        "mr": "या चार नद्यांसाठी केंद्राकडे NRCP अंतर्गत प्रस्ताव प्राप्त झाला आहे का?"
+      },
+      "answer": {
+        "en": "According to the reported communication dated November 27, 2026, the Centre had not received a proposal under the NRCP for pollution control and rejuvenation of these four rivers.",
+        "mr": "२७ नोव्हेंबर २०२६ रोजीच्या पत्राबाबत प्रसिद्ध झालेल्या वृत्तानुसार, या चार नद्यांच्या प्रदूषण नियंत्रण आणि पुनरुज्जीवनासाठी NRCP अंतर्गत केंद्राकडे प्रस्ताव प्राप्त झालेला नव्हता."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the full form of NRCP?",
+        "mr": "NRCP चे पूर्ण रूप काय आहे?"
+      },
+      "answer": {
+        "en": "NRCP stands for National River Conservation Plan.",
+        "mr": "NRCP चे पूर्ण रूप National River Conservation Plan म्हणजेच राष्ट्रीय नदी संवर्धन योजना असे आहे."
+      }
+    },
+    {
+      "question": {
+        "en": "Which six rivers in Maharashtra have NRCP projects approved?",
+        "mr": "महाराष्ट्रातील कोणत्या सहा नद्यांसाठी NRCP अंतर्गत प्रकल्प मंजूर आहेत?"
+      },
+      "answer": {
+        "en": "The rivers are Krishna, Panchganga, Godavari, Tapi, Nag and Mula-Mutha.",
+        "mr": "कृष्णा, पंचगंगा, गोदावरी, तापी, नाग आणि मुळा-मुठा या सहा नद्यांसाठी प्रकल्प मंजूर आहेत."
+      }
+    },
+    {
+      "question": {
+        "en": "Who is primarily responsible for treating sewage before it enters rivers?",
+        "mr": "नदीत सोडण्यापूर्वी सांडपाण्यावर प्रक्रिया करण्याची प्राथमिक जबाबदारी कोणाची आहे?"
+      },
+      "answer": {
+        "en": "The primary responsibility rests with state governments and local bodies.",
+        "mr": "ही प्राथमिक जबाबदारी राज्य सरकारे आणि स्थानिक स्वराज्य संस्थांची आहे."
+      }
+    },
+    {
+      "question": {
+        "en": "Does the absence of an NRCP proposal mean that no river-related work is happening in Mumbai?",
+        "mr": "NRCP अंतर्गत प्रस्ताव नसल्याचा अर्थ मुंबईत नद्यांसाठी कोणतेही काम सुरू नाही असा होतो का?"
+      },
+      "answer": {
+        "en": "No. It specifically means that no proposal had been received under this particular central scheme for the four rivers. It does not establish that no other river-related work is taking place.",
+        "mr": "नाही. याचा अर्थ या चार नद्यांसाठी या विशिष्ट केंद्रीय योजनेअंतर्गत प्रस्ताव प्राप्त झालेला नव्हता. मुंबईत इतर कोणतेही नदीसंबंधी काम सुरू नाही, असा त्याचा अर्थ होत नाही."
+      }
+    }
+  ],
+  "mcqs": [
+    {
+      "question": {
+        "en": "Which of the following is one of Mumbai's four rivers discussed in the news?",
+        "mr": "बातमीत उल्लेख केलेल्या मुंबईतील चार नद्यांपैकी कोणती नदी आहे?"
+      },
+      "options": {
+        "en": ["Krishna", "Mithi", "Godavari", "Tapi"],
+        "mr": ["कृष्णा", "मिठी", "गोदावरी", "तापी"]
+      },
+      "answer": {
+        "en": "Mithi",
+        "mr": "मिठी"
+      },
+      "explanation": {
+        "en": "Mithi is one of the four Mumbai rivers named in the reported communication.",
+        "mr": "मिठी ही या वृत्तात उल्लेख केलेल्या मुंबईतील चार नद्यांपैकी एक आहे."
+      }
+    },
+    {
+      "question": {
+        "en": "What does NRCP stand for?",
+        "mr": "NRCP चे पूर्ण रूप काय आहे?"
+      },
+      "options": {
+        "en": ["National River Conservation Plan", "National Rainwater Control Programme", "National Regional Climate Policy", "National Resource Conservation Policy"],
+        "mr": ["राष्ट्रीय नदी संवर्धन योजना", "राष्ट्रीय पावसाचे पाणी नियंत्रण कार्यक्रम", "राष्ट्रीय प्रादेशिक हवामान धोरण", "राष्ट्रीय संसाधन संवर्धन धोरण"]
+      },
+      "answer": {
+        "en": "National River Conservation Plan",
+        "mr": "राष्ट्रीय नदी संवर्धन योजना"
+      },
+      "explanation": {
+        "en": "The NRCP supports river pollution abatement and conservation measures.",
+        "mr": "NRCP योजनेद्वारे नदी प्रदूषण कमी करणे आणि नदी संवर्धनासाठी मदत दिली जाते."
+      }
+    },
+    {
+      "question": {
+        "en": "Which authority has primary responsibility for treating sewage before discharge into rivers?",
+        "mr": "नदीत सोडण्यापूर्वी सांडपाण्यावर प्रक्रिया करण्याची प्राथमिक जबाबदारी कोणाची असते?"
+      },
+      "options": {
+        "en": ["State governments and local bodies", "Only the Central Government", "Only private companies", "The Election Commission"],
+        "mr": ["राज्य सरकारे आणि स्थानिक स्वराज्य संस्था", "फक्त केंद्र सरकार", "फक्त खासगी कंपन्या", "निवडणूक आयोग"]
+      },
+      "answer": {
+        "en": "State governments and local bodies",
+        "mr": "राज्य सरकारे आणि स्थानिक स्वराज्य संस्था"
+      },
+      "explanation": {
+        "en": "The reported ministerial communication highlights the primary responsibility of state governments and local bodies for treatment of sewage and industrial effluents.",
+        "mr": "सांडपाणी आणि औद्योगिक दूषित पाण्यावर प्रक्रिया करण्याची प्राथमिक जबाबदारी राज्य सरकारे आणि स्थानिक संस्थांची असल्याचे केंद्रीय मंत्र्यांच्या पत्रात नमूद करण्यात आले आहे."
+      }
+    },
+    {
+      "question": {
+        "en": "Which river is NOT among the four Mumbai rivers named in the news?",
+        "mr": "बातमीत उल्लेख केलेल्या मुंबईतील चार नद्यांमध्ये कोणत्या नदीचा समावेश नाही?"
+      },
+      "options": {
+        "en": ["Dahisar", "Poisar", "Oshiwara", "Panchganga"],
+        "mr": ["दहिसर", "पोईसर", "ओशिवरा", "पंचगंगा"]
+      },
+      "answer": {
+        "en": "Panchganga",
+        "mr": "पंचगंगा"
+      },
+      "explanation": {
+        "en": "Panchganga is one of the other Maharashtra rivers with an approved NRCP project, not one of the four Mumbai rivers.",
+        "mr": "पंचगंगा ही महाराष्ट्रातील इतर नदी आहे जिच्यासाठी NRCP अंतर्गत प्रकल्प मंजूर आहे. ती मुंबईतील या चार नद्यांपैकी नाही."
+      }
+    },
+    {
+      "question": {
+        "en": "What is an important measure for reducing river pollution?",
+        "mr": "नदी प्रदूषण कमी करण्यासाठी कोणता उपाय महत्त्वाचा आहे?"
+      },
+      "options": {
+        "en": ["Discharging untreated sewage", "Dumping solid waste", "Treating sewage before discharge", "Reducing water-quality monitoring"],
+        "mr": ["प्रक्रिया न केलेले सांडपाणी सोडणे", "घनकचरा नदीत टाकणे", "सांडपाणी सोडण्यापूर्वी त्यावर प्रक्रिया करणे", "पाण्याच्या गुणवत्तेची तपासणी कमी करणे"]
+      },
+      "answer": {
+        "en": "Treating sewage before discharge",
+        "mr": "सांडपाणी सोडण्यापूर्वी त्यावर प्रक्रिया करणे"
+      },
+      "explanation": {
+        "en": "Proper sewage treatment helps prevent untreated wastewater from polluting rivers.",
+        "mr": "योग्य सांडपाणी प्रक्रिया केल्यास प्रक्रिया न केलेले दूषित पाणी नदीत जाण्यापासून रोखण्यास मदत होते."
+      }
+    }
+  ],
+  "source": {
+    "name": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/mumbai/mumbais-four-major-rivers-await-rejuvenation-as-centre-receives-no-pollution-control-proposal-under-national-river-conservation-plan"
+  },
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "relatedSlugs": [],
+  "keywords": [
+    "Mumbai river pollution",
+    "Mithi River",
+    "Dahisar River",
+    "Poisar River",
+    "Oshiwara River",
+    "National River Conservation Plan",
+    "NRCP",
+    "River rejuvenation",
+    "Sewage treatment",
+    "Maharashtra environment news",
+    "BMC river restoration",
+    "मुंबई नदी प्रदूषण",
+    "मिठी नदी",
+    "दहिसर नदी",
+    "पोईसर नदी",
+    "ओशिवरा नदी",
+    "राष्ट्रीय नदी संवर्धन योजना",
+    "नदी पुनरुज्जीवन",
+    "सांडपाणी प्रक्रिया",
+    "महाराष्ट्र पर्यावरण बातम्या",
+    "पर्यावरण संरक्षण"
+  ]
+},
+
 ]
 
 const cleanSourceText = (value) => String(value || '').replace(/<br\s*\/?\s*>/gi, '\n').replace(/<li\b[^>]*>/gi, '• ').replace(/<\/li\s*>/gi, '\n').replace(/<\/p\s*>/gi, '\n\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim()
